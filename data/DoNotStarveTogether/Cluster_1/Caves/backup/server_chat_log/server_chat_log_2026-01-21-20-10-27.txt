@@ -1,0 +1,40 @@
+[00:04:26]: [Join Announcement] _NooB_
+[00:04:37]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[00:05:03]: [Announcement] 💀 LUTO: _NooB_ foi de arrasta para baixo por Clockwork Knight!
+[00:05:15]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:05:22]: [Announcement] 💀 LUTO: _NooB_ foi de arrasta para baixo por Clockwork Bishop!
+[00:05:29]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:12:54]: [Announcement] 💀 LUTO: _NooB_ foi de arrasta para baixo por Clockwork Rook!
+[00:13:04]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:13:12]: [Announcement] 💀 LUTO: _NooB_ foi de arrasta para baixo por Clockwork Bishop!
+[00:13:19]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:13:31]: [Announcement] 💀 LUTO: _NooB_ foi de arrasta para baixo por Clockwork Rook!
+[00:13:48]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:13:57]: [Announcement] _NooB_ tentou amizade com Clockwork Rook e se deu mal!
+[00:14:01]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:14:10]: [Announcement] LUTO: _NooB_ foi de arrasta para baixo por Clockwork Rook!
+[00:14:13]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:15:03]: [Death Announcement] _NooB_ foi de Americanas por causa de Clockwork Bishop!
+[00:15:07]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:15:18]: [Death Announcement] Ih rapaz... _NooB_ virou lanche de Clockwork Bishop!
+[00:15:24]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:15:38]: [Death Announcement] _NooB_ desinstalou a vida por causa de Clockwork Bishop!
+[00:15:42]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:16:00]: [Death Announcement] _NooB_ tentou amizade com Clockwork Bishop e se deu mal!
+[00:16:03]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:16:12]: [Death Announcement] Atenção: _NooB_ virou saudade após encontrar Clockwork Rook!
+[00:16:16]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:16:26]: [Death Announcement] _NooB_ desinstalou a vida por causa de Clockwork Rook!
+[00:16:39]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:17:03]: [Death Announcement] _NooB_ foi de Americanas por causa de Clockwork Rook!
+[00:17:10]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:17:33]: [Death Announcement] Atenção: _NooB_ virou saudade após encontrar a Escuridão!
+[00:17:41]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:17:55]: [Death Announcement] _NooB_ desinstalou a vida por causa de a Escuridão!
+[00:18:06]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:19:34]: [Death Announcement] 💀 LUTO: _NooB_ foi de arrasta para baixo por Clockwork Rook!
+[00:19:38]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:19:50]: [Death Announcement] 💀 _NooB_ assinou com o Vasco! Matador: Clockwork Rook
+[00:20:06]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:22:47]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:24:10]: [Leave Announcement] _NooB_

@@ -1,0 +1,32 @@
+[00:09:54]: [Join Announcement] _NooB_
+[00:10:05]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[00:10:05]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[00:15:50]: [Leave Announcement] _NooB_
+[01:14:18]: [Join Announcement] _NooB_
+[01:14:30]: [Join_game Announcement] INJETADO: Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[01:14:30]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[01:19:26]: [Leave Announcement] _NooB_
+[02:33:38]: [Join Announcement] _NooB_
+[02:33:49]: [Join_game Announcement] INJETADO: Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[02:33:49]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[02:36:06]: [Announcement] 💀 LUTO: _NooB_ foi de arrasta para baixo por Clockwork Bishop!
+[02:36:07]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[02:38:51]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[02:44:26]: [Announcement] LUTO: _NooB_ foi de arrasta para baixo por Clockwork Bishop!
+[02:44:28]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[02:44:52]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[02:47:05]: [Announcement] Janitor: 2 sementes foram removidas do mundo.
+[02:47:35]: [Announcement] LUTO: _NooB_ foi de arrasta para baixo por Clockwork Bishop!!!
+[02:47:37]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[02:48:21]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[02:58:54]: [Announcement] LUTO: _NooB_ foi de arrasta para baixo por Clockwork Knight!!!
+[02:58:54]: [Announcement] 💀 LUTO: _NooB_ foi de arrasta para baixo por Clockwork Knight!
+[02:58:56]: [Death Announcement] _NooB_ was killed by Clockwork Knight. He became a spooky ghost!
+[02:59:09]: [Announcement] Janitor: 1 sementes foram removidas do mundo.
+[02:59:27]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[03:20:43]: [Announcement] LUTO: _NooB_ foi de arrasta para baixo por Clockwork Bishop!!!
+[03:20:43]: [Announcement] 💀 LUTO: _NooB_ foi de arrasta para baixo por Clockwork Bishop!
+[03:20:45]: [Announcement] 💀 LUTO: _NooB_ foi de arrasta para baixo por Clockwork Bishop!
+[03:20:55]: [Announcement] Janitor: 2 sementes foram removidas do mundo.
+[03:21:01]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[03:21:33]: [Leave Announcement] _NooB_

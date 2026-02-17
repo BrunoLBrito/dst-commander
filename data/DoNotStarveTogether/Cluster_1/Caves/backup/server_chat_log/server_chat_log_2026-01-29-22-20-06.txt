@@ -1,0 +1,3 @@
+[00:01:52]: [Join Announcement] _NooB_
+[00:02:04]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[00:02:17]: [Leave Announcement] _NooB_

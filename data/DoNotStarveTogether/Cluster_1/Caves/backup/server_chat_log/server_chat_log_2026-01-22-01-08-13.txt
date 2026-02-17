@@ -1,0 +1,4 @@
+[00:04:49]: [Join Announcement] _NooB_
+[00:05:00]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[00:05:20]: [Death Announcement] Atenção: _NooB_ virou saudade após encontrar Clockwork Bishop!
+[00:05:29]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.

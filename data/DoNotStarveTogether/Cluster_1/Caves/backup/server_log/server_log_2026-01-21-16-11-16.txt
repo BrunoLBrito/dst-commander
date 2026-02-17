@@ -1,0 +1,1105 @@
+[00:00:00]: PersistRootStorage is now /data//DoNotStarveTogether/Cluster_1/Caves/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 706363
+[00:00:00]: Current time: Wed Jan 21 14:02:58 2026
+
+[00:00:00]: System Name: Linux
+[00:00:00]: Host Name: 2f30ab4aa421
+[00:00:00]: Release(Kernel) Version: 6.15.0-061500-generic
+[00:00:00]: Kernel Build Timestamp: #202505260036 SMP PREEMPT_DYNAMIC Mon May 26 01:07:21 UTC 2025
+[00:00:00]: Machine Arch: x86_64
+[00:00:00]: Don't Starve Together: 706363 LINUX
+[00:00:00]: Build Date: 10617
+[00:00:00]: Mode: 32-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: -persistent_storage_root /data -cluster Cluster_1 -shard Caves -ugc_directory /data/DoNotStarveTogether/Cluster_1/ugc 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: ....Done
+[00:00:00]: THREAD - started 'GAClient' (3948927808)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:0.85
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: [Steam] SteamGameServer_Init(11000, 12347)
+[00:00:00]: [Steam] SteamGameServer_Init success
+[00:00:00]: [Connect] PendingConnection::Reset(true)
+[00:00:00]: Platform: 1
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: THREAD - started 'StreamInput' (3857709888)
+[00:00:00]: OnLoadPermissionList: /data//DoNotStarveTogether/Cluster_1/blocklist.txt (Success)
+[00:00:00]: OnLoadPermissionList: /data//DoNotStarveTogether/Cluster_1/adminlist.txt (Success)
+[00:00:00]: OnLoadUserIdList: /data//DoNotStarveTogether/Cluster_1/whitelist.txt (Success)
+[00:00:00]: Token retrieved from: /data//DoNotStarveTogether/Cluster_1/cluster_token.txt
+[00:00:00]: Token retrieved from: /data//DoNotStarveTogether/Cluster_1/cluster_token.txt
+[00:00:00]: cGame::InitializeOnMainThread
+[00:00:00]: Renderer initialize: Okay
+[00:00:00]: AnimManager initialize: Okay
+[00:00:00]: Buffers initialize: Okay
+[00:00:00]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:00]: GameSpecific initialize: Okay
+[00:00:00]: cGame::StartPlaying
+[00:00:00]: AppVersion::GetArchitecture() x32
+[00:00:00]: LOADING LUA
+[00:00:00]: DoLuaFile scripts/main.lua
+[00:00:00]: DoLuaFile loading buffer scripts/main.lua
+[00:00:00]:   taskgrouplist:	default	Together	
+[00:00:00]:   taskgrouplist:	classic	Classic	
+[00:00:00]:   taskgrouplist:	cave_default	Underground	
+[00:00:00]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:00]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:00]: Running main.lua
+	
+[00:00:00]: loaded modindex	
+[00:00:00]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:00]: SUCCESS: Loaded modoverrides.lua	
+[00:00:00]: modoverrides.lua enabling workshop-959893638	
+[00:00:00]: modoverrides.lua enabling workshop-1981571875	
+[00:00:00]: modoverrides.lua enabling workshop-3383078008	
+[00:00:00]: modoverrides.lua enabling workshop-362175979	
+[00:00:00]: modoverrides.lua enabling workshop-501385076	
+[00:00:00]: modoverrides.lua enabling workshop-2281925291	
+[00:00:00]: modoverrides.lua enabling workshop-dev-tools	
+[00:00:00]: modoverrides.lua enabling workshop-432998076	
+[00:00:00]: modoverrides.lua enabling workshop-2477889104	
+[00:00:00]: modoverrides.lua enabling workshop-466732225	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3383078008	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-432998076	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-501385076	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-466732225	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-dev-tools	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2477889104	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1981571875	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-959893638	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2281925291	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-3383078008_CLIENT	
+[00:00:00]: Loading mod: workshop-3383078008 (Simple Storage) Version:1.2.11	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-432998076_CLIENT	
+[00:00:00]: Loading mod: workshop-432998076 (Infinite Pumpkin Lantern) Version:1.4	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-501385076_CLIENT	
+[00:00:00]: Loading mod: workshop-501385076 (Quick Pick) Version:1.4.0	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-466732225_CLIENT	
+[00:00:00]: Loading mod: workshop-466732225 (No Thermal Stone Durability) Version:full 4	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-362175979_CLIENT	
+[00:00:00]: Loading mod: workshop-362175979 (Wormhole Marks) Version:1.4.5	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-dev-tools_CLIENT	
+[00:00:00]: Loading mod: workshop-dev-tools (BrazukaBR Mod) Version:1.3	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-2477889104_CLIENT	
+[00:00:00]: Loading mod: workshop-2477889104 (Beefalo Status Bar) Version:1.4.0	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-1981571875_CLIENT	
+[00:00:00]: Loading mod: workshop-1981571875 (Discord Button) Version:1.1	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-959893638_CLIENT	
+[00:00:00]: Loading mod: workshop-959893638 (Chester and Spiders Fix) Version:2.0	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-2281925291_CLIENT	
+[00:00:00]: Loading mod: workshop-2281925291 (Finder Redux) Version:1.1	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-347079953	
+[00:00:00]: Overriding mod workshop-347079953's option DFV_Language with value EN	
+[00:00:00]: Overriding mod workshop-347079953's option DFV_MinimalMode with value default	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-959893638	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-1981571875	
+[00:00:00]: Overriding mod workshop-1981571875's option URL with value https://discord.gg/PKKNqZdqN2	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-3383078008	
+[00:00:00]: Overriding mod workshop-3383078008's option linkradius with value 15	
+[00:00:00]: Overriding mod workshop-3383078008's option performance with value true	
+[00:00:00]: Overriding mod workshop-3383078008's option tech2 with value false	
+[00:00:00]: Overriding mod workshop-3383078008's option null with value 0	
+[00:00:00]: Overriding mod workshop-3383078008's option wirelessterminal with value false	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-362175979	
+[00:00:00]: Overriding mod workshop-362175979's option Draw over FoW with value disabled	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-501385076	
+[00:00:00]: Overriding mod workshop-501385076's option quick_pick_cactus with value true	
+[00:00:00]: Overriding mod workshop-501385076's option quick_pick_plant_normal_ground with value true	
+[00:00:00]: Overriding mod workshop-501385076's option quick_cook_on_fire with value true	
+[00:00:00]: Overriding mod workshop-501385076's option quick_harvest with value true	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-2281925291	
+[00:00:00]: Overriding mod workshop-2281925291's option TINT with value 1	
+[00:00:00]: Overriding mod workshop-2281925291's option INGREDIENT with value true	
+[00:00:00]: Overriding mod workshop-2281925291's option ACTIVEITEM with value true	
+[00:00:00]: Overriding mod workshop-2281925291's option Client and server options with value 0	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-dev-tools	
+[00:00:00]: Overriding mod workshop-dev-tools's option ENABLE_WELCOME with value true	
+[00:00:00]: Overriding mod workshop-dev-tools's option ENABLE_LOOT_CHEST with value false	
+[00:00:00]: Overriding mod workshop-dev-tools's option EMPTY_CHEST_TIME with value 60	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-432998076	
+[00:00:00]: Overriding mod workshop-432998076's option lightradius with value 6	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-2477889104	
+[00:00:00]: Overriding mod workshop-2477889104's option HEALTH_BADGE_CLEAR_BG with value false	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_ORNERY with value ORANGE	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetYFine with value 0	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_PUDGY with value PURPLE	
+[00:00:00]: Overriding mod workshop-2477889104's option ToggleKey with value KEY_T	
+[00:00:00]: Overriding mod workshop-2477889104's option ClientConfig with value false	
+[00:00:00]: Overriding mod workshop-2477889104's option BADGE_BG_OPACITY with value 100	
+[00:00:00]: Overriding mod workshop-2477889104's option SEPARATOR_POSITIONING_Y with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option ShowByDefault with value true	
+[00:00:00]: Overriding mod workshop-2477889104's option Scale with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option Theme with value TheForge	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetXMult with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option SEPARATOR_POSITIONING_X with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option SEPARATOR_BADGE_COLORS with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option SEPARATOR_GENERAL with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_TIMER with value GREEN	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_OBEDIENCE with value RED	
+[00:00:00]: Overriding mod workshop-2477889104's option GapModifier with value 0	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_DEFAULT with value BEIGE	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetYMult with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option HungerThreshold with value 15	
+[00:00:00]: Overriding mod workshop-2477889104's option BADGE_BG_BRIGHTNESS with value 60	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetXFine with value 0	
+[00:00:00]: Overriding mod workshop-2477889104's option EnableSounds with value false	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetX with value 0	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetY with value 0	
+[00:00:00]: Overriding mod workshop-2477889104's option SEPARATOR_BADGE_SETTINGS with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_RIDER with value BLUE	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-375850593	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-466732225	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-882901958	
+[00:00:00]: Registering Mods:
+[00:00:00]:    Registering Mod workshop-2477889104
+[00:00:00]:    Registering Mod workshop-dev-tools
+[00:00:00]:    Registering Mod workshop-959893638
+[00:00:00]:    Registering Mod workshop-1981571875
+[00:00:00]:    Registering Mod workshop-432998076
+[00:00:00]:    Registering Mod workshop-466732225
+[00:00:00]:    Registering Mod workshop-501385076
+[00:00:00]:    Registering Mod workshop-362175979
+[00:00:00]:    Registering Mod workshop-3383078008
+[00:00:00]:    Registering Mod workshop-2281925291
+[00:00:00]: Mods registered.
+[00:00:00]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-dev-tools (BrazukaBR Mod)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-dev-tools (BrazukaBR Mod)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-dev-tools (BrazukaBR Mod)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-959893638 (Chester and Spiders Fix)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-959893638 (Chester and Spiders Fix)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-959893638 (Chester and Spiders Fix)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-1981571875 (Discord Button)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-1981571875 (Discord Button)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-1981571875 (Discord Button)	Loading modmain.lua	
+[00:00:00]: modimport: ../mods/workshop-1981571875/main	
+[00:00:00]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Loading modmain.lua	
+[00:00:00]: Warning: function Recipe in modmain is deprecated, please use AddRecipe	
+[00:00:00]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	pumpkin_lantern	
+[00:00:00]: Mod: workshop-466732225 (No Thermal Stone Durability)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-466732225 (No Thermal Stone Durability)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-466732225 (No Thermal Stone Durability)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-501385076 (Quick Pick)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-501385076 (Quick Pick)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-501385076 (Quick Pick)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-362175979 (Wormhole Marks)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-362175979 (Wormhole Marks)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-362175979 (Wormhole Marks)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-3383078008 (Simple Storage)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-3383078008 (Simple Storage)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-3383078008 (Simple Storage)	Loading modmain.lua	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/hook	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/preview	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/rpc	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/actions	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/ui	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/controller	
+[00:00:00]: Mod: workshop-2281925291 (Finder Redux)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-2281925291 (Finder Redux)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-2281925291 (Finder Redux)	Loading modmain.lua	
+[00:00:00]: modimport: ../mods/workshop-2281925291/main.lua	
+[00:00:00]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:01]: LOADING LUA SUCCESS
+[00:00:01]: Registering Server mod namespace "finder_redux"
+[00:00:01]: Registering Server mod namespace "simplestorage"
+[00:00:01]: Registering Client mod namespace "finder_redux"
+[00:00:01]: Registering Client mod namespace "simplestorage"
+[00:00:01]: PlayerDeaths could not load morgue	
+[00:00:01]: PlayerHistory could not load player_history	
+[00:00:01]: ServerPreferences could not load server_preferences	
+[00:00:01]: ConsoleScreenSettings could not load consolescreen	
+[00:00:01]: bloom_enabled	true	
+[00:00:01]: OnFilesLoaded()	
+[00:00:01]: OnUpdatePurchaseStateComplete	
+[00:00:01]: Klump load on boot started.	
+[00:00:01]: Klump files loaded: 	0	
+[00:00:02]: Mod: workshop-2477889104 (Beefalo Status Bar)	Registering prefabs	
+[00:00:02]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Registering default mod prefab	
+[00:00:02]: Mod: workshop-dev-tools (BrazukaBR Mod)	Registering prefabs	
+[00:00:02]: Mod: workshop-dev-tools (BrazukaBR Mod)	  Registering default mod prefab	
+[00:00:02]: Mod: workshop-959893638 (Chester and Spiders Fix)	Registering prefabs	
+[00:00:02]: Mod: workshop-959893638 (Chester and Spiders Fix)	  Registering default mod prefab	
+[00:00:02]: Mod: workshop-1981571875 (Discord Button)	Registering prefabs	
+[00:00:02]: Mod: workshop-1981571875 (Discord Button)	  Registering default mod prefab	
+[00:00:02]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Registering prefabs	
+[00:00:02]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Registering prefab file: prefabs/pumpkin_lantern	
+[00:00:02]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	    pumpkin_lantern	
+[00:00:02]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	    pumpkin_lantern_placer	
+[00:00:02]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Registering default mod prefab	
+[00:00:02]: Mod: workshop-466732225 (No Thermal Stone Durability)	Registering prefabs	
+[00:00:02]: Mod: workshop-466732225 (No Thermal Stone Durability)	  Registering default mod prefab	
+[00:00:02]: Mod: workshop-501385076 (Quick Pick)	Registering prefabs	
+[00:00:02]: Mod: workshop-501385076 (Quick Pick)	  Registering default mod prefab	
+[00:00:02]: Mod: workshop-362175979 (Wormhole Marks)	Registering prefabs	
+[00:00:02]: Mod: workshop-362175979 (Wormhole Marks)	  Registering default mod prefab	
+[00:00:02]: Mod: workshop-3383078008 (Simple Storage)	Registering prefabs	
+[00:00:02]: Mod: workshop-3383078008 (Simple Storage)	  Registering prefab file: prefabs/terminalconnector	
+[00:00:02]: Mod: workshop-3383078008 (Simple Storage)	    terminalconnector	
+[00:00:02]: Mod: workshop-3383078008 (Simple Storage)	    terminalconnector_placer	
+[00:00:02]: Mod: workshop-3383078008 (Simple Storage)	  Registering default mod prefab	
+[00:00:02]: Mod: workshop-2281925291 (Finder Redux)	Registering prefabs	
+[00:00:02]: Mod: workshop-2281925291 (Finder Redux)	  Registering default mod prefab	
+[00:00:02]: 	Load FE	
+[00:00:02]: THREAD - started 'FilesExistAsyncThread' (3821603648)
+[00:00:02]: FilesExistAsyncThread started (0 files)...
+[00:00:02]: ... FilesExistAsyncThread complete
+[00:00:02]: 	Load FE: done	
+[00:00:02]: Check for write access: TRUE
+[00:00:02]: Check for read access: TRUE
+[00:00:02]: Available disk space for save files: 2257 MB
+[00:00:02]: ModIndex: Load sequence finished successfully.	
+[00:00:02]: Reset() returning
+[00:00:03]: [200] Account Communication Success (6)
+[00:00:03]: Cached userid (null) saved to /data//DoNotStarveTogether/Cluster_1/Caves/save/cached_userid
+[00:00:03]: Received (KU_bWNfbRjN) from TokenPurpose
+[00:00:03]: Starting Dedicated Server Game	
+[00:00:03]: Network tick rate: U=15(2), D=0
+[00:00:03]: About to start a server with the following settings:
+[00:00:03]:   Dedicated: true
+[00:00:03]:   Online: true
+[00:00:03]:   Passworded: false
+[00:00:03]:   ServerPort: 11000
+[00:00:03]:   SteamAuthPort: 8767
+[00:00:03]:   SteamMasterServerPort: 12347
+[00:00:03]:   ClanID: false
+[00:00:03]:   ClanOnly: false
+[00:00:03]:   ClanAdmin: false
+[00:00:03]:   LanOnly: false
+[00:00:03]:   FriendsOnly: false
+[00:00:03]:   EnableAutosaver: true
+[00:00:03]:   EncodeUserPath: true
+[00:00:03]:   PVP: false
+[00:00:03]:   MaxPlayers: 10
+[00:00:03]:   GameMode: survival
+[00:00:03]:   OverridenDNS: 
+[00:00:03]:   PauseWhenEmpty: true
+[00:00:03]:   IdleTimeout: 1800s
+[00:00:03]:   VoteEnabled: true
+[00:00:03]:   InternetBroadcasting: true
+[00:00:03]: Could not load mod_config_data/modconfiguration_workshop-432998076	
+[00:00:03]: Could not load mod_config_data/modconfiguration_workshop-2477889104	
+[00:00:03]: Could not load mod_config_data/modconfiguration_workshop-3383078008	
+[00:00:03]: Could not load mod_config_data/modconfiguration_workshop-362175979	
+[00:00:03]: Could not load mod_config_data/modconfiguration_workshop-1981571875	
+[00:00:03]: Could not load mod_config_data/modconfiguration_workshop-2281925291	
+[00:00:03]: Online Server Started on port: 11000
+[00:00:03]: SUCCESS: Loaded modoverrides.lua	
+[00:00:03]: Not applying level data overrides.	
+[00:00:03]: Found a worldgen override file with these contents:	
+[00:00:03]: 	K: 	override_enabled	 V: 	true	
+[00:00:03]: 	K: 	overrides	 V: 	table: 0x1437e5a0	
+[00:00:03]: 	K: 	settings_preset	 V: 	DST_CAVE	
+[00:00:03]: 	K: 	worldgen_preset	 V: 	DST_CAVE	
+[00:00:03]:   sanity-checking worldgenoverride.lua...	
+[00:00:03]: Loaded and applied world gen overrides from ../worldgenoverride.lua	
+[00:00:03]:   contained worldgen preset DST_CAVE, loading...	
+[00:00:03]:   contained settings preset DST_CAVE, loading...	
+[00:00:03]: Overwriting savedata with override file.	
+[00:00:03]: Collecting garbage...
+[00:00:04]: lua_gc took 0.08 seconds
+[00:00:04]: ~ShardLuaProxy()
+[00:00:04]: ~cEventLeaderboardProxy()
+[00:00:04]: ~ItemServerLuaProxy()
+[00:00:04]: ~InventoryLuaProxy()
+[00:00:04]: ~NetworkLuaProxy()
+[00:00:04]: ~SimLuaProxy()
+[00:00:04]: lua_close took 0.07 seconds
+[00:00:04]: ReleaseAll
+[00:00:04]: ReleaseAll Finished
+[00:00:04]: cGame::StartPlaying
+[00:00:04]: AppVersion::GetArchitecture() x32
+[00:00:04]: LOADING LUA
+[00:00:04]: DoLuaFile scripts/main.lua
+[00:00:04]: DoLuaFile loading buffer scripts/main.lua
+[00:00:04]:   taskgrouplist:	default	Together	
+[00:00:04]:   taskgrouplist:	classic	Classic	
+[00:00:04]:   taskgrouplist:	cave_default	Underground	
+[00:00:04]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:04]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:04]: Running main.lua
+	
+[00:00:04]: loaded modindex	
+[00:00:04]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:04]: SUCCESS: Loaded modoverrides.lua	
+[00:00:04]: modoverrides.lua enabling workshop-959893638	
+[00:00:04]: modoverrides.lua enabling workshop-1981571875	
+[00:00:04]: modoverrides.lua enabling workshop-3383078008	
+[00:00:04]: modoverrides.lua enabling workshop-362175979	
+[00:00:04]: modoverrides.lua enabling workshop-501385076	
+[00:00:04]: modoverrides.lua enabling workshop-2281925291	
+[00:00:04]: modoverrides.lua enabling workshop-dev-tools	
+[00:00:04]: modoverrides.lua enabling workshop-432998076	
+[00:00:04]: modoverrides.lua enabling workshop-2477889104	
+[00:00:04]: modoverrides.lua enabling workshop-466732225	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3383078008	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-432998076	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-501385076	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-466732225	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-dev-tools	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2477889104	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1981571875	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-959893638	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2281925291	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-3383078008	
+[00:00:04]: Loading mod: workshop-3383078008 (Simple Storage) Version:1.2.11	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-432998076	
+[00:00:04]: Loading mod: workshop-432998076 (Infinite Pumpkin Lantern) Version:1.4	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-501385076	
+[00:00:04]: Loading mod: workshop-501385076 (Quick Pick) Version:1.4.0	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-466732225	
+[00:00:04]: Loading mod: workshop-466732225 (No Thermal Stone Durability) Version:full 4	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-362175979	
+[00:00:04]: Loading mod: workshop-362175979 (Wormhole Marks) Version:1.4.5	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-dev-tools	
+[00:00:04]: Loading mod: workshop-dev-tools (BrazukaBR Mod) Version:1.3	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-2477889104	
+[00:00:04]: Loading mod: workshop-2477889104 (Beefalo Status Bar) Version:1.4.0	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-1981571875	
+[00:00:04]: Loading mod: workshop-1981571875 (Discord Button) Version:1.1	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-959893638	
+[00:00:04]: Loading mod: workshop-959893638 (Chester and Spiders Fix) Version:2.0	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-2281925291	
+[00:00:04]: Loading mod: workshop-2281925291 (Finder Redux) Version:1.1	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-347079953	
+[00:00:04]: Overriding mod workshop-347079953's option DFV_Language with value EN	
+[00:00:04]: Overriding mod workshop-347079953's option DFV_MinimalMode with value default	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-959893638	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-1981571875	
+[00:00:04]: Overriding mod workshop-1981571875's option URL with value https://discord.gg/PKKNqZdqN2	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-3383078008	
+[00:00:04]: Overriding mod workshop-3383078008's option linkradius with value 15	
+[00:00:04]: Overriding mod workshop-3383078008's option performance with value true	
+[00:00:04]: Overriding mod workshop-3383078008's option tech2 with value false	
+[00:00:04]: Overriding mod workshop-3383078008's option null with value 0	
+[00:00:04]: Overriding mod workshop-3383078008's option wirelessterminal with value false	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-362175979	
+[00:00:04]: Overriding mod workshop-362175979's option Draw over FoW with value disabled	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-501385076	
+[00:00:04]: Overriding mod workshop-501385076's option quick_pick_cactus with value true	
+[00:00:04]: Overriding mod workshop-501385076's option quick_pick_plant_normal_ground with value true	
+[00:00:04]: Overriding mod workshop-501385076's option quick_cook_on_fire with value true	
+[00:00:04]: Overriding mod workshop-501385076's option quick_harvest with value true	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-2281925291	
+[00:00:04]: Overriding mod workshop-2281925291's option TINT with value 1	
+[00:00:04]: Overriding mod workshop-2281925291's option INGREDIENT with value true	
+[00:00:04]: Overriding mod workshop-2281925291's option ACTIVEITEM with value true	
+[00:00:04]: Overriding mod workshop-2281925291's option Client and server options with value 0	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-dev-tools	
+[00:00:04]: Overriding mod workshop-dev-tools's option ENABLE_WELCOME with value true	
+[00:00:04]: Overriding mod workshop-dev-tools's option ENABLE_LOOT_CHEST with value false	
+[00:00:04]: Overriding mod workshop-dev-tools's option EMPTY_CHEST_TIME with value 60	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-432998076	
+[00:00:04]: Overriding mod workshop-432998076's option lightradius with value 6	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-2477889104	
+[00:00:04]: Overriding mod workshop-2477889104's option HEALTH_BADGE_CLEAR_BG with value false	
+[00:00:04]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_ORNERY with value ORANGE	
+[00:00:04]: Overriding mod workshop-2477889104's option OffsetYFine with value 0	
+[00:00:04]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_PUDGY with value PURPLE	
+[00:00:04]: Overriding mod workshop-2477889104's option ToggleKey with value KEY_T	
+[00:00:04]: Overriding mod workshop-2477889104's option ClientConfig with value false	
+[00:00:04]: Overriding mod workshop-2477889104's option BADGE_BG_OPACITY with value 100	
+[00:00:04]: Overriding mod workshop-2477889104's option SEPARATOR_POSITIONING_Y with value 1	
+[00:00:04]: Overriding mod workshop-2477889104's option ShowByDefault with value true	
+[00:00:04]: Overriding mod workshop-2477889104's option Scale with value 1	
+[00:00:04]: Overriding mod workshop-2477889104's option Theme with value TheForge	
+[00:00:04]: Overriding mod workshop-2477889104's option OffsetXMult with value 1	
+[00:00:04]: Overriding mod workshop-2477889104's option SEPARATOR_POSITIONING_X with value 1	
+[00:00:04]: Overriding mod workshop-2477889104's option SEPARATOR_BADGE_COLORS with value 1	
+[00:00:04]: Overriding mod workshop-2477889104's option SEPARATOR_GENERAL with value 1	
+[00:00:04]: Overriding mod workshop-2477889104's option COLOR_TIMER with value GREEN	
+[00:00:04]: Overriding mod workshop-2477889104's option COLOR_OBEDIENCE with value RED	
+[00:00:04]: Overriding mod workshop-2477889104's option GapModifier with value 0	
+[00:00:04]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_DEFAULT with value BEIGE	
+[00:00:04]: Overriding mod workshop-2477889104's option OffsetYMult with value 1	
+[00:00:04]: Overriding mod workshop-2477889104's option HungerThreshold with value 15	
+[00:00:04]: Overriding mod workshop-2477889104's option BADGE_BG_BRIGHTNESS with value 60	
+[00:00:04]: Overriding mod workshop-2477889104's option OffsetXFine with value 0	
+[00:00:04]: Overriding mod workshop-2477889104's option EnableSounds with value false	
+[00:00:04]: Overriding mod workshop-2477889104's option OffsetX with value 0	
+[00:00:04]: Overriding mod workshop-2477889104's option OffsetY with value 0	
+[00:00:04]: Overriding mod workshop-2477889104's option SEPARATOR_BADGE_SETTINGS with value 1	
+[00:00:04]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_RIDER with value BLUE	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-375850593	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-466732225	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-882901958	
+[00:00:04]: Registering Mods:
+[00:00:04]:    Registering Mod workshop-2477889104
+[00:00:04]:    Registering Mod workshop-dev-tools
+[00:00:04]:    Registering Mod workshop-959893638
+[00:00:04]:    Registering Mod workshop-1981571875
+[00:00:04]:    Registering Mod workshop-432998076
+[00:00:04]:    Registering Mod workshop-466732225
+[00:00:04]:    Registering Mod workshop-501385076
+[00:00:04]:    Registering Mod workshop-362175979
+[00:00:04]:    Registering Mod workshop-3383078008
+[00:00:04]:    Registering Mod workshop-2281925291
+[00:00:04]: Mods registered.
+[00:00:04]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modmain.lua	
+[00:00:04]: Mod: workshop-dev-tools (BrazukaBR Mod)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-dev-tools (BrazukaBR Mod)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-dev-tools (BrazukaBR Mod)	Loading modmain.lua	
+[00:00:04]: Mod: workshop-959893638 (Chester and Spiders Fix)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-959893638 (Chester and Spiders Fix)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-959893638 (Chester and Spiders Fix)	Loading modmain.lua	
+[00:00:04]: Mod: workshop-1981571875 (Discord Button)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-1981571875 (Discord Button)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-1981571875 (Discord Button)	Loading modmain.lua	
+[00:00:04]: modimport: ../mods/workshop-1981571875/main	
+[00:00:04]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Loading modmain.lua	
+[00:00:04]: Warning: function Recipe in modmain is deprecated, please use AddRecipe	
+[00:00:04]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	pumpkin_lantern	
+[00:00:04]: Mod: workshop-466732225 (No Thermal Stone Durability)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-466732225 (No Thermal Stone Durability)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-466732225 (No Thermal Stone Durability)	Loading modmain.lua	
+[00:00:04]: Mod: workshop-501385076 (Quick Pick)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-501385076 (Quick Pick)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-501385076 (Quick Pick)	Loading modmain.lua	
+[00:00:04]: Mod: workshop-362175979 (Wormhole Marks)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-362175979 (Wormhole Marks)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-362175979 (Wormhole Marks)	Loading modmain.lua	
+[00:00:04]: Mod: workshop-3383078008 (Simple Storage)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-3383078008 (Simple Storage)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-3383078008 (Simple Storage)	Loading modmain.lua	
+[00:00:04]: modimport: ../mods/workshop-3383078008/main/hook	
+[00:00:04]: modimport: ../mods/workshop-3383078008/main/preview	
+[00:00:04]: modimport: ../mods/workshop-3383078008/main/rpc	
+[00:00:04]: modimport: ../mods/workshop-3383078008/main/actions	
+[00:00:04]: modimport: ../mods/workshop-3383078008/main/ui	
+[00:00:04]: modimport: ../mods/workshop-3383078008/main/controller	
+[00:00:04]: Mod: workshop-2281925291 (Finder Redux)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-2281925291 (Finder Redux)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-2281925291 (Finder Redux)	Loading modmain.lua	
+[00:00:04]: modimport: ../mods/workshop-2281925291/main.lua	
+[00:00:04]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:04]: LOADING LUA SUCCESS
+[00:00:04]: Registering Server mod namespace "finder_redux"
+[00:00:04]: Registering Server mod namespace "simplestorage"
+[00:00:04]: Registering Client mod namespace "finder_redux"
+[00:00:04]: Registering Client mod namespace "simplestorage"
+[00:00:04]: PlayerDeaths could not load morgue	
+[00:00:04]: PlayerHistory could not load player_history	
+[00:00:04]: ServerPreferences could not load server_preferences	
+[00:00:04]: ConsoleScreenSettings could not load consolescreen	
+[00:00:04]: bloom_enabled	true	
+[00:00:04]: OnFilesLoaded()	
+[00:00:04]: OnUpdatePurchaseStateComplete	
+[00:00:04]: Loading world: session/57B286845664D5DD/0000000009	
+[00:00:04]: Save file is at version 5.21	
+[00:00:04]: Klump load on boot started.	
+[00:00:04]: Klump files loaded: 	0	
+[00:00:04]: 	Unload FE	
+[00:00:04]: 	Unload FE done	
+[00:00:05]: Mod: workshop-2477889104 (Beefalo Status Bar)	Registering prefabs	
+[00:00:05]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Registering default mod prefab	
+[00:00:05]: Mod: workshop-dev-tools (BrazukaBR Mod)	Registering prefabs	
+[00:00:05]: Mod: workshop-dev-tools (BrazukaBR Mod)	  Registering default mod prefab	
+[00:00:05]: Mod: workshop-959893638 (Chester and Spiders Fix)	Registering prefabs	
+[00:00:05]: Mod: workshop-959893638 (Chester and Spiders Fix)	  Registering default mod prefab	
+[00:00:05]: Mod: workshop-1981571875 (Discord Button)	Registering prefabs	
+[00:00:05]: Mod: workshop-1981571875 (Discord Button)	  Registering default mod prefab	
+[00:00:05]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Registering prefabs	
+[00:00:05]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Registering prefab file: prefabs/pumpkin_lantern	
+[00:00:05]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	    pumpkin_lantern	
+[00:00:05]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	    pumpkin_lantern_placer	
+[00:00:05]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Registering default mod prefab	
+[00:00:05]: Mod: workshop-466732225 (No Thermal Stone Durability)	Registering prefabs	
+[00:00:05]: Mod: workshop-466732225 (No Thermal Stone Durability)	  Registering default mod prefab	
+[00:00:05]: Mod: workshop-501385076 (Quick Pick)	Registering prefabs	
+[00:00:05]: Mod: workshop-501385076 (Quick Pick)	  Registering default mod prefab	
+[00:00:05]: Mod: workshop-362175979 (Wormhole Marks)	Registering prefabs	
+[00:00:05]: Mod: workshop-362175979 (Wormhole Marks)	  Registering default mod prefab	
+[00:00:05]: Mod: workshop-3383078008 (Simple Storage)	Registering prefabs	
+[00:00:05]: Mod: workshop-3383078008 (Simple Storage)	  Registering prefab file: prefabs/terminalconnector	
+[00:00:05]: Mod: workshop-3383078008 (Simple Storage)	    terminalconnector	
+[00:00:05]: Mod: workshop-3383078008 (Simple Storage)	    terminalconnector_placer	
+[00:00:05]: Mod: workshop-3383078008 (Simple Storage)	  Registering default mod prefab	
+[00:00:05]: Mod: workshop-2281925291 (Finder Redux)	Registering prefabs	
+[00:00:05]: Mod: workshop-2281925291 (Finder Redux)	  Registering default mod prefab	
+[00:00:05]: 	LOAD BE	
+[00:00:12]: 	LOAD BE: done	
+[00:00:12]: Begin Session: 57B286845664D5DD
+[00:00:12]: saving to server_temp/server_save	
+[00:00:12]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_1.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_2.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_3.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_4.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_5.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_6.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_7.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_8.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_9.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_10.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_11.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_12.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_13.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_14.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_15.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_16.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_17.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_18.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_19.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_20.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_21.xml )
+[00:00:12]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_22.xml )
+[00:00:12]: Loading 19 new character(s)	
+[00:00:12]: Total 19 character(s) loaded	
+[00:00:15]: Loading Nav Grid	
+[00:00:15]: World generated on build 706363 with save version: 5.21, using seed: 1069073647	
+[00:00:15]: setting 	summerlength	15	
+[00:00:15]: setting 	cavemoonphase	new	
+[00:00:15]: setting 	iscavefullmoon	false	
+[00:00:15]: setting 	isnightmaredawn	false	
+[00:00:15]: setting 	elapseddaysinseason	0	
+[00:00:15]: setting 	isfullmoon	false	
+[00:00:15]: setting 	moisture	77.60311126709	
+[00:00:15]: setting 	springlength	20	
+[00:00:15]: setting 	islunarhailing	false	
+[00:00:15]: setting 	isnightmarewild	false	
+[00:00:15]: setting 	nightmaretimeinphase	0.86222430335151	
+[00:00:15]: setting 	precipitationrate	0	
+[00:00:15]: setting 	iswet	false	
+[00:00:15]: setting 	isnewmoon	false	
+[00:00:15]: setting 	israining	false	
+[00:00:15]: setting 	iswinter	false	
+[00:00:15]: setting 	isnightmarewarn	false	
+[00:00:15]: setting 	precipitation	none	
+[00:00:15]: setting 	iscavewaxingmoon	true	
+[00:00:15]: setting 	isacidraining	false	
+[00:00:15]: setting 	moonphase	new	
+[00:00:15]: setting 	remainingdaysinseason	20	
+[00:00:15]: setting 	temperature	18.339187262259	
+[00:00:15]: setting 	wetness	0	
+[00:00:15]: setting 	cycles	0	
+[00:00:15]: setting 	moistureceil	732.88342285156	
+[00:00:15]: setting 	isday	false	
+[00:00:15]: setting 	winterlength	15	
+[00:00:15]: setting 	season	autumn	
+[00:00:15]: setting 	iswaxingmoon	true	
+[00:00:15]: setting 	isalterawake	false	
+[00:00:15]: setting 	isnightmarecalm	true	
+[00:00:15]: setting 	isnight	true	
+[00:00:15]: setting 	isdusk	false	
+[00:00:15]: setting 	isspring	false	
+[00:00:15]: setting 	isautumn	true	
+[00:00:15]: setting 	iscaveday	false	
+[00:00:15]: setting 	lunarhaillevel	0	
+[00:00:15]: setting 	pop	0.10588738788107	
+[00:00:15]: setting 	snowlevel	0	
+[00:00:15]: setting 	issnowcovered	false	
+[00:00:15]: setting 	autumnlength	20	
+[00:00:15]: setting 	phase	night	
+[00:00:15]: setting 	nightmaretime	310.40074920654	
+[00:00:15]: setting 	issnowing	false	
+[00:00:15]: setting 	iscavedusk	true	
+[00:00:15]: setting 	nightmarephase	calm	
+[00:00:15]: setting 	timeinphase	0.18108851114909	
+[00:00:15]: setting 	seasonprogress	0.5	
+[00:00:15]: setting 	iscavenight	false	
+[00:00:15]: setting 	iscavenewmoon	false	
+[00:00:15]: setting 	issummer	false	
+[00:00:15]: setting 	cavephase	dusk	
+[00:00:15]: setting 	time	0.56790819168091	
+[00:00:15]: [Shard] Secondary shard is waiting for LUA...
+[00:00:17]: Reconstructing topology	
+[00:00:17]: 	...Sorting points	
+[00:00:17]: 	...Sorting edges	
+[00:00:17]: 	...Connecting nodes	
+[00:00:17]: 	...Validating connections	
+[00:00:17]: 	...Housekeeping	
+[00:00:17]: 	...Done!	
+[00:00:17]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":1,"season":"autumn"}}	
+[00:00:17]: 1 uploads added to server. From server_temp
+[00:00:17]: About to start a shard with these settings:
+[00:00:17]:   ShardName: Caves
+[00:00:17]:   ShardID: 556073706
+[00:00:17]:   ShardRole: SECONDARY
+[00:00:17]:   MasterHost: 127.0.0.1
+[00:00:17]:   MasterBind: (null)
+[00:00:17]:   MasterPort: 10998
+[00:00:17]: [Shard] Connecting to master...
+[00:00:17]: Telling Client our new session identifier: 57B286845664D5DD
+[00:00:17]: Check for write access: TRUE
+[00:00:17]: Check for read access: TRUE
+[00:00:17]: Available disk space for save files: 2256 MB
+[00:00:17]: ModIndex: Load sequence finished successfully.	
+[00:00:17]: Reset() returning
+[00:00:17]: [Shard] Sending secondary shard information to master...
+[00:00:17]: Validating portal[10] <-> 1[10] (inactive)	
+[00:00:17]: Validating portal[9] <-> 1[9] (inactive)	
+[00:00:17]: Validating portal[6] <-> 1[6] (inactive)	
+[00:00:17]: Validating portal[4] <-> 1[4] (inactive)	
+[00:00:17]: Validating portal[7] <-> 1[7] (inactive)	
+[00:00:17]: Validating portal[oceanwhirlbigportal] <-> 1[oceanwhirlbigportal] (inactive)	
+[00:00:17]: Validating portal[1] <-> 1[1] (inactive)	
+[00:00:17]: Validating portal[5] <-> 1[5] (inactive)	
+[00:00:17]: Validating portal[2] <-> 1[2] (inactive)	
+[00:00:17]: Validating portal[8] <-> 1[8] (inactive)	
+[00:00:17]: Validating portal[3] <-> 1[3] (inactive)	
+[00:00:17]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":1,"season":"autumn"}}	
+[00:00:17]: Received MasterInfoPacket row 0894451092accca1630a830cc81018a2 region us-east-1
+[00:00:17]: Obtaining secondary shard IP from us-east-1 lobby
+[00:00:18]: [Shard] secondary shard is now ready!
+[00:00:18]: World 1(Master) is now connected	
+[00:00:18]: Validating portal[10] <-> 1[10] (active)	
+[00:00:18]: Validating portal[9] <-> 1[9] (active)	
+[00:00:18]: Validating portal[6] <-> 1[6] (active)	
+[00:00:18]: Validating portal[4] <-> 1[4] (active)	
+[00:00:18]: Validating portal[7] <-> 1[7] (active)	
+[00:00:18]: Validating portal[oceanwhirlbigportal] <-> 1[oceanwhirlbigportal] (disabled)	
+[00:00:18]: Validating portal[1] <-> 1[1] (active)	
+[00:00:18]: Validating portal[5] <-> 1[5] (active)	
+[00:00:18]: Validating portal[2] <-> 1[2] (active)	
+[00:00:18]: Validating portal[8] <-> 1[8] (active)	
+[00:00:18]: Validating portal[3] <-> 1[3] (active)	
+[00:00:19]: [Shard] secondary shard LUA is now ready!
+[00:00:19]: Sim paused
+[00:25:18]: Sim unpaused
+[00:25:32]: Server Autopaused	
+[00:26:28]: Server Unpaused	
+[00:27:17]: Server Autopaused	
+[00:28:01]: Server Unpaused	
+[00:28:25]: [Shard] We have been disconnected from the master. Waiting to reconnect...
+[00:28:25]: Sim paused
+[00:28:30]: About to start a shard with these settings:
+[00:28:30]:   ShardName: Caves
+[00:28:30]:   ShardID: 556073706
+[00:28:30]:   ShardRole: SECONDARY
+[00:28:30]:   MasterHost: 127.0.0.1
+[00:28:30]:   MasterBind: (null)
+[00:28:30]:   MasterPort: 10998
+[00:28:30]: [Shard] Connecting to master...
+[00:28:33]: [Shard] Sending secondary shard information to master...
+[00:28:34]: Received MasterInfoPacket row 6537acbc772ac7896f9bcb36cbfe7d0b region us-east-1
+[00:28:34]: Obtaining secondary shard IP from us-east-1 lobby
+[00:28:35]: [Shard] secondary shard is now ready!
+[00:28:35]: Synchronizing backward to master snapshot 9	
+[00:28:35]: World 1(Master) is now connected	
+[00:28:35]: Validating portal[10] <-> 1[10] (active)	
+[00:28:35]: Validating portal[9] <-> 1[9] (active)	
+[00:28:35]: Validating portal[6] <-> 1[6] (active)	
+[00:28:35]: Validating portal[4] <-> 1[4] (active)	
+[00:28:35]: Validating portal[7] <-> 1[7] (active)	
+[00:28:35]: Validating portal[oceanwhirlbigportal] <-> 1[oceanwhirlbigportal] (disabled)	
+[00:28:35]: Validating portal[1] <-> 1[1] (active)	
+[00:28:35]: Validating portal[5] <-> 1[5] (active)	
+[00:28:35]: Validating portal[2] <-> 1[2] (active)	
+[00:28:35]: Validating portal[8] <-> 1[8] (active)	
+[00:28:35]: Validating portal[3] <-> 1[3] (active)	
+[00:28:35]: Sim unpaused
+[00:28:35]: Collecting garbage...
+[00:28:35]: lua_gc took 0.15 seconds
+[00:28:35]: ~ShardLuaProxy()
+[00:28:35]: ~cEventLeaderboardProxy()
+[00:28:35]: ~ItemServerLuaProxy()
+[00:28:35]: ~InventoryLuaProxy()
+[00:28:35]: ~NetworkLuaProxy()
+[00:28:35]: ~SimLuaProxy()
+[00:28:35]: lua_close took 0.24 seconds
+[00:28:35]: ReleaseAll
+[00:28:35]: ReleaseAll Finished
+[00:28:35]: cGame::StartPlaying
+[00:28:35]: AppVersion::GetArchitecture() x32
+[00:28:35]: LOADING LUA
+[00:28:35]: DoLuaFile scripts/main.lua
+[00:28:35]: DoLuaFile loading buffer scripts/main.lua
+[00:28:36]:   taskgrouplist:	default	Together	
+[00:28:36]:   taskgrouplist:	classic	Classic	
+[00:28:36]:   taskgrouplist:	cave_default	Underground	
+[00:28:36]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:28:36]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:28:36]: Running main.lua
+	
+[00:28:36]: loaded modindex	
+[00:28:36]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:28:36]: SUCCESS: Loaded modoverrides.lua	
+[00:28:36]: modoverrides.lua enabling workshop-959893638	
+[00:28:36]: modoverrides.lua enabling workshop-1981571875	
+[00:28:36]: modoverrides.lua enabling workshop-3383078008	
+[00:28:36]: modoverrides.lua enabling workshop-362175979	
+[00:28:36]: modoverrides.lua enabling workshop-501385076	
+[00:28:36]: modoverrides.lua enabling workshop-2281925291	
+[00:28:36]: modoverrides.lua enabling workshop-dev-tools	
+[00:28:36]: modoverrides.lua enabling workshop-432998076	
+[00:28:36]: modoverrides.lua enabling workshop-2477889104	
+[00:28:36]: modoverrides.lua enabling workshop-466732225	
+[00:28:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3383078008	
+[00:28:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-432998076	
+[00:28:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-501385076	
+[00:28:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-466732225	
+[00:28:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:28:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-dev-tools	
+[00:28:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2477889104	
+[00:28:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1981571875	
+[00:28:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-959893638	
+[00:28:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2281925291	
+[00:28:36]: Could not load mod_config_data/modconfiguration_workshop-3383078008	
+[00:28:36]: Loading mod: workshop-3383078008 (Simple Storage) Version:1.2.11	
+[00:28:36]: Could not load mod_config_data/modconfiguration_workshop-432998076	
+[00:28:36]: Loading mod: workshop-432998076 (Infinite Pumpkin Lantern) Version:1.4	
+[00:28:36]: Could not load mod_config_data/modconfiguration_workshop-501385076	
+[00:28:36]: Loading mod: workshop-501385076 (Quick Pick) Version:1.4.0	
+[00:28:36]: Could not load mod_config_data/modconfiguration_workshop-466732225	
+[00:28:36]: Loading mod: workshop-466732225 (No Thermal Stone Durability) Version:full 4	
+[00:28:36]: Could not load mod_config_data/modconfiguration_workshop-362175979	
+[00:28:36]: Loading mod: workshop-362175979 (Wormhole Marks) Version:1.4.5	
+[00:28:36]: Could not load mod_config_data/modconfiguration_workshop-dev-tools	
+[00:28:36]: Loading mod: workshop-dev-tools (BrazukaBR Mod) Version:1.3	
+[00:28:36]: Could not load mod_config_data/modconfiguration_workshop-2477889104	
+[00:28:36]: Loading mod: workshop-2477889104 (Beefalo Status Bar) Version:1.4.0	
+[00:28:36]: Could not load mod_config_data/modconfiguration_workshop-1981571875	
+[00:28:36]: Loading mod: workshop-1981571875 (Discord Button) Version:1.1	
+[00:28:36]: Could not load mod_config_data/modconfiguration_workshop-959893638	
+[00:28:36]: Loading mod: workshop-959893638 (Chester and Spiders Fix) Version:2.0	
+[00:28:36]: Could not load mod_config_data/modconfiguration_workshop-2281925291	
+[00:28:36]: Loading mod: workshop-2281925291 (Finder Redux) Version:1.1	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-347079953	
+[00:28:36]: Overriding mod workshop-347079953's option DFV_Language with value EN	
+[00:28:36]: Overriding mod workshop-347079953's option DFV_MinimalMode with value default	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-959893638	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-1981571875	
+[00:28:36]: Overriding mod workshop-1981571875's option URL with value https://discord.gg/PKKNqZdqN2	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-3383078008	
+[00:28:36]: Overriding mod workshop-3383078008's option linkradius with value 15	
+[00:28:36]: Overriding mod workshop-3383078008's option performance with value true	
+[00:28:36]: Overriding mod workshop-3383078008's option tech2 with value false	
+[00:28:36]: Overriding mod workshop-3383078008's option null with value 0	
+[00:28:36]: Overriding mod workshop-3383078008's option wirelessterminal with value false	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-362175979	
+[00:28:36]: Overriding mod workshop-362175979's option Draw over FoW with value disabled	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-501385076	
+[00:28:36]: Overriding mod workshop-501385076's option quick_pick_cactus with value true	
+[00:28:36]: Overriding mod workshop-501385076's option quick_pick_plant_normal_ground with value true	
+[00:28:36]: Overriding mod workshop-501385076's option quick_cook_on_fire with value true	
+[00:28:36]: Overriding mod workshop-501385076's option quick_harvest with value true	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-2281925291	
+[00:28:36]: Overriding mod workshop-2281925291's option TINT with value 1	
+[00:28:36]: Overriding mod workshop-2281925291's option INGREDIENT with value true	
+[00:28:36]: Overriding mod workshop-2281925291's option ACTIVEITEM with value true	
+[00:28:36]: Overriding mod workshop-2281925291's option Client and server options with value 0	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-dev-tools	
+[00:28:36]: Overriding mod workshop-dev-tools's option ENABLE_WELCOME with value true	
+[00:28:36]: Overriding mod workshop-dev-tools's option ENABLE_LOOT_CHEST with value false	
+[00:28:36]: Overriding mod workshop-dev-tools's option EMPTY_CHEST_TIME with value 60	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-432998076	
+[00:28:36]: Overriding mod workshop-432998076's option lightradius with value 6	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-2477889104	
+[00:28:36]: Overriding mod workshop-2477889104's option HEALTH_BADGE_CLEAR_BG with value false	
+[00:28:36]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_ORNERY with value ORANGE	
+[00:28:36]: Overriding mod workshop-2477889104's option OffsetYFine with value 0	
+[00:28:36]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_PUDGY with value PURPLE	
+[00:28:36]: Overriding mod workshop-2477889104's option ToggleKey with value KEY_T	
+[00:28:36]: Overriding mod workshop-2477889104's option ClientConfig with value false	
+[00:28:36]: Overriding mod workshop-2477889104's option BADGE_BG_OPACITY with value 100	
+[00:28:36]: Overriding mod workshop-2477889104's option SEPARATOR_POSITIONING_Y with value 1	
+[00:28:36]: Overriding mod workshop-2477889104's option ShowByDefault with value true	
+[00:28:36]: Overriding mod workshop-2477889104's option Scale with value 1	
+[00:28:36]: Overriding mod workshop-2477889104's option Theme with value TheForge	
+[00:28:36]: Overriding mod workshop-2477889104's option OffsetXMult with value 1	
+[00:28:36]: Overriding mod workshop-2477889104's option SEPARATOR_POSITIONING_X with value 1	
+[00:28:36]: Overriding mod workshop-2477889104's option SEPARATOR_BADGE_COLORS with value 1	
+[00:28:36]: Overriding mod workshop-2477889104's option SEPARATOR_GENERAL with value 1	
+[00:28:36]: Overriding mod workshop-2477889104's option COLOR_TIMER with value GREEN	
+[00:28:36]: Overriding mod workshop-2477889104's option COLOR_OBEDIENCE with value RED	
+[00:28:36]: Overriding mod workshop-2477889104's option GapModifier with value 0	
+[00:28:36]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_DEFAULT with value BEIGE	
+[00:28:36]: Overriding mod workshop-2477889104's option OffsetYMult with value 1	
+[00:28:36]: Overriding mod workshop-2477889104's option HungerThreshold with value 15	
+[00:28:36]: Overriding mod workshop-2477889104's option BADGE_BG_BRIGHTNESS with value 60	
+[00:28:36]: Overriding mod workshop-2477889104's option OffsetXFine with value 0	
+[00:28:36]: Overriding mod workshop-2477889104's option EnableSounds with value false	
+[00:28:36]: Overriding mod workshop-2477889104's option OffsetX with value 0	
+[00:28:36]: Overriding mod workshop-2477889104's option OffsetY with value 0	
+[00:28:36]: Overriding mod workshop-2477889104's option SEPARATOR_BADGE_SETTINGS with value 1	
+[00:28:36]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_RIDER with value BLUE	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-375850593	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-466732225	
+[00:28:36]: applying configuration_options from modoverrides.lua to mod workshop-882901958	
+[00:28:36]: Registering Mods:
+[00:28:36]:    Registering Mod workshop-2477889104
+[00:28:36]:    Registering Mod workshop-dev-tools
+[00:28:36]:    Registering Mod workshop-959893638
+[00:28:36]:    Registering Mod workshop-1981571875
+[00:28:36]:    Registering Mod workshop-432998076
+[00:28:36]:    Registering Mod workshop-466732225
+[00:28:36]:    Registering Mod workshop-501385076
+[00:28:36]:    Registering Mod workshop-362175979
+[00:28:36]:    Registering Mod workshop-3383078008
+[00:28:36]:    Registering Mod workshop-2281925291
+[00:28:36]: Mods registered.
+[00:28:36]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modworldgenmain.lua	
+[00:28:36]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:28:36]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modmain.lua	
+[00:28:36]: Mod: workshop-dev-tools (BrazukaBR Mod)	Loading modworldgenmain.lua	
+[00:28:36]: Mod: workshop-dev-tools (BrazukaBR Mod)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:28:36]: Mod: workshop-dev-tools (BrazukaBR Mod)	Loading modmain.lua	
+[00:28:36]: Mod: workshop-959893638 (Chester and Spiders Fix)	Loading modworldgenmain.lua	
+[00:28:36]: Mod: workshop-959893638 (Chester and Spiders Fix)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:28:36]: Mod: workshop-959893638 (Chester and Spiders Fix)	Loading modmain.lua	
+[00:28:36]: Mod: workshop-1981571875 (Discord Button)	Loading modworldgenmain.lua	
+[00:28:36]: Mod: workshop-1981571875 (Discord Button)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:28:36]: Mod: workshop-1981571875 (Discord Button)	Loading modmain.lua	
+[00:28:36]: modimport: ../mods/workshop-1981571875/main	
+[00:28:36]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Loading modworldgenmain.lua	
+[00:28:36]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:28:36]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Loading modmain.lua	
+[00:28:36]: Warning: function Recipe in modmain is deprecated, please use AddRecipe	
+[00:28:36]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	pumpkin_lantern	
+[00:28:36]: Mod: workshop-466732225 (No Thermal Stone Durability)	Loading modworldgenmain.lua	
+[00:28:36]: Mod: workshop-466732225 (No Thermal Stone Durability)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:28:36]: Mod: workshop-466732225 (No Thermal Stone Durability)	Loading modmain.lua	
+[00:28:36]: Mod: workshop-501385076 (Quick Pick)	Loading modworldgenmain.lua	
+[00:28:36]: Mod: workshop-501385076 (Quick Pick)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:28:36]: Mod: workshop-501385076 (Quick Pick)	Loading modmain.lua	
+[00:28:36]: Mod: workshop-362175979 (Wormhole Marks)	Loading modworldgenmain.lua	
+[00:28:36]: Mod: workshop-362175979 (Wormhole Marks)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:28:36]: Mod: workshop-362175979 (Wormhole Marks)	Loading modmain.lua	
+[00:28:36]: Mod: workshop-3383078008 (Simple Storage)	Loading modworldgenmain.lua	
+[00:28:36]: Mod: workshop-3383078008 (Simple Storage)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:28:36]: Mod: workshop-3383078008 (Simple Storage)	Loading modmain.lua	
+[00:28:36]: modimport: ../mods/workshop-3383078008/main/hook	
+[00:28:36]: modimport: ../mods/workshop-3383078008/main/preview	
+[00:28:36]: modimport: ../mods/workshop-3383078008/main/rpc	
+[00:28:36]: modimport: ../mods/workshop-3383078008/main/actions	
+[00:28:36]: modimport: ../mods/workshop-3383078008/main/ui	
+[00:28:36]: modimport: ../mods/workshop-3383078008/main/controller	
+[00:28:36]: Mod: workshop-2281925291 (Finder Redux)	Loading modworldgenmain.lua	
+[00:28:36]: Mod: workshop-2281925291 (Finder Redux)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:28:36]: Mod: workshop-2281925291 (Finder Redux)	Loading modmain.lua	
+[00:28:36]: modimport: ../mods/workshop-2281925291/main.lua	
+[00:28:36]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:28:36]: LOADING LUA SUCCESS
+[00:28:36]: Registering Server mod namespace "finder_redux"
+[00:28:36]: Registering Server mod namespace "simplestorage"
+[00:28:36]: Registering Client mod namespace "finder_redux"
+[00:28:36]: Registering Client mod namespace "simplestorage"
+[00:28:36]: PlayerDeaths could not load morgue	
+[00:28:36]: PlayerHistory could not load player_history	
+[00:28:36]: ServerPreferences could not load server_preferences	
+[00:28:36]: ConsoleScreenSettings could not load consolescreen	
+[00:28:36]: bloom_enabled	true	
+[00:28:36]: OnFilesLoaded()	
+[00:28:36]: OnUpdatePurchaseStateComplete	
+[00:28:36]: Loading world: session/57B286845664D5DD/0000000009	
+[00:28:36]: Save file is at version 5.21	
+[00:28:36]: Klump load on boot started.	
+[00:28:36]: Klump files loaded: 	0	
+[00:28:36]: 	Unload characters	
+[00:28:36]: 	BE assets already loaded	
+[00:28:37]: Mod: workshop-2477889104 (Beefalo Status Bar)	Registering prefabs	
+[00:28:37]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Registering default mod prefab	
+[00:28:37]: Mod: workshop-dev-tools (BrazukaBR Mod)	Registering prefabs	
+[00:28:37]: Mod: workshop-dev-tools (BrazukaBR Mod)	  Registering default mod prefab	
+[00:28:37]: Mod: workshop-959893638 (Chester and Spiders Fix)	Registering prefabs	
+[00:28:37]: Mod: workshop-959893638 (Chester and Spiders Fix)	  Registering default mod prefab	
+[00:28:37]: Mod: workshop-1981571875 (Discord Button)	Registering prefabs	
+[00:28:37]: Mod: workshop-1981571875 (Discord Button)	  Registering default mod prefab	
+[00:28:37]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Registering prefabs	
+[00:28:37]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Registering prefab file: prefabs/pumpkin_lantern	
+[00:28:37]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	    pumpkin_lantern	
+[00:28:37]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	    pumpkin_lantern_placer	
+[00:28:37]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Registering default mod prefab	
+[00:28:37]: Mod: workshop-466732225 (No Thermal Stone Durability)	Registering prefabs	
+[00:28:37]: Mod: workshop-466732225 (No Thermal Stone Durability)	  Registering default mod prefab	
+[00:28:37]: Mod: workshop-501385076 (Quick Pick)	Registering prefabs	
+[00:28:37]: Mod: workshop-501385076 (Quick Pick)	  Registering default mod prefab	
+[00:28:37]: Mod: workshop-362175979 (Wormhole Marks)	Registering prefabs	
+[00:28:37]: Mod: workshop-362175979 (Wormhole Marks)	  Registering default mod prefab	
+[00:28:37]: Mod: workshop-3383078008 (Simple Storage)	Registering prefabs	
+[00:28:37]: Mod: workshop-3383078008 (Simple Storage)	  Registering prefab file: prefabs/terminalconnector	
+[00:28:37]: Mod: workshop-3383078008 (Simple Storage)	    terminalconnector	
+[00:28:37]: Mod: workshop-3383078008 (Simple Storage)	    terminalconnector_placer	
+[00:28:37]: Mod: workshop-3383078008 (Simple Storage)	  Registering default mod prefab	
+[00:28:37]: Mod: workshop-2281925291 (Finder Redux)	Registering prefabs	
+[00:28:37]: Mod: workshop-2281925291 (Finder Redux)	  Registering default mod prefab	
+[00:28:37]: Begin Session: 57B286845664D5DD
+[00:28:37]: Stomping previously assigned session identifier, two loads issued.
+[00:28:37]: saving to server_temp/server_save	
+[00:28:37]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_1.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_2.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_3.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_4.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_5.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_6.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_7.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_8.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_9.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_10.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_11.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_12.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_13.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_14.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_15.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_16.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_17.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_18.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_19.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_20.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_21.xml )
+[00:28:37]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_22.xml )
+[00:28:37]: Loading 19 new character(s)	
+[00:28:37]: Total 19 character(s) loaded	
+[00:28:40]: Loading Nav Grid	
+[00:28:40]: World generated on build 706363 with save version: 5.21, using seed: 1069073647	
+[00:28:40]: setting 	summerlength	15	
+[00:28:40]: setting 	cavemoonphase	new	
+[00:28:40]: setting 	iscavefullmoon	false	
+[00:28:40]: setting 	isnightmaredawn	false	
+[00:28:40]: setting 	elapseddaysinseason	0	
+[00:28:40]: setting 	isfullmoon	false	
+[00:28:40]: setting 	moisture	77.60311126709	
+[00:28:40]: setting 	springlength	20	
+[00:28:40]: setting 	islunarhailing	false	
+[00:28:40]: setting 	isnightmarewild	false	
+[00:28:40]: setting 	nightmaretimeinphase	0.86222430335151	
+[00:28:40]: setting 	precipitationrate	0	
+[00:28:40]: setting 	iswet	false	
+[00:28:40]: setting 	isnewmoon	false	
+[00:28:40]: setting 	israining	false	
+[00:28:40]: setting 	iswinter	false	
+[00:28:40]: setting 	isnightmarewarn	false	
+[00:28:40]: setting 	precipitation	none	
+[00:28:40]: setting 	iscavewaxingmoon	true	
+[00:28:40]: setting 	isacidraining	false	
+[00:28:40]: setting 	moonphase	new	
+[00:28:40]: setting 	remainingdaysinseason	20	
+[00:28:40]: setting 	temperature	18.339187262259	
+[00:28:40]: setting 	wetness	0	
+[00:28:40]: setting 	cycles	0	
+[00:28:40]: setting 	moistureceil	732.88342285156	
+[00:28:40]: setting 	isday	false	
+[00:28:40]: setting 	winterlength	15	
+[00:28:40]: setting 	season	autumn	
+[00:28:40]: setting 	iswaxingmoon	true	
+[00:28:40]: setting 	isalterawake	false	
+[00:28:40]: setting 	isnightmarecalm	true	
+[00:28:40]: setting 	isnight	true	
+[00:28:40]: setting 	isdusk	false	
+[00:28:40]: setting 	isspring	false	
+[00:28:40]: setting 	isautumn	true	
+[00:28:40]: setting 	iscaveday	false	
+[00:28:40]: setting 	lunarhaillevel	0	
+[00:28:40]: setting 	pop	0.10588738788107	
+[00:28:40]: setting 	snowlevel	0	
+[00:28:40]: setting 	issnowcovered	false	
+[00:28:40]: setting 	autumnlength	20	
+[00:28:40]: setting 	phase	night	
+[00:28:40]: setting 	nightmaretime	310.40074920654	
+[00:28:40]: setting 	issnowing	false	
+[00:28:40]: setting 	iscavedusk	true	
+[00:28:40]: setting 	nightmarephase	calm	
+[00:28:40]: setting 	timeinphase	0.18108851114909	
+[00:28:40]: setting 	seasonprogress	0.5	
+[00:28:40]: setting 	iscavenight	false	
+[00:28:40]: setting 	iscavenewmoon	false	
+[00:28:40]: setting 	issummer	false	
+[00:28:40]: setting 	cavephase	dusk	
+[00:28:40]: setting 	time	0.56790819168091	
+[00:28:42]: Reconstructing topology	
+[00:28:42]: 	...Sorting points	
+[00:28:42]: 	...Sorting edges	
+[00:28:42]: 	...Connecting nodes	
+[00:28:42]: 	...Validating connections	
+[00:28:42]: 	...Housekeeping	
+[00:28:42]: 	...Done!	
+[00:28:42]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":1,"season":"autumn"}}	
+[00:28:42]: 1 uploads added to server. From server_temp
+[00:28:42]: World 1(Master) is now connected	
+[00:28:42]: Telling Client our new session identifier: 57B286845664D5DD
+[00:28:42]: Check for write access: TRUE
+[00:28:42]: Check for read access: TRUE
+[00:28:42]: Available disk space for save files: 2243 MB
+[00:28:42]: ModIndex: Load sequence finished successfully.	
+[00:28:42]: Reset() returning
+[00:28:42]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":1,"season":"autumn"}}	
+[00:28:42]: Validating portal[1] <-> 1[1] (active)	
+[00:28:42]: Validating portal[5] <-> 1[5] (active)	
+[00:28:42]: Validating portal[2] <-> 1[2] (active)	
+[00:28:42]: Validating portal[8] <-> 1[8] (active)	
+[00:28:42]: Validating portal[oceanwhirlbigportal] <-> 1[oceanwhirlbigportal] (disabled)	
+[00:28:42]: Validating portal[10] <-> 1[10] (active)	
+[00:28:42]: Validating portal[9] <-> 1[9] (active)	
+[00:28:42]: Validating portal[4] <-> 1[4] (active)	
+[00:28:42]: Validating portal[7] <-> 1[7] (active)	
+[00:28:42]: Validating portal[6] <-> 1[6] (active)	
+[00:28:42]: Validating portal[3] <-> 1[3] (active)	
+[00:28:43]: Sim paused
+[00:29:46]: Sim unpaused
+[00:30:03]: [200] Account Communication Success (6)
+[00:30:03]: Received (KU_bWNfbRjN) from TokenPurpose
+[00:31:20]: Server Autopaused	
+[00:31:21]: Server Unpaused	
+[00:32:15]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":1,"season":"autumn"}}	
+[00:33:15]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":2,"season":"autumn"}}	
+[00:33:16]: Available disk space for save files: 2242 MB
+[00:33:16]: Serializing world: session/57B286845664D5DD/0000000010
+[00:33:16]: Truncating to snapshot #10...
+[00:33:16]:  - session/57B286845664D5DD/0000000004
+[00:33:16]:    1 file(s) removed
+[00:37:15]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":2,"season":"autumn"}}	
+[00:38:32]: Server Autopaused	
+[00:38:48]: Server Unpaused	
+[00:38:50]: Server Autopaused	
+[00:38:51]: Server Unpaused	
+[00:38:52]: Server Autopaused	
+[00:38:53]: Server Unpaused	
+[00:38:55]: Server Autopaused	
+[00:38:56]: Server Unpaused	
+[00:40:33]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":2,"season":"autumn"}}	
+[00:41:33]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":3,"season":"autumn"}}	
+[00:41:34]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":3,"season":"autumn"}}	
+[00:41:34]: Available disk space for save files: 2238 MB
+[00:41:34]: Serializing world: session/57B286845664D5DD/0000000011
+[00:43:59]: Server Autopaused	
+[00:44:00]: Server Unpaused	
+[00:44:10]: Sim paused
+[01:00:03]: [200] Account Communication Success (6)
+[01:00:03]: Received (KU_bWNfbRjN) from TokenPurpose
+[01:30:03]: [200] Account Communication Success (6)
+[01:30:03]: Received (KU_bWNfbRjN) from TokenPurpose
+[01:58:16]: Sim unpaused
+[01:58:41]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":3,"season":"autumn"}}	
+[01:58:56]: [WEB_PANEL] {"action":"WORLD_UPDATE","data":{"phase":"night","day":4,"season":"autumn"}}	
+[01:58:57]: Available disk space for save files: 2359 MB
+[01:58:57]: Serializing world: session/57B286845664D5DD/0000000012
+[01:58:57]: Truncating to snapshot #12...
+[01:58:57]:  - session/57B286845664D5DD/0000000006
+[01:58:57]:    1 file(s) removed
+[01:59:07]: Server Autopaused	
+[01:59:08]: Server Unpaused	
+[01:59:17]: Sim paused
+[01:59:45]: Sim unpaused
+[02:00:03]: [200] Account Communication Success (6)
+[02:00:03]: Received (KU_bWNfbRjN) from TokenPurpose
+[02:00:10]: Server Autopaused	
+[02:00:11]: Server Unpaused	
+[02:00:21]: Sim paused
+[02:01:17]: Sim unpaused
+[02:01:31]: Server Autopaused	
+[02:01:32]: Server Unpaused	
+[02:01:42]: Sim paused

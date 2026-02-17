@@ -1,0 +1,196 @@
+2026-01-20 17:31:42,464 INFO Set uid to user 0 succeeded
+2026-01-20 17:31:42,465 INFO supervisord started with pid 1
+2026-01-20 17:31:43,467 INFO spawned: 'dst-caves' with pid 93
+2026-01-20 17:31:43,468 INFO spawned: 'dst-master' with pid 94
+2026-01-20 17:31:44,542 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 17:31:44,542 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 17:32:56,239 WARN received SIGTERM indicating exit request
+2026-01-20 17:32:56,240 INFO waiting for dst-caves, dst-master to die
+2026-01-20 17:32:57,860 INFO stopped: dst-master (exit status 0)
+2026-01-20 17:32:59,007 INFO stopped: dst-caves (exit status 0)
+2026-01-20 17:33:56,531 INFO Set uid to user 0 succeeded
+2026-01-20 17:33:56,532 INFO supervisord started with pid 1
+2026-01-20 17:33:57,534 INFO spawned: 'dst-caves' with pid 36
+2026-01-20 17:33:57,535 INFO spawned: 'dst-master' with pid 37
+2026-01-20 17:33:58,616 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 17:33:58,616 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 17:34:49,197 WARN received SIGTERM indicating exit request
+2026-01-20 17:34:49,197 INFO waiting for dst-caves, dst-master to die
+2026-01-20 17:34:50,749 INFO stopped: dst-master (exit status 0)
+2026-01-20 17:34:51,889 INFO stopped: dst-caves (exit status 0)
+2026-01-20 17:42:48,298 INFO Set uid to user 0 succeeded
+2026-01-20 17:42:48,299 INFO supervisord started with pid 1
+2026-01-20 17:42:49,301 INFO spawned: 'dst-caves' with pid 119
+2026-01-20 17:42:49,302 INFO spawned: 'dst-master' with pid 120
+2026-01-20 17:42:50,382 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 17:42:50,382 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 18:08:32,336 WARN received SIGTERM indicating exit request
+2026-01-20 18:08:32,336 INFO waiting for dst-caves, dst-master to die
+2026-01-20 18:08:33,738 INFO stopped: dst-master (exit status 0)
+2026-01-20 18:08:34,913 INFO stopped: dst-caves (exit status 0)
+2026-01-20 18:11:11,934 INFO Set uid to user 0 succeeded
+2026-01-20 18:11:11,935 INFO supervisord started with pid 1
+2026-01-20 18:11:12,938 INFO spawned: 'dst-caves' with pid 119
+2026-01-20 18:11:12,939 INFO spawned: 'dst-master' with pid 120
+2026-01-20 18:11:14,126 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 18:11:14,126 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 18:13:39,714 WARN received SIGTERM indicating exit request
+2026-01-20 18:13:39,714 INFO waiting for dst-caves, dst-master to die
+2026-01-20 18:13:40,715 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 18:13:41,716 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 18:16:42,849 INFO Set uid to user 0 succeeded
+2026-01-20 18:16:42,850 INFO supervisord started with pid 1
+2026-01-20 18:16:43,852 INFO spawned: 'dst-caves' with pid 121
+2026-01-20 18:16:43,853 INFO spawned: 'dst-master' with pid 122
+2026-01-20 18:16:44,934 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 18:16:44,934 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 18:21:23,096 INFO exited: dst-master (exit status 0; expected)
+2026-01-20 18:21:24,099 INFO spawned: 'dst-master' with pid 284
+2026-01-20 18:21:25,178 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 18:38:28,084 WARN received SIGTERM indicating exit request
+2026-01-20 18:38:28,084 INFO waiting for dst-caves, dst-master to die
+2026-01-20 18:38:29,085 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 18:38:30,087 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 18:42:26,312 INFO Set uid to user 0 succeeded
+2026-01-20 18:42:26,313 INFO supervisord started with pid 1
+2026-01-20 18:42:27,315 INFO spawned: 'dst-caves' with pid 123
+2026-01-20 18:42:27,316 INFO spawned: 'dst-master' with pid 124
+2026-01-20 18:42:28,734 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 18:42:28,735 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 19:22:18,329 WARN received SIGTERM indicating exit request
+2026-01-20 19:22:18,329 INFO waiting for dst-caves, dst-master to die
+2026-01-20 19:22:19,330 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 19:22:20,332 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 19:23:12,365 INFO Set uid to user 0 succeeded
+2026-01-20 19:23:12,366 INFO supervisord started with pid 1
+2026-01-20 19:23:13,368 INFO spawned: 'dst-caves' with pid 41
+2026-01-20 19:23:13,369 INFO spawned: 'dst-master' with pid 42
+2026-01-20 19:23:14,445 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 19:23:14,445 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 19:26:54,240 WARN received SIGTERM indicating exit request
+2026-01-20 19:26:54,240 INFO waiting for dst-caves, dst-master to die
+2026-01-20 19:26:55,241 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 19:26:56,242 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 19:29:39,449 INFO Set uid to user 0 succeeded
+2026-01-20 19:29:39,450 INFO supervisord started with pid 1
+2026-01-20 19:29:40,452 INFO spawned: 'dst-caves' with pid 122
+2026-01-20 19:29:40,453 INFO spawned: 'dst-master' with pid 123
+2026-01-20 19:29:41,521 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 19:29:41,521 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 19:35:15,199 WARN received SIGTERM indicating exit request
+2026-01-20 19:35:15,200 INFO waiting for dst-caves, dst-master to die
+2026-01-20 19:35:15,200 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 19:35:15,219 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 19:41:33,460 INFO Set uid to user 0 succeeded
+2026-01-20 19:41:33,461 INFO supervisord started with pid 1
+2026-01-20 19:41:34,462 INFO spawned: 'dst-caves' with pid 124
+2026-01-20 19:41:34,463 INFO spawned: 'dst-master' with pid 125
+2026-01-20 19:41:35,554 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 19:41:35,554 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 19:48:37,764 WARN received SIGTERM indicating exit request
+2026-01-20 19:48:37,764 INFO waiting for dst-caves, dst-master to die
+2026-01-20 19:48:38,765 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 19:48:39,767 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 19:54:21,989 INFO Set uid to user 0 succeeded
+2026-01-20 19:54:21,990 INFO supervisord started with pid 1
+2026-01-20 19:54:22,992 INFO spawned: 'dst-caves' with pid 122
+2026-01-20 19:54:22,994 INFO spawned: 'dst-master' with pid 123
+2026-01-20 19:54:24,092 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 19:54:24,092 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 19:57:40,456 WARN received SIGTERM indicating exit request
+2026-01-20 19:57:40,456 INFO waiting for dst-caves, dst-master to die
+2026-01-20 19:57:41,458 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 19:57:42,459 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 19:59:22,811 INFO Set uid to user 0 succeeded
+2026-01-20 19:59:22,812 INFO supervisord started with pid 1
+2026-01-20 19:59:23,814 INFO spawned: 'dst-caves' with pid 123
+2026-01-20 19:59:23,815 INFO spawned: 'dst-master' with pid 124
+2026-01-20 19:59:25,238 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 19:59:25,239 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:01:54,706 WARN received SIGTERM indicating exit request
+2026-01-20 20:01:54,706 INFO waiting for dst-caves, dst-master to die
+2026-01-20 20:01:55,707 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 20:01:56,708 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 20:10:17,970 INFO Set uid to user 0 succeeded
+2026-01-20 20:10:17,971 INFO supervisord started with pid 1
+2026-01-20 20:10:18,973 INFO spawned: 'dst-caves' with pid 122
+2026-01-20 20:10:18,975 INFO spawned: 'dst-master' with pid 123
+2026-01-20 20:10:20,055 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:10:20,055 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:11:30,736 WARN received SIGTERM indicating exit request
+2026-01-20 20:11:30,737 INFO waiting for dst-caves, dst-master to die
+2026-01-20 20:11:31,738 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 20:11:32,739 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 20:18:45,981 INFO Set uid to user 0 succeeded
+2026-01-20 20:18:45,982 INFO supervisord started with pid 1
+2026-01-20 20:18:46,984 INFO spawned: 'dst-caves' with pid 122
+2026-01-20 20:18:46,985 INFO spawned: 'dst-master' with pid 123
+2026-01-20 20:18:48,385 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:18:48,385 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:24:31,004 WARN received SIGTERM indicating exit request
+2026-01-20 20:24:31,004 INFO waiting for dst-caves, dst-master to die
+2026-01-20 20:24:32,006 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 20:24:33,007 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 20:26:15,322 INFO Set uid to user 0 succeeded
+2026-01-20 20:26:15,323 INFO supervisord started with pid 1
+2026-01-20 20:26:16,325 INFO spawned: 'dst-caves' with pid 122
+2026-01-20 20:26:16,326 INFO spawned: 'dst-master' with pid 123
+2026-01-20 20:26:17,381 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:26:17,381 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:31:53,925 WARN received SIGTERM indicating exit request
+2026-01-20 20:31:53,926 INFO waiting for dst-caves, dst-master to die
+2026-01-20 20:31:54,927 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 20:31:55,928 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 20:38:27,020 INFO Set uid to user 0 succeeded
+2026-01-20 20:38:27,021 INFO supervisord started with pid 1
+2026-01-20 20:38:28,023 INFO spawned: 'dst-caves' with pid 122
+2026-01-20 20:38:28,024 INFO spawned: 'dst-master' with pid 123
+2026-01-20 20:38:29,094 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:38:29,094 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:40:37,777 WARN received SIGTERM indicating exit request
+2026-01-20 20:40:37,777 INFO waiting for dst-caves, dst-master to die
+2026-01-20 20:40:38,778 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 20:40:39,780 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 20:42:16,780 INFO Set uid to user 0 succeeded
+2026-01-20 20:42:16,781 INFO supervisord started with pid 1
+2026-01-20 20:42:17,784 INFO spawned: 'dst-caves' with pid 122
+2026-01-20 20:42:17,785 INFO spawned: 'dst-master' with pid 123
+2026-01-20 20:42:19,219 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:42:19,219 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:45:10,439 INFO exited: dst-master (exit status 0; expected)
+2026-01-20 20:45:11,441 INFO spawned: 'dst-master' with pid 220
+2026-01-20 20:45:12,507 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:49:27,995 WARN received SIGTERM indicating exit request
+2026-01-20 20:49:27,995 INFO waiting for dst-caves, dst-master to die
+2026-01-20 20:49:28,997 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 20:49:29,998 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 20:51:15,475 INFO Set uid to user 0 succeeded
+2026-01-20 20:51:15,476 INFO supervisord started with pid 1
+2026-01-20 20:51:16,478 INFO spawned: 'dst-caves' with pid 123
+2026-01-20 20:51:16,480 INFO spawned: 'dst-master' with pid 124
+2026-01-20 20:51:17,989 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:51:17,989 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 20:58:57,660 WARN received SIGTERM indicating exit request
+2026-01-20 20:58:57,660 INFO waiting for dst-caves, dst-master to die
+2026-01-20 20:58:58,662 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 20:58:59,663 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 21:00:58,589 INFO Set uid to user 0 succeeded
+2026-01-20 21:00:58,590 INFO supervisord started with pid 1
+2026-01-20 21:00:59,593 INFO spawned: 'dst-caves' with pid 122
+2026-01-20 21:00:59,594 INFO spawned: 'dst-master' with pid 123
+2026-01-20 21:01:01,021 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 21:01:01,022 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 21:11:57,784 WARN received SIGTERM indicating exit request
+2026-01-20 21:11:57,784 INFO waiting for dst-caves, dst-master to die
+2026-01-20 21:11:58,786 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 21:11:59,787 INFO stopped: dst-caves (terminated by SIGTERM)
+2026-01-20 21:15:05,824 INFO Set uid to user 0 succeeded
+2026-01-20 21:15:05,825 INFO supervisord started with pid 1
+2026-01-20 21:15:06,827 INFO spawned: 'dst-caves' with pid 122
+2026-01-20 21:15:06,829 INFO spawned: 'dst-master' with pid 123
+2026-01-20 21:15:08,246 INFO success: dst-caves entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 21:15:08,246 INFO success: dst-master entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-20 21:19:40,860 WARN received SIGTERM indicating exit request
+2026-01-20 21:19:40,860 INFO waiting for dst-caves, dst-master to die
+2026-01-20 21:19:41,861 INFO stopped: dst-master (terminated by SIGTERM)
+2026-01-20 21:19:42,862 INFO stopped: dst-caves (terminated by SIGTERM)

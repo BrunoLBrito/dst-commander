@@ -1,0 +1,25 @@
+# Estágio de Compilação
+FROM golang:1.21-alpine AS builder
+WORKDIR /app
+RUN apk add --no-cache git
+RUN go mod init dst-panel && \
+  go get github.com/gorilla/websocket && \
+  go get github.com/yuin/gopher-lua && \
+  go get github.com/shirou/gopsutil/v3/cpu && \
+  go get github.com/shirou/gopsutil/v3/mem
+
+COPY panel/main.go .
+# Compila o binário com um nome fixo e em uma pasta fora do WORKDIR final
+RUN go build -o /dst_commander main.go
+
+# Estágio de Execução
+FROM alpine:latest
+RUN apk add --no-cache tzdata
+WORKDIR /app
+
+# Copia o binário para o path do sistema (protegido contra volumes)
+COPY --from=builder /dst_commander /usr/local/bin/dst_commander
+
+EXPOSE 8000
+# Agora executamos o binário global
+CMD ["dst_commander"]

@@ -1,0 +1,87 @@
+[00:01:51]: [Join Announcement] _NooB_
+[00:02:03]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[00:03:45]: [Leave Announcement] _NooB_
+[02:03:41]: [Join Announcement] _NooB_
+[02:03:53]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[02:04:23]: [Death Announcement] _NooB_ was killed by Clockwork Rook. He became a spooky ghost!
+[02:04:34]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[02:10:07]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[02:10:16]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[02:52:23]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[02:52:27]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[02:53:25]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[02:53:27]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[02:53:58]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[02:54:08]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[02:56:24]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[02:56:30]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[03:15:26]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[03:15:27]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[03:18:34]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[03:18:37]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[03:21:59]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[03:22:08]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[03:22:25]: [Announcement] Performance Pack: Long-term idle ground clutter has been cleaned up
+[03:23:09]: [Leave Announcement] _NooB_
+[03:23:54]: [Join Announcement] _NooB_
+[03:24:06]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[03:31:46]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[03:31:53]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[03:32:34]: [Leave Announcement] _NooB_
+[03:33:00]: [Join Announcement] _NooB_
+[03:33:28]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[04:14:30]: [Announcement] Performance Pack: Long-term idle ground clutter has been cleaned up
+[04:17:39]: [Death Announcement] _NooB_ was killed by Clockwork Rook. He became a spooky ghost!
+[04:17:46]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[04:18:01]: [Leave Announcement] _NooB_
+[04:19:53]: [Join Announcement] _NooB_
+[04:20:05]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[04:42:17]: [Death Announcement] _NooB_ was killed by Clockwork Rook. He became a spooky ghost!
+[04:42:21]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[04:45:08]: [Leave Announcement] _NooB_
+[06:21:28]: [Join Announcement] _NooB_
+[06:21:40]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[06:22:20]: [Death Announcement] _NooB_ was killed by Clockwork Rook. He became a spooky ghost!
+[06:22:26]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[06:22:45]: [Leave Announcement] _NooB_
+[08:08:41]: [Join Announcement] _NooB_
+[08:08:53]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[08:09:14]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[08:09:21]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[08:09:37]: [Leave Announcement] _NooB_
+[08:16:51]: [Join Announcement] _NooB_
+[08:17:03]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[08:17:21]: [Death Announcement] _NooB_ was killed by Clockwork Rook. He became a spooky ghost!
+[08:17:27]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[08:17:44]: [Leave Announcement] _NooB_
+[08:32:35]: [Join Announcement] _NooB_
+[08:32:47]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[08:33:02]: [Announcement] Performance Pack: Long-term idle ground clutter has been cleaned up
+[08:33:15]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[08:33:21]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[08:33:42]: [Leave Announcement] _NooB_
+[08:44:07]: [Join Announcement] _NooB_
+[08:44:19]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[08:44:59]: [Death Announcement] _NooB_ was killed by Clockwork Rook. He became a spooky ghost!
+[08:45:09]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[08:47:14]: [Death Announcement] _NooB_ was killed by Clockwork Knight. He became a spooky ghost!
+[08:47:21]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[08:49:54]: [Death Announcement] _NooB_ was killed by Clockwork Rook. He became a spooky ghost!
+[08:49:58]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[08:51:15]: [Death Announcement] _NooB_ was killed by Clockwork Rook. He became a spooky ghost!
+[08:51:22]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[09:03:03]: [Death Announcement] _NooB_ was killed by Clockwork Knight. He became a spooky ghost!
+[09:03:09]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[09:05:09]: [Death Announcement] _NooB_ was killed by Clockwork Rook. He became a spooky ghost!
+[09:05:15]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[09:05:31]: [Leave Announcement] _NooB_
+[09:05:57]: [Join Announcement] _NooB_
+[09:06:09]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[09:07:52]: [Leave Announcement] _NooB_
+[09:10:18]: [Join Announcement] _NooB_
+[09:10:30]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[09:10:42]: [Leave Announcement] _NooB_
+[09:28:43]: [Join Announcement] _NooB_
+[09:28:55]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[09:29:38]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[09:29:41]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.

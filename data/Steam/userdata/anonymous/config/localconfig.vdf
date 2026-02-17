@@ -1,0 +1,79 @@
+"UserLocalConfigStore"
+{
+	"AppInfoChangeNumber"		"33910097"
+	"Software"
+	{
+		"Valve"
+		{
+			"Steam"
+			{
+				"apps"
+				{
+					"343050"
+					{
+						"LastPlayed"		"1771359780"
+					}
+				}
+			}
+		}
+	}
+	"UserAppConfig"
+	{
+		"343050"		"00696e7465726e616c00016f736c697374006c696e7578000808"
+	}
+	"depots"
+	{
+		"1006"
+		{
+			"CDN"
+			{
+				"alibaba.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1769136833"
+				}
+				"fastly.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1769054790"
+				}
+				"edgenext.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1769053484"
+				}
+				"steampipe.akamaized.net"
+				{
+					"token"		""
+					"Expires"		"1769136833"
+				}
+			}
+		}
+		"343052"
+		{
+			"CDN"
+			{
+				"fastly.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1769054793"
+				}
+				"alibaba.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1769136837"
+				}
+				"edgenext.cdn.steampipe.steamcontent.com"
+				{
+					"token"		""
+					"Expires"		"1769053486"
+				}
+				"steampipe.akamaized.net"
+				{
+					"token"		""
+					"Expires"		"1769136837"
+				}
+			}
+		}
+	}
+}

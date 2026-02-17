@@ -1,0 +1,2 @@
+[00:01:23]: [Join Announcement] _NooB_
+[00:01:48]: [Leave Announcement] _NooB_

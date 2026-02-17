@@ -1,0 +1,5 @@
+[00:03:08]: [Join Announcement] _NooB_
+[00:03:20]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[00:03:58]: [Death Announcement] _NooB_ was killed by Clockwork Bishop. He became a spooky ghost!
+[00:04:06]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:04:51]: [Leave Announcement] _NooB_

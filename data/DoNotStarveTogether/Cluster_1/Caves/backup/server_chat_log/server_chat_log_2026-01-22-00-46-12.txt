@@ -1,0 +1,19 @@
+[00:01:46]: [Join Announcement] _NooB_
+[00:01:57]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[00:01:57]: [Join_game Announcement] INJETADO: Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[00:02:25]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:16:59]: [Death Announcement] 💀 _NooB_ foi de Americanas por causa de Clockwork Bishop!
+[00:17:07]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:36:29]: [Leave Announcement] _NooB_
+[00:55:48]: [Join Announcement] _NooB_
+[00:55:59]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[00:55:59]: [Join_game Announcement] INJETADO: Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[00:56:11]: [Death Announcement] LUTO: _NooB_ foi de arrasta para baixo por Clockwork Bishop!
+[01:20:05]: [Join Announcement] _NooB_
+[01:20:16]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[01:20:33]: [Death Announcement] _NooB_ foi de Americanas por causa de Clockwork Bishop!
+[04:28:02]: [Join Announcement] _NooB_
+[04:28:14]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[04:28:32]: [Death Announcement] _NooB_ desinstalou a vida por causa de Clockwork Bishop!
+[04:28:42]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[04:29:33]: [Leave Announcement] _NooB_

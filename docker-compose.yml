@@ -1,0 +1,27 @@
+services:
+  dst-server:
+    build: .
+    container_name: dst-server
+    pid: 'host'
+    volumes:
+      - ./data:/data
+      - dst_pipes:/pipes # Volume compartilhado para comandos
+    ports:
+      - '10999-11000:10999-11000/udp'
+      - '12346-12347:12346-12347/udp'
+
+  dst-panel:
+    build:
+      context: .
+      dockerfile: Dockerfile.panel
+    container_name: dst-panel
+    pid: 'host'
+    volumes:
+      - ./panel:/app # Mapeia HTML e subpastas (logs/plugins serão criados aqui)
+      - dst_pipes:/pipes
+      - ./data:/data
+    ports:
+      - '8080:8000'
+    restart: always
+volumes:
+  dst_pipes:

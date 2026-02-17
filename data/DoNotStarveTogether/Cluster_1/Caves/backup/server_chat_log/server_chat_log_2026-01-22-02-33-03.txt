@@ -1,0 +1,6 @@
+[00:01:44]: [Join Announcement] _NooB_
+[00:01:56]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[00:01:56]: [Join_game Announcement] INJETADO: Seja bem-vindo(a) _NooB_ (wormwood) ao BrazukaBR!
+[00:02:14]: [Death Announcement] LUTO: _NooB_ foi de arrasta para baixo por Clockwork Rook!
+[00:02:18]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:03:53]: [Leave Announcement] _NooB_

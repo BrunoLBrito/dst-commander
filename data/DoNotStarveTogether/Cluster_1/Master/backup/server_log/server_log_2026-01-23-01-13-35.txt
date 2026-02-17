@@ -1,0 +1,1241 @@
+[00:00:00]: PersistRootStorage is now /data//DoNotStarveTogether/Cluster_1/Master/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 706363
+[00:00:00]: Current time: Fri Jan 23 01:01:24 2026
+
+[00:00:00]: System Name: Linux
+[00:00:00]: Host Name: 5d02de21f784
+[00:00:00]: Release(Kernel) Version: 6.15.0-061500-generic
+[00:00:00]: Kernel Build Timestamp: #202505260036 SMP PREEMPT_DYNAMIC Mon May 26 01:07:21 UTC 2025
+[00:00:00]: Machine Arch: x86_64
+[00:00:00]: Don't Starve Together: 706363 LINUX
+[00:00:00]: Build Date: 10617
+[00:00:00]: Mode: 32-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: -persistent_storage_root /data -cluster Cluster_1 -shard Master -ugc_directory /data/DoNotStarveTogether/Cluster_1/ugc 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: ....Done
+[00:00:00]: THREAD - started 'GAClient' (4077157184)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:0.53
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: [Steam] SteamGameServer_Init(10999, 12346)
+[00:00:00]: [Steam] SteamGameServer_Init success
+[00:00:00]: [Connect] PendingConnection::Reset(true)
+[00:00:00]: Platform: 1
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: THREAD - started 'StreamInput' (3991903040)
+[00:00:00]: OnLoadPermissionList: /data//DoNotStarveTogether/Cluster_1/blocklist.txt (Success)
+[00:00:00]: OnLoadPermissionList: /data//DoNotStarveTogether/Cluster_1/adminlist.txt (Success)
+[00:00:00]: OnLoadUserIdList: /data//DoNotStarveTogether/Cluster_1/whitelist.txt (Success)
+[00:00:00]: Token retrieved from: /data//DoNotStarveTogether/Cluster_1/cluster_token.txt
+[00:00:00]: Token retrieved from: /data//DoNotStarveTogether/Cluster_1/cluster_token.txt
+[00:00:00]: cGame::InitializeOnMainThread
+[00:00:00]: Renderer initialize: Okay
+[00:00:00]: AnimManager initialize: Okay
+[00:00:00]: Buffers initialize: Okay
+[00:00:00]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:00]: GameSpecific initialize: Okay
+[00:00:00]: cGame::StartPlaying
+[00:00:00]: AppVersion::GetArchitecture() x32
+[00:00:00]: LOADING LUA
+[00:00:00]: DoLuaFile scripts/main.lua
+[00:00:00]: DoLuaFile loading buffer scripts/main.lua
+[00:00:00]:   taskgrouplist:	default	Together	
+[00:00:00]:   taskgrouplist:	classic	Classic	
+[00:00:00]:   taskgrouplist:	cave_default	Underground	
+[00:00:00]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:00]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:00]: Running main.lua
+	
+[00:00:00]: loaded modindex	
+[00:00:00]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:00]: SUCCESS: Loaded modoverrides.lua	
+[00:00:00]: modoverrides.lua enabling workshop-2847908822	
+[00:00:00]: modoverrides.lua enabling workshop-959893638	
+[00:00:00]: modoverrides.lua enabling workshop-1981571875	
+[00:00:00]: modoverrides.lua enabling workshop-1207269058	
+[00:00:00]: modoverrides.lua enabling workshop-3383078008	
+[00:00:00]: modoverrides.lua enabling workshop-362175979	
+[00:00:00]: modoverrides.lua enabling workshop-501385076	
+[00:00:00]: modoverrides.lua enabling workshop-2281925291	
+[00:00:00]: modoverrides.lua enabling workshop-2559637840	
+[00:00:00]: modoverrides.lua enabling workshop-432998076	
+[00:00:00]: modoverrides.lua enabling workshop-2477889104	
+[00:00:00]: modoverrides.lua enabling workshop-378160973	
+[00:00:00]: modoverrides.lua enabling workshop-466732225	
+[00:00:00]: modoverrides.lua enabling workshop-1185229307	
+[00:00:00]: modoverrides.lua enabling workshop-2075943614	
+[00:00:00]: modoverrides.lua enabling workshop-374550642	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3383078008	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-432998076	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-501385076	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-466732225	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2477889104	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1981571875	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-959893638	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2281925291	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-374550642	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2559637840	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1207269058	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2075943614	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2847908822	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-3383078008_CLIENT	
+[00:00:00]: Loading mod: workshop-3383078008 (Simple Storage) Version:1.2.11	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-432998076_CLIENT	
+[00:00:00]: Loading mod: workshop-432998076 (Infinite Pumpkin Lantern) Version:1.4	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-501385076_CLIENT	
+[00:00:00]: Loading mod: workshop-501385076 (Quick Pick) Version:1.4.0	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-466732225_CLIENT	
+[00:00:00]: Loading mod: workshop-466732225 (No Thermal Stone Durability) Version:full 4	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-362175979_CLIENT	
+[00:00:00]: Loading mod: workshop-362175979 (Wormhole Marks) Version:1.4.5	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-2477889104_CLIENT	
+[00:00:00]: Loading mod: workshop-2477889104 (Beefalo Status Bar) Version:1.4.0	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-1981571875_CLIENT	
+[00:00:00]: Loading mod: workshop-1981571875 (Discord Button) Version:1.1	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-959893638_CLIENT	
+[00:00:00]: Loading mod: workshop-959893638 (Chester and Spiders Fix) Version:2.0	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-2281925291_CLIENT	
+[00:00:00]: Loading mod: workshop-2281925291 (Finder Redux) Version:1.1	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-374550642_CLIENT	
+[00:00:00]: Loading mod: workshop-374550642 (Increased Stack size) Version:1.9	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-2559637840_CLIENT	
+[00:00:00]: Loading mod: workshop-2559637840 (Hide Admin Flag(enhanced)) Version:1.0.3	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-378160973_CLIENT	
+[00:00:00]: Loading mod: workshop-378160973 (Global Positions) Version:1.7.5	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-1207269058_CLIENT	
+[00:00:00]: Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-1185229307_CLIENT	
+[00:00:00]: Loading mod: workshop-1185229307 (Epic Healthbar) Version:98	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-2075943614_CLIENT	
+[00:00:00]: Loading mod: workshop-2075943614 (Extra Equip Slots (Modified)) Version:2.0.6	
+[00:00:00]: Could not load mod_config_data/modconfiguration_workshop-2847908822_CLIENT	
+[00:00:00]: Loading mod: workshop-2847908822 (Performance Pack) Version:25-8-20	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-2847908822	
+[00:00:00]: Overriding mod workshop-2847908822's option  with value false	
+[00:00:00]: Overriding mod workshop-2847908822's option  with value false	
+[00:00:00]: Overriding mod workshop-2847908822's option  with value false	
+[00:00:00]: Overriding mod workshop-2847908822's option performance_switch with value false	
+[00:00:00]: Overriding mod workshop-2847908822's option ai1_switch with value 2	
+[00:00:00]: Overriding mod workshop-2847908822's option perf_switch with value true	
+[00:00:00]: Overriding mod workshop-2847908822's option new_player_join_switch with value false	
+[00:00:00]: Overriding mod workshop-2847908822's option compatible_switch with value false	
+[00:00:00]: Overriding mod workshop-2847908822's option stack_dis with value 10	
+[00:00:00]: Overriding mod workshop-2847908822's option performance_tips_switch with value true	
+[00:00:00]: Overriding mod workshop-2847908822's option clean_day with value 5	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-347079953	
+[00:00:00]: Overriding mod workshop-347079953's option DFV_Language with value EN	
+[00:00:00]: Overriding mod workshop-347079953's option DFV_MinimalMode with value default	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-959893638	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-1981571875	
+[00:00:00]: Overriding mod workshop-1981571875's option URL with value https://discord.gg/PKKNqZdqN2	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-1207269058	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-3383078008	
+[00:00:00]: Overriding mod workshop-3383078008's option linkradius with value 15	
+[00:00:00]: Overriding mod workshop-3383078008's option performance with value true	
+[00:00:00]: Overriding mod workshop-3383078008's option tech2 with value false	
+[00:00:00]: Overriding mod workshop-3383078008's option null with value 0	
+[00:00:00]: Overriding mod workshop-3383078008's option wirelessterminal with value false	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-362175979	
+[00:00:00]: Overriding mod workshop-362175979's option Draw over FoW with value disabled	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-501385076	
+[00:00:00]: Overriding mod workshop-501385076's option quick_pick_cactus with value true	
+[00:00:00]: Overriding mod workshop-501385076's option quick_pick_plant_normal_ground with value true	
+[00:00:00]: Overriding mod workshop-501385076's option quick_cook_on_fire with value true	
+[00:00:00]: Overriding mod workshop-501385076's option quick_harvest with value true	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-2281925291	
+[00:00:00]: Overriding mod workshop-2281925291's option TINT with value 1	
+[00:00:00]: Overriding mod workshop-2281925291's option INGREDIENT with value true	
+[00:00:00]: Overriding mod workshop-2281925291's option ACTIVEITEM with value true	
+[00:00:00]: Overriding mod workshop-2281925291's option Client and server options with value 0	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-dev-tools	
+[00:00:00]: Overriding mod workshop-dev-tools's option ENABLE_WELCOME with value true	
+[00:00:00]: Overriding mod workshop-dev-tools's option ENABLE_LOOT_CHEST with value false	
+[00:00:00]: Overriding mod workshop-dev-tools's option EMPTY_CHEST_TIME with value 60	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-2559637840	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-432998076	
+[00:00:00]: Overriding mod workshop-432998076's option lightradius with value 6	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-2477889104	
+[00:00:00]: Overriding mod workshop-2477889104's option HEALTH_BADGE_CLEAR_BG with value false	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_ORNERY with value ORANGE	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetYFine with value 0	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_PUDGY with value PURPLE	
+[00:00:00]: Overriding mod workshop-2477889104's option ToggleKey with value KEY_T	
+[00:00:00]: Overriding mod workshop-2477889104's option ClientConfig with value false	
+[00:00:00]: Overriding mod workshop-2477889104's option BADGE_BG_OPACITY with value 100	
+[00:00:00]: Overriding mod workshop-2477889104's option SEPARATOR_POSITIONING_Y with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option ShowByDefault with value true	
+[00:00:00]: Overriding mod workshop-2477889104's option Scale with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option Theme with value TheForge	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetXMult with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option SEPARATOR_POSITIONING_X with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option SEPARATOR_BADGE_COLORS with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option SEPARATOR_GENERAL with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_TIMER with value GREEN	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_OBEDIENCE with value RED	
+[00:00:00]: Overriding mod workshop-2477889104's option GapModifier with value 0	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_DEFAULT with value BEIGE	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetYMult with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option HungerThreshold with value 15	
+[00:00:00]: Overriding mod workshop-2477889104's option BADGE_BG_BRIGHTNESS with value 60	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetXFine with value 0	
+[00:00:00]: Overriding mod workshop-2477889104's option EnableSounds with value false	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetX with value 0	
+[00:00:00]: Overriding mod workshop-2477889104's option OffsetY with value 0	
+[00:00:00]: Overriding mod workshop-2477889104's option SEPARATOR_BADGE_SETTINGS with value 1	
+[00:00:00]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_RIDER with value BLUE	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-378160973	
+[00:00:00]: Overriding mod workshop-378160973's option FIREOPTIONS with value 2	
+[00:00:00]: Overriding mod workshop-378160973's option SHOWFIREICONS with value true	
+[00:00:00]: Overriding mod workshop-378160973's option SHAREMINIMAPPROGRESS with value true	
+[00:00:00]: Overriding mod workshop-378160973's option SHOWPLAYERICONS with value true	
+[00:00:00]: Overriding mod workshop-378160973's option OVERRIDEMODE with value false	
+[00:00:00]: Overriding mod workshop-378160973's option SHOWPLAYERSOPTIONS with value 2	
+[00:00:00]: Overriding mod workshop-378160973's option ENABLEPINGS with value true	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-375850593	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-466732225	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-1185229307	
+[00:00:00]: Overriding mod workshop-1185229307's option CAPTURE with value false	
+[00:00:00]: Overriding mod workshop-1185229307's option CAMERA with value true	
+[00:00:00]: Overriding mod workshop-1185229307's option DAMAGE_RESISTANCE with value true	
+[00:00:00]: Overriding mod workshop-1185229307's option HORIZONTAL_OFFSET with value 0	
+[00:00:00]: Overriding mod workshop-1185229307's option GLOBAL with value false	
+[00:00:00]: Overriding mod workshop-1185229307's option TAG with value EPIC	
+[00:00:00]: Overriding mod workshop-1185229307's option HEADER_SERVER with value false	
+[00:00:00]: Overriding mod workshop-1185229307's option WETNESS_METER with value false	
+[00:00:00]: Overriding mod workshop-1185229307's option DAMAGE_NUMBERS with value true	
+[00:00:00]: Overriding mod workshop-1185229307's option GLOBAL_NUMBERS with value false	
+[00:00:00]: Overriding mod workshop-1185229307's option HEADER_CLIENT with value false	
+[00:00:00]: Overriding mod workshop-1185229307's option FRAME_PHASES with value true	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-2806525549	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-2075943614	
+[00:00:00]: Overriding mod workshop-2075943614's option BACK_SLOT with value true	
+[00:00:00]: Overriding mod workshop-2075943614's option NECK_SLOT with value true	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-882901958	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-374550642	
+[00:00:00]: Overriding mod workshop-374550642's option STACK_SIZE_MEDITEM with value 99	
+[00:00:00]: Overriding mod workshop-374550642's option STACK_SIZE_LARGEITEM with value 99	
+[00:00:00]: Overriding mod workshop-374550642's option STACK_SIZE_TINYITEM with value 99	
+[00:00:00]: Overriding mod workshop-374550642's option STACK_SIZE_SMALLITEM with value 99	
+[00:00:00]: Overriding mod workshop-374550642's option STACK_SIZE_PELLET with value 99	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-2806524702	
+[00:00:00]: applying configuration_options from modoverrides.lua to mod workshop-1803285852	
+[00:00:00]: Overriding mod workshop-1803285852's option  with value 0	
+[00:00:00]: Overriding mod workshop-1803285852's option  with value 0	
+[00:00:00]: Overriding mod workshop-1803285852's option  with value 0	
+[00:00:00]: Overriding mod workshop-1803285852's option  with value 0	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoPickupEnabled with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option ManualStackMakeNewStackMainStack with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoPickupRange with value 10	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoStackEnabled with value true	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoStackMakeNewStackMainStack with value true	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoStackTwiggyTreeTwigs with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option SmokePuffOnStacking with value true	
+[00:00:00]: Overriding mod workshop-1803285852's option StackDuringPopulation with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoPickupSeeds with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option PlayerMustHaveOneOfItemToAutoPickup with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoPickupAsh with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option ManualStackSeeds with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoStackManuallyDroppedItems with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option ManualStackAsh with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoPickupPoop with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option ManualStackPoop with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option ManualDropStackRange with value 5	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoStackAsh with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoStackRange with value 10	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoStackSeeds with value false	
+[00:00:00]: Overriding mod workshop-1803285852's option AutoStackPoop with value false	
+[00:00:00]: Registering Mods:
+[00:00:00]:    Registering Mod workshop-1185229307
+[00:00:00]:    Registering Mod workshop-2075943614
+[00:00:00]:    Registering Mod workshop-374550642
+[00:00:00]:    Registering Mod workshop-2477889104
+[00:00:00]:    Registering Mod workshop-959893638
+[00:00:00]:    Registering Mod workshop-1981571875
+[00:00:00]:    Registering Mod workshop-432998076
+[00:00:00]:    Registering Mod workshop-466732225
+[00:00:00]:    Registering Mod workshop-501385076
+[00:00:00]:    Registering Mod workshop-362175979
+[00:00:00]:    Registering Mod workshop-3383078008
+[00:00:00]:    Registering Mod workshop-378160973
+[00:00:00]:    Registering Mod workshop-2281925291
+[00:00:00]:    Registering Mod workshop-2559637840
+[00:00:00]:    Registering Mod workshop-2847908822
+[00:00:00]:    Registering Mod workshop-1207269058
+[00:00:00]: Mods registered.
+[00:00:00]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-1185229307 (Epic Healthbar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-2075943614 (Extra Equip Slots (Modified))	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-2075943614 (Extra Equip Slots (Modified))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-2075943614 (Extra Equip Slots (Modified))	Loading modmain.lua	
+[00:00:00]: Mod: workshop-374550642 (Increased Stack size)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-374550642 (Increased Stack size)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-374550642 (Increased Stack size)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-959893638 (Chester and Spiders Fix)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-959893638 (Chester and Spiders Fix)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-959893638 (Chester and Spiders Fix)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-1981571875 (Discord Button)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-1981571875 (Discord Button)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-1981571875 (Discord Button)	Loading modmain.lua	
+[00:00:00]: modimport: ../mods/workshop-1981571875/main	
+[00:00:00]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Loading modmain.lua	
+[00:00:00]: Warning: function Recipe in modmain is deprecated, please use AddRecipe	
+[00:00:00]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	pumpkin_lantern	
+[00:00:00]: Mod: workshop-466732225 (No Thermal Stone Durability)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-466732225 (No Thermal Stone Durability)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-466732225 (No Thermal Stone Durability)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-501385076 (Quick Pick)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-501385076 (Quick Pick)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-501385076 (Quick Pick)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-362175979 (Wormhole Marks)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-362175979 (Wormhole Marks)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-362175979 (Wormhole Marks)	Loading modmain.lua	
+[00:00:00]: Mod: workshop-3383078008 (Simple Storage)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-3383078008 (Simple Storage)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-3383078008 (Simple Storage)	Loading modmain.lua	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/hook	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/preview	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/rpc	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/actions	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/ui	
+[00:00:00]: modimport: ../mods/workshop-3383078008/main/controller	
+[00:00:00]: Mod: workshop-378160973 (Global Positions)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-378160973 (Global Positions)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-378160973 (Global Positions)	Loading modmain.lua	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3383078008	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-432998076	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-501385076	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-466732225	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2477889104	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1981571875	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-959893638	
+[00:00:00]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2281925291	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-374550642	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2559637840	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1207269058	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2075943614	
+[00:00:00]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2847908822	
+[00:00:00]: Mod: workshop-2281925291 (Finder Redux)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-2281925291 (Finder Redux)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-2281925291 (Finder Redux)	Loading modmain.lua	
+[00:00:00]: modimport: ../mods/workshop-2281925291/main.lua	
+[00:00:00]: Mod: workshop-2559637840 (Hide Admin Flag(enhanced))	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-2559637840 (Hide Admin Flag(enhanced))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-2559637840 (Hide Admin Flag(enhanced))	Loading modmain.lua	
+[00:00:00]: Mod: workshop-2847908822 (Performance Pack)	Loading modworldgenmain.lua	
+[00:00:00]: Mod: workshop-2847908822 (Performance Pack)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:00]: Mod: workshop-2847908822 (Performance Pack)	Loading modmain.lua	
+[00:00:00]: modimport: ../mods/workshop-2847908822/modmain_.lua	
+[00:00:01]: modimport: ../mods/workshop-2847908822/lib/modrequire.lua	
+[00:00:01]: modimport: ../mods/workshop-2847908822/lib/utils.lua	
+[00:00:01]: modimport: ../mods/workshop-2847908822/21.lua	
+[00:00:01]: modimport: ../mods/workshop-2847908822/18.lua	
+[00:00:01]: modimport: ../mods/workshop-2847908822/22.lua	
+[00:00:01]: modimport: ../mods/workshop-2847908822/20.lua	
+[00:00:01]: modimport: ../mods/workshop-2847908822/14.lua	
+[00:00:01]: modimport: ../mods/workshop-2847908822/15.lua	
+[00:00:01]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:00:01]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:01]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modmain.lua	
+[00:00:01]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:02]: LOADING LUA SUCCESS
+[00:00:02]: Registering Server mod namespace "workshop-1207269058"
+[00:00:02]: Registering Server mod namespace "simplestorage"
+[00:00:02]: Registering Server mod namespace "workshop-378160973"
+[00:00:02]: Registering Server mod namespace "finder_redux"
+[00:00:02]: Registering Client mod namespace "simplestorage"
+[00:00:02]: Registering Client mod namespace "workshop-1185229307"
+[00:00:02]: Registering Client mod namespace "performance_pack"
+[00:00:02]: Registering Client mod namespace "finder_redux"
+[00:00:02]: PlayerDeaths could not load morgue	
+[00:00:02]: PlayerHistory could not load player_history	
+[00:00:02]: ServerPreferences could not load server_preferences	
+[00:00:02]: ConsoleScreenSettings could not load consolescreen	
+[00:00:02]: bloom_enabled	true	
+[00:00:02]: OnFilesLoaded()	
+[00:00:02]: OnUpdatePurchaseStateComplete	
+[00:00:02]: Klump load on boot started.	
+[00:00:02]: Klump files loaded: 	0	
+[00:00:03]: Mod: workshop-1185229307 (Epic Healthbar)	Registering prefabs	
+[00:00:03]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering prefab file: prefabs/epichealth_proxy	
+[00:00:03]: Mod: workshop-1185229307 (Epic Healthbar)	    epichealth_proxy	
+[00:00:03]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-2075943614 (Extra Equip Slots (Modified))	Registering prefabs	
+[00:00:03]: Mod: workshop-2075943614 (Extra Equip Slots (Modified))	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-374550642 (Increased Stack size)	Registering prefabs	
+[00:00:03]: Mod: workshop-374550642 (Increased Stack size)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-2477889104 (Beefalo Status Bar)	Registering prefabs	
+[00:00:03]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-959893638 (Chester and Spiders Fix)	Registering prefabs	
+[00:00:03]: Mod: workshop-959893638 (Chester and Spiders Fix)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-1981571875 (Discord Button)	Registering prefabs	
+[00:00:03]: Mod: workshop-1981571875 (Discord Button)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Registering prefabs	
+[00:00:03]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Registering prefab file: prefabs/pumpkin_lantern	
+[00:00:03]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	    pumpkin_lantern	
+[00:00:03]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	    pumpkin_lantern_placer	
+[00:00:03]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-466732225 (No Thermal Stone Durability)	Registering prefabs	
+[00:00:03]: Mod: workshop-466732225 (No Thermal Stone Durability)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-501385076 (Quick Pick)	Registering prefabs	
+[00:00:03]: Mod: workshop-501385076 (Quick Pick)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-362175979 (Wormhole Marks)	Registering prefabs	
+[00:00:03]: Mod: workshop-362175979 (Wormhole Marks)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-3383078008 (Simple Storage)	Registering prefabs	
+[00:00:03]: Mod: workshop-3383078008 (Simple Storage)	  Registering prefab file: prefabs/terminalconnector	
+[00:00:03]: Mod: workshop-3383078008 (Simple Storage)	    terminalconnector	
+[00:00:03]: Mod: workshop-3383078008 (Simple Storage)	    terminalconnector_placer	
+[00:00:03]: Mod: workshop-3383078008 (Simple Storage)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	Registering prefabs	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalposition_classified	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	    globalposition_classified	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/smoketrail	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	    smoketrail	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalmapicon_noproxy	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	    globalmapicon_noproxy	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/worldmapexplorer	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	    worldmapexplorer	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/pings	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	    ping_generic	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	    ping_omw	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	    ping_danger	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	    ping_explore	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	    ping_gohere	
+[00:00:03]: Mod: workshop-378160973 (Global Positions)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-2281925291 (Finder Redux)	Registering prefabs	
+[00:00:03]: Mod: workshop-2281925291 (Finder Redux)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-2559637840 (Hide Admin Flag(enhanced))	Registering prefabs	
+[00:00:03]: Mod: workshop-2559637840 (Hide Admin Flag(enhanced))	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-2847908822 (Performance Pack)	Registering prefabs	
+[00:00:03]: Mod: workshop-2847908822 (Performance Pack)	  Registering default mod prefab	
+[00:00:03]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Registering prefabs	
+[00:00:03]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering prefab file: prefabs/dychealthbar	
+[00:00:03]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_damagedisplay	
+[00:00:03]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbarchild	
+[00:00:03]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbar	
+[00:00:03]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering default mod prefab	
+[00:00:03]: 	Load FE	
+[00:00:04]: THREAD - started 'FilesExistAsyncThread' (3944135488)
+[00:00:04]: FilesExistAsyncThread started (0 files)...
+[00:00:04]: ... FilesExistAsyncThread complete
+[00:00:04]: 	Load FE: done	
+[00:00:04]: Check for write access: TRUE
+[00:00:04]: Check for read access: TRUE
+[00:00:04]: Available disk space for save files: 29126 MB
+[00:00:04]: ModIndex: Load sequence finished successfully.	
+[00:00:04]: Reset() returning
+[00:00:04]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:00:04]: __START_P__	
+[00:00:04]: [string "print('__START_P__'); for i,v in ipairs(The..."]:1: bad argument #1 to 'ipairs' (table expected, got no value)
+[00:00:05]: [200] Account Communication Success (6)
+[00:00:05]: Cached userid (null) saved to /data//DoNotStarveTogether/Cluster_1/Master/save/cached_userid
+[00:00:05]: Received (KU_bWNfbRjN) from TokenPurpose
+[00:00:05]: Starting Dedicated Server Game	
+[00:00:05]: Network tick rate: U=15(2), D=0
+[00:00:05]: About to start a server with the following settings:
+[00:00:05]:   Dedicated: true
+[00:00:05]:   Online: true
+[00:00:05]:   Passworded: false
+[00:00:05]:   ServerPort: 10999
+[00:00:05]:   SteamAuthPort: 8766
+[00:00:05]:   SteamMasterServerPort: 12346
+[00:00:05]:   ClanID: false
+[00:00:05]:   ClanOnly: false
+[00:00:05]:   ClanAdmin: false
+[00:00:05]:   LanOnly: false
+[00:00:05]:   FriendsOnly: false
+[00:00:05]:   EnableAutosaver: true
+[00:00:05]:   EncodeUserPath: true
+[00:00:05]:   PVP: false
+[00:00:05]:   MaxPlayers: 10
+[00:00:05]:   GameMode: survival
+[00:00:05]:   OverridenDNS: 
+[00:00:05]:   PauseWhenEmpty: true
+[00:00:05]:   IdleTimeout: 1800s
+[00:00:05]:   VoteEnabled: true
+[00:00:05]:   InternetBroadcasting: true
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-2847908822	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-1981571875	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-362175979	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-2281925291	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-374550642	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-2559637840	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-432998076	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-2477889104	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-1185229307	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-2075943614	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-378160973	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-3383078008	
+[00:00:05]: Online Server Started on port: 10999
+[00:00:05]: SUCCESS: Loaded modoverrides.lua	
+[00:00:05]: Not applying level data overrides.	
+[00:00:05]: Found a worldgen override file with these contents:	
+[00:00:05]: 	K: 	override_enabled	 V: 	true	
+[00:00:05]: 	K: 	overrides	 V: 	table: 0x1a2ac790	
+[00:00:05]: 		K: 	chess	 V: 	always	
+[00:00:05]: 		K: 	hounds	 V: 	always	
+[00:00:05]: 		K: 	tallbirds	 V: 	always	
+[00:00:05]: 		K: 	walrus	 V: 	always	
+[00:00:05]: 		K: 	walrus_setting	 V: 	always	
+[00:00:05]:   sanity-checking worldgenoverride.lua...	
+[00:00:05]: Loaded and applied world gen overrides from ../worldgenoverride.lua	
+[00:00:05]: Merging override file into savedata.	
+[00:00:05]: Collecting garbage...
+[00:00:05]: lua_gc took 0.08 seconds
+[00:00:05]: ~ShardLuaProxy()
+[00:00:05]: ~cEventLeaderboardProxy()
+[00:00:05]: ~ItemServerLuaProxy()
+[00:00:05]: ~InventoryLuaProxy()
+[00:00:05]: ~NetworkLuaProxy()
+[00:00:05]: ~SimLuaProxy()
+[00:00:05]: lua_close took 0.07 seconds
+[00:00:05]: ReleaseAll
+[00:00:05]: ReleaseAll Finished
+[00:00:05]: cGame::StartPlaying
+[00:00:05]: AppVersion::GetArchitecture() x32
+[00:00:05]: LOADING LUA
+[00:00:05]: DoLuaFile scripts/main.lua
+[00:00:05]: DoLuaFile loading buffer scripts/main.lua
+[00:00:05]:   taskgrouplist:	default	Together	
+[00:00:05]:   taskgrouplist:	classic	Classic	
+[00:00:05]:   taskgrouplist:	cave_default	Underground	
+[00:00:05]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:05]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:05]: Running main.lua
+	
+[00:00:05]: loaded modindex	
+[00:00:05]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:05]: SUCCESS: Loaded modoverrides.lua	
+[00:00:05]: modoverrides.lua enabling workshop-2847908822	
+[00:00:05]: modoverrides.lua enabling workshop-959893638	
+[00:00:05]: modoverrides.lua enabling workshop-1981571875	
+[00:00:05]: modoverrides.lua enabling workshop-1207269058	
+[00:00:05]: modoverrides.lua enabling workshop-3383078008	
+[00:00:05]: modoverrides.lua enabling workshop-362175979	
+[00:00:05]: modoverrides.lua enabling workshop-501385076	
+[00:00:05]: modoverrides.lua enabling workshop-2281925291	
+[00:00:05]: modoverrides.lua enabling workshop-2559637840	
+[00:00:05]: modoverrides.lua enabling workshop-432998076	
+[00:00:05]: modoverrides.lua enabling workshop-2477889104	
+[00:00:05]: modoverrides.lua enabling workshop-378160973	
+[00:00:05]: modoverrides.lua enabling workshop-466732225	
+[00:00:05]: modoverrides.lua enabling workshop-1185229307	
+[00:00:05]: modoverrides.lua enabling workshop-2075943614	
+[00:00:05]: modoverrides.lua enabling workshop-374550642	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3383078008	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-432998076	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-501385076	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-466732225	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2477889104	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1981571875	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-959893638	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2281925291	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-374550642	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2559637840	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1207269058	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2075943614	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2847908822	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-3383078008	
+[00:00:05]: Loading mod: workshop-3383078008 (Simple Storage) Version:1.2.11	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-432998076	
+[00:00:05]: Loading mod: workshop-432998076 (Infinite Pumpkin Lantern) Version:1.4	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-501385076	
+[00:00:05]: Loading mod: workshop-501385076 (Quick Pick) Version:1.4.0	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-466732225	
+[00:00:05]: Loading mod: workshop-466732225 (No Thermal Stone Durability) Version:full 4	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-362175979	
+[00:00:05]: Loading mod: workshop-362175979 (Wormhole Marks) Version:1.4.5	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-2477889104	
+[00:00:05]: Loading mod: workshop-2477889104 (Beefalo Status Bar) Version:1.4.0	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-1981571875	
+[00:00:05]: Loading mod: workshop-1981571875 (Discord Button) Version:1.1	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-959893638	
+[00:00:05]: Loading mod: workshop-959893638 (Chester and Spiders Fix) Version:2.0	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-2281925291	
+[00:00:05]: Loading mod: workshop-2281925291 (Finder Redux) Version:1.1	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-374550642	
+[00:00:05]: Loading mod: workshop-374550642 (Increased Stack size) Version:1.9	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-2559637840	
+[00:00:05]: Loading mod: workshop-2559637840 (Hide Admin Flag(enhanced)) Version:1.0.3	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-378160973	
+[00:00:05]: Loading mod: workshop-378160973 (Global Positions) Version:1.7.5	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:00:05]: Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-1185229307	
+[00:00:05]: Loading mod: workshop-1185229307 (Epic Healthbar) Version:98	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-2075943614	
+[00:00:05]: Loading mod: workshop-2075943614 (Extra Equip Slots (Modified)) Version:2.0.6	
+[00:00:05]: Could not load mod_config_data/modconfiguration_workshop-2847908822	
+[00:00:05]: Loading mod: workshop-2847908822 (Performance Pack) Version:25-8-20	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-2847908822	
+[00:00:05]: Overriding mod workshop-2847908822's option  with value false	
+[00:00:05]: Overriding mod workshop-2847908822's option  with value false	
+[00:00:05]: Overriding mod workshop-2847908822's option  with value false	
+[00:00:05]: Overriding mod workshop-2847908822's option performance_switch with value false	
+[00:00:05]: Overriding mod workshop-2847908822's option ai1_switch with value 2	
+[00:00:05]: Overriding mod workshop-2847908822's option perf_switch with value true	
+[00:00:05]: Overriding mod workshop-2847908822's option new_player_join_switch with value false	
+[00:00:05]: Overriding mod workshop-2847908822's option compatible_switch with value false	
+[00:00:05]: Overriding mod workshop-2847908822's option stack_dis with value 10	
+[00:00:05]: Overriding mod workshop-2847908822's option performance_tips_switch with value true	
+[00:00:05]: Overriding mod workshop-2847908822's option clean_day with value 5	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-347079953	
+[00:00:05]: Overriding mod workshop-347079953's option DFV_Language with value EN	
+[00:00:05]: Overriding mod workshop-347079953's option DFV_MinimalMode with value default	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-959893638	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-1981571875	
+[00:00:05]: Overriding mod workshop-1981571875's option URL with value https://discord.gg/PKKNqZdqN2	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-1207269058	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-3383078008	
+[00:00:05]: Overriding mod workshop-3383078008's option linkradius with value 15	
+[00:00:05]: Overriding mod workshop-3383078008's option performance with value true	
+[00:00:05]: Overriding mod workshop-3383078008's option tech2 with value false	
+[00:00:05]: Overriding mod workshop-3383078008's option null with value 0	
+[00:00:05]: Overriding mod workshop-3383078008's option wirelessterminal with value false	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-362175979	
+[00:00:05]: Overriding mod workshop-362175979's option Draw over FoW with value disabled	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-501385076	
+[00:00:05]: Overriding mod workshop-501385076's option quick_pick_cactus with value true	
+[00:00:05]: Overriding mod workshop-501385076's option quick_pick_plant_normal_ground with value true	
+[00:00:05]: Overriding mod workshop-501385076's option quick_cook_on_fire with value true	
+[00:00:05]: Overriding mod workshop-501385076's option quick_harvest with value true	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-2281925291	
+[00:00:05]: Overriding mod workshop-2281925291's option TINT with value 1	
+[00:00:05]: Overriding mod workshop-2281925291's option INGREDIENT with value true	
+[00:00:05]: Overriding mod workshop-2281925291's option ACTIVEITEM with value true	
+[00:00:05]: Overriding mod workshop-2281925291's option Client and server options with value 0	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-dev-tools	
+[00:00:05]: Overriding mod workshop-dev-tools's option ENABLE_WELCOME with value true	
+[00:00:05]: Overriding mod workshop-dev-tools's option ENABLE_LOOT_CHEST with value false	
+[00:00:05]: Overriding mod workshop-dev-tools's option EMPTY_CHEST_TIME with value 60	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-2559637840	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-432998076	
+[00:00:05]: Overriding mod workshop-432998076's option lightradius with value 6	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-2477889104	
+[00:00:05]: Overriding mod workshop-2477889104's option HEALTH_BADGE_CLEAR_BG with value false	
+[00:00:05]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_ORNERY with value ORANGE	
+[00:00:05]: Overriding mod workshop-2477889104's option OffsetYFine with value 0	
+[00:00:05]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_PUDGY with value PURPLE	
+[00:00:05]: Overriding mod workshop-2477889104's option ToggleKey with value KEY_T	
+[00:00:05]: Overriding mod workshop-2477889104's option ClientConfig with value false	
+[00:00:05]: Overriding mod workshop-2477889104's option BADGE_BG_OPACITY with value 100	
+[00:00:05]: Overriding mod workshop-2477889104's option SEPARATOR_POSITIONING_Y with value 1	
+[00:00:05]: Overriding mod workshop-2477889104's option ShowByDefault with value true	
+[00:00:05]: Overriding mod workshop-2477889104's option Scale with value 1	
+[00:00:05]: Overriding mod workshop-2477889104's option Theme with value TheForge	
+[00:00:05]: Overriding mod workshop-2477889104's option OffsetXMult with value 1	
+[00:00:05]: Overriding mod workshop-2477889104's option SEPARATOR_POSITIONING_X with value 1	
+[00:00:05]: Overriding mod workshop-2477889104's option SEPARATOR_BADGE_COLORS with value 1	
+[00:00:05]: Overriding mod workshop-2477889104's option SEPARATOR_GENERAL with value 1	
+[00:00:05]: Overriding mod workshop-2477889104's option COLOR_TIMER with value GREEN	
+[00:00:05]: Overriding mod workshop-2477889104's option COLOR_OBEDIENCE with value RED	
+[00:00:05]: Overriding mod workshop-2477889104's option GapModifier with value 0	
+[00:00:05]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_DEFAULT with value BEIGE	
+[00:00:05]: Overriding mod workshop-2477889104's option OffsetYMult with value 1	
+[00:00:05]: Overriding mod workshop-2477889104's option HungerThreshold with value 15	
+[00:00:05]: Overriding mod workshop-2477889104's option BADGE_BG_BRIGHTNESS with value 60	
+[00:00:05]: Overriding mod workshop-2477889104's option OffsetXFine with value 0	
+[00:00:05]: Overriding mod workshop-2477889104's option EnableSounds with value false	
+[00:00:05]: Overriding mod workshop-2477889104's option OffsetX with value 0	
+[00:00:05]: Overriding mod workshop-2477889104's option OffsetY with value 0	
+[00:00:05]: Overriding mod workshop-2477889104's option SEPARATOR_BADGE_SETTINGS with value 1	
+[00:00:05]: Overriding mod workshop-2477889104's option COLOR_DOMESTICATION_RIDER with value BLUE	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-378160973	
+[00:00:05]: Overriding mod workshop-378160973's option FIREOPTIONS with value 2	
+[00:00:05]: Overriding mod workshop-378160973's option SHOWFIREICONS with value true	
+[00:00:05]: Overriding mod workshop-378160973's option SHAREMINIMAPPROGRESS with value true	
+[00:00:05]: Overriding mod workshop-378160973's option SHOWPLAYERICONS with value true	
+[00:00:05]: Overriding mod workshop-378160973's option OVERRIDEMODE with value false	
+[00:00:05]: Overriding mod workshop-378160973's option SHOWPLAYERSOPTIONS with value 2	
+[00:00:05]: Overriding mod workshop-378160973's option ENABLEPINGS with value true	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-375850593	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-466732225	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-1185229307	
+[00:00:05]: Overriding mod workshop-1185229307's option CAPTURE with value false	
+[00:00:05]: Overriding mod workshop-1185229307's option CAMERA with value true	
+[00:00:05]: Overriding mod workshop-1185229307's option DAMAGE_RESISTANCE with value true	
+[00:00:05]: Overriding mod workshop-1185229307's option HORIZONTAL_OFFSET with value 0	
+[00:00:05]: Overriding mod workshop-1185229307's option GLOBAL with value false	
+[00:00:05]: Overriding mod workshop-1185229307's option TAG with value EPIC	
+[00:00:05]: Overriding mod workshop-1185229307's option HEADER_SERVER with value false	
+[00:00:05]: Overriding mod workshop-1185229307's option WETNESS_METER with value false	
+[00:00:05]: Overriding mod workshop-1185229307's option DAMAGE_NUMBERS with value true	
+[00:00:05]: Overriding mod workshop-1185229307's option GLOBAL_NUMBERS with value false	
+[00:00:05]: Overriding mod workshop-1185229307's option HEADER_CLIENT with value false	
+[00:00:05]: Overriding mod workshop-1185229307's option FRAME_PHASES with value true	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-2806525549	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-2075943614	
+[00:00:05]: Overriding mod workshop-2075943614's option BACK_SLOT with value true	
+[00:00:05]: Overriding mod workshop-2075943614's option NECK_SLOT with value true	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-882901958	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-374550642	
+[00:00:05]: Overriding mod workshop-374550642's option STACK_SIZE_MEDITEM with value 99	
+[00:00:05]: Overriding mod workshop-374550642's option STACK_SIZE_LARGEITEM with value 99	
+[00:00:05]: Overriding mod workshop-374550642's option STACK_SIZE_TINYITEM with value 99	
+[00:00:05]: Overriding mod workshop-374550642's option STACK_SIZE_SMALLITEM with value 99	
+[00:00:05]: Overriding mod workshop-374550642's option STACK_SIZE_PELLET with value 99	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-2806524702	
+[00:00:05]: applying configuration_options from modoverrides.lua to mod workshop-1803285852	
+[00:00:05]: Overriding mod workshop-1803285852's option  with value 0	
+[00:00:05]: Overriding mod workshop-1803285852's option  with value 0	
+[00:00:05]: Overriding mod workshop-1803285852's option  with value 0	
+[00:00:05]: Overriding mod workshop-1803285852's option  with value 0	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoPickupEnabled with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option ManualStackMakeNewStackMainStack with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoPickupRange with value 10	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoStackEnabled with value true	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoStackMakeNewStackMainStack with value true	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoStackTwiggyTreeTwigs with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option SmokePuffOnStacking with value true	
+[00:00:05]: Overriding mod workshop-1803285852's option StackDuringPopulation with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoPickupSeeds with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option PlayerMustHaveOneOfItemToAutoPickup with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoPickupAsh with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option ManualStackSeeds with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoStackManuallyDroppedItems with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option ManualStackAsh with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoPickupPoop with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option ManualStackPoop with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option ManualDropStackRange with value 5	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoStackAsh with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoStackRange with value 10	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoStackSeeds with value false	
+[00:00:05]: Overriding mod workshop-1803285852's option AutoStackPoop with value false	
+[00:00:05]: Registering Mods:
+[00:00:05]:    Registering Mod workshop-1185229307
+[00:00:05]:    Registering Mod workshop-2075943614
+[00:00:05]:    Registering Mod workshop-374550642
+[00:00:05]:    Registering Mod workshop-2477889104
+[00:00:05]:    Registering Mod workshop-959893638
+[00:00:05]:    Registering Mod workshop-1981571875
+[00:00:05]:    Registering Mod workshop-432998076
+[00:00:05]:    Registering Mod workshop-466732225
+[00:00:05]:    Registering Mod workshop-501385076
+[00:00:05]:    Registering Mod workshop-362175979
+[00:00:05]:    Registering Mod workshop-3383078008
+[00:00:05]:    Registering Mod workshop-378160973
+[00:00:05]:    Registering Mod workshop-2281925291
+[00:00:05]:    Registering Mod workshop-2559637840
+[00:00:05]:    Registering Mod workshop-2847908822
+[00:00:05]:    Registering Mod workshop-1207269058
+[00:00:05]: Mods registered.
+[00:00:05]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-1185229307 (Epic Healthbar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modmain.lua	
+[00:00:05]: Mod: workshop-2075943614 (Extra Equip Slots (Modified))	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-2075943614 (Extra Equip Slots (Modified))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-2075943614 (Extra Equip Slots (Modified))	Loading modmain.lua	
+[00:00:05]: Mod: workshop-374550642 (Increased Stack size)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-374550642 (Increased Stack size)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-374550642 (Increased Stack size)	Loading modmain.lua	
+[00:00:05]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modmain.lua	
+[00:00:05]: Mod: workshop-959893638 (Chester and Spiders Fix)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-959893638 (Chester and Spiders Fix)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-959893638 (Chester and Spiders Fix)	Loading modmain.lua	
+[00:00:05]: Mod: workshop-1981571875 (Discord Button)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-1981571875 (Discord Button)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-1981571875 (Discord Button)	Loading modmain.lua	
+[00:00:05]: modimport: ../mods/workshop-1981571875/main	
+[00:00:05]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Loading modmain.lua	
+[00:00:05]: Warning: function Recipe in modmain is deprecated, please use AddRecipe	
+[00:00:05]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	pumpkin_lantern	
+[00:00:05]: Mod: workshop-466732225 (No Thermal Stone Durability)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-466732225 (No Thermal Stone Durability)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-466732225 (No Thermal Stone Durability)	Loading modmain.lua	
+[00:00:05]: Mod: workshop-501385076 (Quick Pick)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-501385076 (Quick Pick)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-501385076 (Quick Pick)	Loading modmain.lua	
+[00:00:05]: Mod: workshop-362175979 (Wormhole Marks)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-362175979 (Wormhole Marks)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-362175979 (Wormhole Marks)	Loading modmain.lua	
+[00:00:05]: Mod: workshop-3383078008 (Simple Storage)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-3383078008 (Simple Storage)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-3383078008 (Simple Storage)	Loading modmain.lua	
+[00:00:05]: modimport: ../mods/workshop-3383078008/main/hook	
+[00:00:05]: modimport: ../mods/workshop-3383078008/main/preview	
+[00:00:05]: modimport: ../mods/workshop-3383078008/main/rpc	
+[00:00:05]: modimport: ../mods/workshop-3383078008/main/actions	
+[00:00:05]: modimport: ../mods/workshop-3383078008/main/ui	
+[00:00:05]: modimport: ../mods/workshop-3383078008/main/controller	
+[00:00:05]: Mod: workshop-378160973 (Global Positions)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-378160973 (Global Positions)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-378160973 (Global Positions)	Loading modmain.lua	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3383078008	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-432998076	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-501385076	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-466732225	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2477889104	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1981571875	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-959893638	
+[00:00:05]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2281925291	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-374550642	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2559637840	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1207269058	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2075943614	
+[00:00:05]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2847908822	
+[00:00:05]: Mod: workshop-2281925291 (Finder Redux)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-2281925291 (Finder Redux)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-2281925291 (Finder Redux)	Loading modmain.lua	
+[00:00:05]: modimport: ../mods/workshop-2281925291/main.lua	
+[00:00:05]: Mod: workshop-2559637840 (Hide Admin Flag(enhanced))	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-2559637840 (Hide Admin Flag(enhanced))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-2559637840 (Hide Admin Flag(enhanced))	Loading modmain.lua	
+[00:00:05]: Mod: workshop-2847908822 (Performance Pack)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-2847908822 (Performance Pack)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-2847908822 (Performance Pack)	Loading modmain.lua	
+[00:00:06]: modimport: ../mods/workshop-2847908822/modmain_.lua	
+[00:00:06]: modimport: ../mods/workshop-2847908822/lib/modrequire.lua	
+[00:00:06]: modimport: ../mods/workshop-2847908822/lib/utils.lua	
+[00:00:06]: modimport: ../mods/workshop-2847908822/21.lua	
+[00:00:06]: modimport: ../mods/workshop-2847908822/18.lua	
+[00:00:06]: modimport: ../mods/workshop-2847908822/22.lua	
+[00:00:06]: modimport: ../mods/workshop-2847908822/20.lua	
+[00:00:06]: modimport: ../mods/workshop-2847908822/14.lua	
+[00:00:06]: modimport: ../mods/workshop-2847908822/15.lua	
+[00:00:06]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:00:06]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:06]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modmain.lua	
+[00:00:06]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:06]: LOADING LUA SUCCESS
+[00:00:06]: Registering Server mod namespace "workshop-1207269058"
+[00:00:06]: Registering Server mod namespace "simplestorage"
+[00:00:06]: Registering Server mod namespace "workshop-378160973"
+[00:00:06]: Registering Server mod namespace "finder_redux"
+[00:00:06]: Registering Client mod namespace "simplestorage"
+[00:00:06]: Registering Client mod namespace "workshop-1185229307"
+[00:00:06]: Registering Client mod namespace "performance_pack"
+[00:00:06]: Registering Client mod namespace "finder_redux"
+[00:00:06]: PlayerDeaths could not load morgue	
+[00:00:06]: PlayerHistory could not load player_history	
+[00:00:06]: ServerPreferences could not load server_preferences	
+[00:00:06]: ConsoleScreenSettings could not load consolescreen	
+[00:00:06]: bloom_enabled	true	
+[00:00:06]: OnFilesLoaded()	
+[00:00:06]: OnUpdatePurchaseStateComplete	
+[00:00:06]: Loading world: session/2E7345848655920B/0000000022	
+[00:00:06]: Save file is at version 5.21	
+[00:00:06]: Klump load on boot started.	
+[00:00:06]: Klump files loaded: 	0	
+[00:00:06]: 	Unload FE	
+[00:00:06]: 	Unload FE done	
+[00:00:08]: Mod: workshop-1185229307 (Epic Healthbar)	Registering prefabs	
+[00:00:08]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering prefab file: prefabs/epichealth_proxy	
+[00:00:08]: Mod: workshop-1185229307 (Epic Healthbar)	    epichealth_proxy	
+[00:00:08]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-2075943614 (Extra Equip Slots (Modified))	Registering prefabs	
+[00:00:08]: Mod: workshop-2075943614 (Extra Equip Slots (Modified))	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-374550642 (Increased Stack size)	Registering prefabs	
+[00:00:08]: Mod: workshop-374550642 (Increased Stack size)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-2477889104 (Beefalo Status Bar)	Registering prefabs	
+[00:00:08]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-959893638 (Chester and Spiders Fix)	Registering prefabs	
+[00:00:08]: Mod: workshop-959893638 (Chester and Spiders Fix)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-1981571875 (Discord Button)	Registering prefabs	
+[00:00:08]: Mod: workshop-1981571875 (Discord Button)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	Registering prefabs	
+[00:00:08]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Registering prefab file: prefabs/pumpkin_lantern	
+[00:00:08]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	    pumpkin_lantern	
+[00:00:08]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	    pumpkin_lantern_placer	
+[00:00:08]: Mod: workshop-432998076 (Infinite Pumpkin Lantern)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-466732225 (No Thermal Stone Durability)	Registering prefabs	
+[00:00:08]: Mod: workshop-466732225 (No Thermal Stone Durability)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-501385076 (Quick Pick)	Registering prefabs	
+[00:00:08]: Mod: workshop-501385076 (Quick Pick)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-362175979 (Wormhole Marks)	Registering prefabs	
+[00:00:08]: Mod: workshop-362175979 (Wormhole Marks)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-3383078008 (Simple Storage)	Registering prefabs	
+[00:00:08]: Mod: workshop-3383078008 (Simple Storage)	  Registering prefab file: prefabs/terminalconnector	
+[00:00:08]: Mod: workshop-3383078008 (Simple Storage)	    terminalconnector	
+[00:00:08]: Mod: workshop-3383078008 (Simple Storage)	    terminalconnector_placer	
+[00:00:08]: Mod: workshop-3383078008 (Simple Storage)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	Registering prefabs	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalposition_classified	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	    globalposition_classified	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/smoketrail	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	    smoketrail	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalmapicon_noproxy	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	    globalmapicon_noproxy	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/worldmapexplorer	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	    worldmapexplorer	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/pings	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	    ping_generic	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	    ping_omw	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	    ping_danger	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	    ping_explore	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	    ping_gohere	
+[00:00:08]: Mod: workshop-378160973 (Global Positions)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-2281925291 (Finder Redux)	Registering prefabs	
+[00:00:08]: Mod: workshop-2281925291 (Finder Redux)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-2559637840 (Hide Admin Flag(enhanced))	Registering prefabs	
+[00:00:08]: Mod: workshop-2559637840 (Hide Admin Flag(enhanced))	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-2847908822 (Performance Pack)	Registering prefabs	
+[00:00:08]: Mod: workshop-2847908822 (Performance Pack)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Registering prefabs	
+[00:00:08]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering prefab file: prefabs/dychealthbar	
+[00:00:08]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_damagedisplay	
+[00:00:08]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbarchild	
+[00:00:08]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbar	
+[00:00:08]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering default mod prefab	
+[00:00:08]: 	LOAD BE	
+[00:00:15]: 	LOAD BE: done	
+[00:00:15]: Begin Session: 2E7345848655920B
+[00:00:15]: saving to server_temp/server_save	
+[00:00:15]: OVERRIDE: setting	walrus_setting	to	always	
+[00:00:15]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_1.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_2.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_3.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_4.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_5.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_6.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_7.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_8.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_9.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_10.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_11.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_12.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_13.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_14.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_15.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_16.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_17.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_18.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_19.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_20.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_21.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_22.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/campfire.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_generic.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_gohere.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_explore.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_danger.xml )
+[00:00:15]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_omw.xml )
+[00:00:15]: Loading 19 new character(s)	
+[00:00:15]: Total 19 character(s) loaded	
+[00:00:16]: Loading Nav Grid	
+[00:00:16]: World generated on build 706363 with save version: 5.21, using seed: 1861291960	
+[00:00:16]: setting 	summerlength	15	
+[00:00:16]: setting 	cavemoonphase	quarter	
+[00:00:16]: setting 	iscavefullmoon	false	
+[00:00:16]: setting 	isnightmaredawn	false	
+[00:00:16]: setting 	elapseddaysinseason	2	
+[00:00:16]: setting 	isfullmoon	false	
+[00:00:16]: setting 	moisture	206.68023681641	
+[00:00:16]: setting 	springlength	20	
+[00:00:16]: setting 	islunarhailing	false	
+[00:00:16]: setting 	isnightmarewild	false	
+[00:00:16]: setting 	nightmaretimeinphase	0	
+[00:00:16]: setting 	precipitationrate	0	
+[00:00:16]: setting 	iswet	false	
+[00:00:16]: setting 	isnewmoon	false	
+[00:00:16]: setting 	israining	false	
+[00:00:16]: setting 	iswinter	false	
+[00:00:16]: setting 	isnightmarewarn	false	
+[00:00:16]: setting 	precipitation	none	
+[00:00:16]: setting 	iscavewaxingmoon	true	
+[00:00:16]: setting 	isacidraining	false	
+[00:00:16]: setting 	moonphase	quarter	
+[00:00:16]: setting 	remainingdaysinseason	18	
+[00:00:16]: setting 	temperature	23.803087919983	
+[00:00:16]: setting 	wetness	0	
+[00:00:16]: setting 	cycles	2	
+[00:00:16]: setting 	moistureceil	522.90710449219	
+[00:00:16]: setting 	isday	true	
+[00:00:16]: setting 	winterlength	15	
+[00:00:16]: setting 	season	autumn	
+[00:00:16]: setting 	iswaxingmoon	true	
+[00:00:16]: setting 	isalterawake	false	
+[00:00:16]: setting 	isnightmarecalm	false	
+[00:00:16]: setting 	isnight	false	
+[00:00:16]: setting 	isdusk	false	
+[00:00:16]: setting 	isspring	false	
+[00:00:16]: setting 	isautumn	true	
+[00:00:16]: setting 	iscaveday	true	
+[00:00:16]: setting 	lunarhaillevel	0	
+[00:00:16]: setting 	pop	0.39525230206448	
+[00:00:16]: setting 	snowlevel	0	
+[00:00:16]: setting 	issnowcovered	false	
+[00:00:16]: setting 	autumnlength	20	
+[00:00:16]: setting 	phase	day	
+[00:00:16]: setting 	nightmaretime	0	
+[00:00:16]: setting 	issnowing	false	
+[00:00:16]: setting 	iscavedusk	false	
+[00:00:16]: setting 	nightmarephase	none	
+[00:00:16]: setting 	timeinphase	0.0083351135253906	
+[00:00:16]: setting 	seasonprogress	0.55	
+[00:00:16]: setting 	iscavenight	false	
+[00:00:16]: setting 	iscavenewmoon	false	
+[00:00:16]: setting 	issummer	false	
+[00:00:16]: setting 	cavephase	day	
+[00:00:16]: setting 	time	0.0041675567626953	
+[00:00:16]: OVERRIDE: setting	hounds	to	always	
+[00:00:20]: Reconstructing topology	
+[00:00:20]: 	...Sorting points	
+[00:00:20]: 	...Sorting edges	
+[00:00:20]: 	...Connecting nodes	
+[00:00:20]: 	...Validating connections	
+[00:00:20]: 	...Housekeeping	
+[00:00:20]: 	...Done!	
+[00:00:20]: 1 uploads added to server. From server_temp
+[00:00:20]: About to start a shard with these settings:
+[00:00:20]:   ShardName: Master
+[00:00:20]:   ShardID: 1
+[00:00:20]:   ShardRole: MASTER
+[00:00:20]:   MasterHost: (null)
+[00:00:20]:   MasterBind: 0.0.0.0
+[00:00:20]:   MasterPort: 10998
+[00:00:20]: [Shard] Starting master server
+[00:00:20]: [Shard] Shard server started on port: 10998
+[00:00:20]: Telling Client our new session identifier: 2E7345848655920B
+[00:00:20]: Check for write access: TRUE
+[00:00:20]: Check for read access: TRUE
+[00:00:20]: Available disk space for save files: 29125 MB
+[00:00:20]: ModIndex: Load sequence finished successfully.	
+[00:00:21]: Reset() returning
+[00:00:21]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:00:21]: __START_P__	
+[00:00:21]: __END_P__	
+[00:00:21]: Validating portal[6] <-> 556073706[6] (inactive)	
+[00:00:21]: Validating portal[5] <-> 556073706[5] (inactive)	
+[00:00:21]: Validating portal[3] <-> 556073706[3] (inactive)	
+[00:00:21]: Validating portal[oceanwhirlbigportal] <-> 556073706[oceanwhirlbigportal] (inactive)	
+[00:00:21]: Validating portal[4] <-> 556073706[4] (inactive)	
+[00:00:21]: Validating portal[8] <-> 556073706[8] (inactive)	
+[00:00:21]: Validating portal[2] <-> 556073706[2] (inactive)	
+[00:00:21]: Validating portal[9] <-> 556073706[9] (inactive)	
+[00:00:21]: Validating portal[7] <-> 556073706[7] (inactive)	
+[00:00:21]: Validating portal[1] <-> 556073706[1] (inactive)	
+[00:00:21]: Validating portal[10] <-> 556073706[10] (inactive)	
+[00:00:21]: Server registered via geo DNS in us-east-1
+[00:00:21]: Sim paused
+[00:00:25]: [Shard] Secondary shard Caves(556073706) connected: [LAN] 127.0.0.1
+[00:00:26]: [Shard] Secondary Caves(556073706) ready!
+[00:00:26]: World 556073706(Caves) is now connected	
+[00:00:26]: Validating portal[6] <-> 556073706[6] (disabled)	
+[00:00:26]: Validating portal[5] <-> 556073706[5] (disabled)	
+[00:00:26]: Validating portal[3] <-> 556073706[3] (disabled)	
+[00:00:26]: Validating portal[oceanwhirlbigportal] <-> 556073706[oceanwhirlbigportal] (active)	
+[00:00:26]: Validating portal[4] <-> 556073706[4] (disabled)	
+[00:00:26]: Validating portal[8] <-> 556073706[8] (disabled)	
+[00:00:26]: Validating portal[2] <-> 556073706[2] (disabled)	
+[00:00:26]: Validating portal[9] <-> 556073706[9] (disabled)	
+[00:00:26]: Validating portal[7] <-> 556073706[7] (disabled)	
+[00:00:26]: Validating portal[1] <-> 556073706[1] (disabled)	
+[00:00:26]: Validating portal[10] <-> 556073706[10] (disabled)	
+[00:00:31]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:00:31]: __START_P__	
+[00:00:31]: __END_P__	
+[00:00:46]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:00:46]: __START_P__	
+[00:00:46]: __END_P__	
+[00:01:01]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:01:01]: __START_P__	
+[00:01:01]: __END_P__	
+[00:01:16]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:01:16]: __START_P__	
+[00:01:16]: __END_P__	
+[00:01:29]: RemoteCommandInput: "loadstring([==[ local PLUGIN_ID = "brazuka_death_announcer" local function SendToPanel(action, data) print("[WEB_PANEL] " .. json.encode({action = action, data = data})) end local function MyCustomDeathAnnouncement(theDead, source, pkname, sourceispet) if not theDead or not source then return "" end local victim = theDead:GetDisplayName() or "Alguém" local x, y, z = theDead.Transform:GetWorldPosition() local killer = "causas misteriosas" if pkname ~= nil then killer = pkname else local upper_source = string.upper(tostring(source)) if upper_source == "NIL" then killer = (theDead.prefab == "waxwell") and "Charlie" or "a Escuridão" elseif upper_source == "UNKNOWN" then killer = "travessuras" elseif upper_source == "MOOSE" then killer = "Moose/Goose" else killer = STRINGS.NAMES[upper_source] or source end end local messages = { "LUTO: " .. victim .. " foi de arrasta para baixo por " .. killer .. "!", victim .. " foi de Americanas por causa de " .. killer .. "!", victim .. " assinou o contrato com o Vasco por causa de " .. killer .. "!", "Ih rapaz... " .. victim .. " virou lanche de " .. killer .. "!", "Atenção: " .. victim .. " virou saudade após encontrar " .. killer .. "!", victim .. " tentou amizade com " .. killer .. " e se deu mal!", victim .. " desinstalou a vida por causa de " .. killer .. "!" } local msg = messages[math.random(#messages)] TheNet:Announce(msg, nil, nil, "death") local info = { name = victim, userid = theDead.userid or "unknown", reason = killer, day = (TheWorld and TheWorld.state and TheWorld.state.cycles or 0) + 1, coords = {x = x, y = y, z = z} } SendToPanel("PLAYER_DEATH", info) return "" end rawset(_G, "GetNewDeathAnnouncementString", MyCustomDeathAnnouncement) local activePlugins = rawget(_G, "MyActivePlugins") if not activePlugins then activePlugins = {} rawset(_G, "MyActivePlugins", activePlugins) end if activePlugins[PLUGIN_ID] then activePlugins[PLUGIN_ID]:Cancel() end local function DoServerCleanup() local count = 0 for k, v in pairs(Ents) do if v.prefab == "seeds" and v.components.inventoryitem and not v.components.inventoryitem:IsHeld() then v:Remove() count = count + 1 end end if count > 0 then print("+++ JANITOR: " .. count .. " sementes removidas.") end end activePlugins[PLUGIN_ID] = TheWorld:DoPeriodicTask(600, DoServerCleanup) print("+++ Plugin: Kill Feed (Silent Mode) e Janitor ativados!") ]==])()"
+[00:01:29]: +++ Plugin: Kill Feed (Silent Mode) e Janitor ativados!	
+[00:01:31]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:01:31]: __START_P__	
+[00:01:31]: __END_P__	
+[00:01:36]: RemoteCommandInput: "loadstring([==[ local PLUGIN_ID = "brazuka_welcome_system" local activePlugins = rawget(_G, "MyActivePlugins") if activePlugins and activePlugins[PLUGIN_ID] then local old_callback = activePlugins[PLUGIN_ID] TheWorld:RemoveEventCallback("ms_playerjoined", old_callback) print(">>> Plugin Antigo Removido: " .. PLUGIN_ID) end local function OnPlayerJoined(src, player) if player == nil then return end player:DoTaskInTime(4, function() if player:IsValid() then local name = player:GetDisplayName() or "Sobrevivente" local char_code = player.prefab or "unknown" local char_name = (STRINGS.CHARACTER_NAMES[string.upper(char_code)]) or char_code local msg = "INJETADO: Seja bem-vindo(a) " .. name .. " (" .. char_name .. ") ao BrazukaBR!" TheNet:Announce(msg, nil, nil, "join_game") if player.components.talker then player.components.talker:Say("Vamos à luta!") end end end) end if not activePlugins then activePlugins = {} rawset(_G, "MyActivePlugins", activePlugins) end activePlugins[PLUGIN_ID] = OnPlayerJoined TheWorld:ListenForEvent("ms_playerjoined", OnPlayerJoined) print("+++ Plugin Novo Injetado: " .. PLUGIN_ID) ]==])()"
+[00:01:36]: +++ Plugin Novo Injetado: brazuka_welcome_system	
+[00:01:46]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:01:46]: __START_P__	
+[00:01:46]: __END_P__	
+[00:01:50]: RemoteCommandInput: "loadstring([==[ local test = '' print(debug) ]==])()"
+[00:01:50]: table: 0x12de9a50	
+[00:02:01]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:02:01]: __START_P__	
+[00:02:01]: __END_P__	
+[00:02:16]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:02:16]: __START_P__	
+[00:02:16]: __END_P__	
+[00:02:31]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:02:31]: __START_P__	
+[00:02:31]: __END_P__	
+[00:02:46]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:02:46]: __START_P__	
+[00:02:46]: __END_P__	
+[00:03:01]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:03:01]: __START_P__	
+[00:03:01]: __END_P__	
+[00:03:09]: [P2P] Session request for '76561197992979658'
+[00:03:13]: [P2P] Create session: 178.135.191.65|1 '76561197992979658'
+[00:03:13]: [P2P] Received from 178.135.191.65|1 '76561197992979658'
+[00:03:13]: [P2P] Sent to 178.135.191.65|1 '76561197992979658'
+[00:03:13]: New incoming connection 178.135.191.65|1 <10285332442322872580>
+[00:03:13]: Client connected from 178.135.191.65|1 <10285332442322872580>
+[00:03:13]: ValidateGameSessionToken GUID<10285332442322872580>
+[00:03:14]: Client authenticated: (KU_bWNfbRjN) _NooB_
+[00:03:14]: [Steam] Authenticated host '76561197992979658'
+[00:03:16]: There is no active event to validate against.
+[00:03:16]: [Shard] Read save location file for (KU_bWNfbRjN)
+[00:03:16]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:03:16]: __START_P__	
+[00:03:16]: __P__:_NooB_|KU_bWNfbRjN	
+[00:03:16]: __END_P__	
+[00:03:31]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:03:31]: __START_P__	
+[00:03:31]: __P__:_NooB_|KU_bWNfbRjN	
+[00:03:31]: __END_P__	
+[00:03:35]: Resuming user: session/2E7345848655920B/A7KM0NKPBEQN/0000000005
+[00:03:35]: User ID	KU_bWNfbRjN	assigned ownership to entity	119421 - wormwood	
+[00:03:35]: Spawning player at: [Load] (-46.80, 0.00, 34.91)	
+[00:03:35]: Sim unpaused
+[00:03:38]: RemoteCommandInput: "loadstring([==[ local test = '' print(debug) ]==])()"
+[00:03:38]: table: 0x12de9a50	
+[00:03:46]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:03:46]: __START_P__	
+[00:03:46]: __P__:_NooB_|KU_bWNfbRjN	
+[00:03:46]: __END_P__	
+[00:03:52]: RemoteCommandInput: "loadstring([==[ local test = '' print(debug) ]==])()"
+[00:03:52]: table: 0x12de9a50	
+[00:04:01]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:04:01]: __START_P__	
+[00:04:01]: __P__:_NooB_|KU_bWNfbRjN	
+[00:04:01]: __END_P__	
+[00:04:16]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:04:16]: __START_P__	
+[00:04:16]: __P__:_NooB_|KU_bWNfbRjN	
+[00:04:16]: __END_P__	
+[00:04:31]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:04:31]: __START_P__	
+[00:04:31]: __P__:_NooB_|KU_bWNfbRjN	
+[00:04:31]: __END_P__	
+[00:04:43]: RemoteCommandInput: "loadstring([==[ local GLOBAL = GLOBAL local TheNet = GLOBAL.TheNet local SpawnPrefab = GLOBAL.SpawnPrefab local rawget = GLOBAL.rawget local ENABLE_WELCOME = GetModConfigData("ENABLE_WELCOME") ~= false local ENABLE_LOOT_CHEST = GetModConfigData("ENABLE_LOOT_CHEST") ~= false local EMPTY_CHEST_TIME = GetModConfigData("EMPTY_CHEST_TIME") or 60 local CHEST_PREFAB = "treasurechest" local CHEST_SLOTS = 9 local CHEST_SPACING = 1.5 if rawget(GLOBAL, "MOD_WELCOME_SESSION") == nil then GLOBAL.MOD_WELCOME_SESSION = {} end local VIP_LIST = { ["KU_voGjDywU"] = true, ["KU_QFsp3ZwL"] = true, ["KU_PGRXlAgA"] = true, ["KU_Vmhin6EG"] = true, ["KU_OYtV7eNU"] = true, ["KU_Nc1I9htq"] = true, ["KU_3oOtW4oj"] = true } local IGNORED_BOSSES = { ["alterguardian_phase1"] = true, ["alterguardian_phase2"] = true, ["deer_red"] = true, ["deer_blue"] = true, ["antlion_sinkhole"] = true } local function PlaySmokePuff(x, y, z) local start_fx = SpawnPrefab("die_fx") if start_fx then start_fx.Transform:SetPosition(x, y, z) start_fx.Transform:SetScale(.5, .5, .5) end end local function MonitorEmptyChest(inst) if EMPTY_CHEST_TIME < 0 then return end if inst.empty_check_task then inst.empty_check_task:Cancel() end inst.empty_check_task = inst:DoPeriodicTask(5, function(chest) if chest.components.container and chest.components.container:IsEmpty() then chest.seconds_empty = (chest.seconds_empty or 0) + 5 if chest.seconds_empty >= EMPTY_CHEST_TIME then local x, y, z = chest.Transform:GetWorldPosition() PlaySmokePuff(x, y, z) chest:Remove() end else chest.seconds_empty = 0 end end) end local function IsAdmin(userid) if not userid then return false end local clients = TheNet:GetClientTable() if clients then for _, v in ipairs(clients) do if v.userid == userid and v.admin then return true end end end return false end local function IsVip(userid) if not userid then return false end return VIP_LIST[userid] == true end local function SendToPanel(action, data) if GLOBAL.json then print("[WEB_PANEL] " .. GLOBAL.json.encode({action = action, data = data})) end end local function ProcessBossDefeat(inst, data) if not inst or inst._announced_defeat then return end local prefab = inst.prefab if IGNORED_BOSSES[prefab] then return end if prefab == "klaus" then if data.inst.IsUnchained and not data.inst:IsUnchained() then return end end if prefab ~= "klaus" then inst._announced_defeat = true end local boss_name = inst:GetDisplayName() or prefab local killer_name = "o destino" if data and data.afflicter then if data.afflicter:HasTag("player") then killer_name = data.afflicter:GetDisplayName() elseif data.afflicter.components.follower and data.afflicter.components.follower.leader then local leader = data.afflicter.components.follower.leader if leader and leader:HasTag("player") then killer_name = data.afflicter:GetDisplayName() .. " (seguidor de " .. leader:GetDisplayName() .. ")" end else killer_name = data.afflicter:GetDisplayName() or prefab end end if prefab == 'sharkboi' then boss_name = "Frostjaw" end local msg = boss_name .. " foi derrotado! O golpe final foi dado por " .. killer_name .. ". Parabéns!" TheNet:Announce(msg, nil, nil, "death") SendToPanel("BOSS_KILLED", { name = boss_name, killer = killer_name, prefab = prefab, day = GLOBAL.TheWorld.state.cycles + 1 }) end local function ApplyChestSecurity(chest) if not chest or not chest.owner_userid then return end if chest.components.burnable then chest:RemoveComponent("burnable") end if chest.components.propagator then chest:RemoveComponent("propagator") end if chest.components.workable then local old_onwork = chest.components.workable.onwork chest.components.workable:SetOnWorkCallback( function(inst, worker, workleft) if worker and (worker.userid == inst.owner_userid or IsAdmin(worker.userid)) then if old_onwork then old_onwork(inst, worker, workleft) end else if worker and worker.components.talker then worker.components.talker:Say("Não posso quebrar isso.") end inst.components.workable:SetWorkLeft(10) end end) chest.components.workable:SetOnFinishCallback( function(inst, worker) if in
+[00:04:43]: [string " local GLOBAL = GLOBAL local TheNet = GLOBA..."]:1: variable 'GLOBAL' is not declared
+[00:04:46]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:04:46]: __START_P__	
+[00:04:46]: __P__:_NooB_|KU_bWNfbRjN	
+[00:04:46]: __END_P__	
+[00:04:55]: RemoteCommandInput: "loadstring([==[ local GLOBAL = GLOBAL local TheNet = GLOBAL.TheNet local SpawnPrefab = GLOBAL.SpawnPrefab local rawget = GLOBAL.rawget local ENABLE_WELCOME = GetModConfigData("ENABLE_WELCOME") ~= false local ENABLE_LOOT_CHEST = GetModConfigData("ENABLE_LOOT_CHEST") ~= false local EMPTY_CHEST_TIME = GetModConfigData("EMPTY_CHEST_TIME") or 60 local CHEST_PREFAB = "treasurechest" local CHEST_SLOTS = 9 local CHEST_SPACING = 1.5 if rawget(GLOBAL, "MOD_WELCOME_SESSION") == nil then GLOBAL.MOD_WELCOME_SESSION = {} end local VIP_LIST = { ["KU_voGjDywU"] = true, ["KU_QFsp3ZwL"] = true, ["KU_PGRXlAgA"] = true, ["KU_Vmhin6EG"] = true, ["KU_OYtV7eNU"] = true, ["KU_Nc1I9htq"] = true, ["KU_3oOtW4oj"] = true } local IGNORED_BOSSES = { ["alterguardian_phase1"] = true, ["alterguardian_phase2"] = true, ["deer_red"] = true, ["deer_blue"] = true, ["antlion_sinkhole"] = true } local function PlaySmokePuff(x, y, z) local start_fx = SpawnPrefab("die_fx") if start_fx then start_fx.Transform:SetPosition(x, y, z) start_fx.Transform:SetScale(.5, .5, .5) end end local function MonitorEmptyChest(inst) if EMPTY_CHEST_TIME < 0 then return end if inst.empty_check_task then inst.empty_check_task:Cancel() end inst.empty_check_task = inst:DoPeriodicTask(5, function(chest) if chest.components.container and chest.components.container:IsEmpty() then chest.seconds_empty = (chest.seconds_empty or 0) + 5 if chest.seconds_empty >= EMPTY_CHEST_TIME then local x, y, z = chest.Transform:GetWorldPosition() PlaySmokePuff(x, y, z) chest:Remove() end else chest.seconds_empty = 0 end end) end local function IsAdmin(userid) if not userid then return false end local clients = TheNet:GetClientTable() if clients then for _, v in ipairs(clients) do if v.userid == userid and v.admin then return true end end end return false end local function IsVip(userid) if not userid then return false end return VIP_LIST[userid] == true end local function SendToPanel(action, data) if GLOBAL.json then print("[WEB_PANEL] " .. GLOBAL.json.encode({action = action, data = data})) end end local function ProcessBossDefeat(inst, data) if not inst or inst._announced_defeat then return end local prefab = inst.prefab if IGNORED_BOSSES[prefab] then return end if prefab == "klaus" then if data.inst.IsUnchained and not data.inst:IsUnchained() then return end end if prefab ~= "klaus" then inst._announced_defeat = true end local boss_name = inst:GetDisplayName() or prefab local killer_name = "o destino" if data and data.afflicter then if data.afflicter:HasTag("player") then killer_name = data.afflicter:GetDisplayName() elseif data.afflicter.components.follower and data.afflicter.components.follower.leader then local leader = data.afflicter.components.follower.leader if leader and leader:HasTag("player") then killer_name = data.afflicter:GetDisplayName() .. " (seguidor de " .. leader:GetDisplayName() .. ")" end else killer_name = data.afflicter:GetDisplayName() or prefab end end if prefab == 'sharkboi' then boss_name = "Frostjaw" end local msg = boss_name .. " foi derrotado! O golpe final foi dado por " .. killer_name .. ". Parabéns!" TheNet:Announce(msg, nil, nil, "death") SendToPanel("BOSS_KILLED", { name = boss_name, killer = killer_name, prefab = prefab, day = GLOBAL.TheWorld.state.cycles + 1 }) end local function ApplyChestSecurity(chest) if not chest or not chest.owner_userid then return end if chest.components.burnable then chest:RemoveComponent("burnable") end if chest.components.propagator then chest:RemoveComponent("propagator") end if chest.components.workable then local old_onwork = chest.components.workable.onwork chest.components.workable:SetOnWorkCallback( function(inst, worker, workleft) if worker and (worker.userid == inst.owner_userid or IsAdmin(worker.userid)) then if old_onwork then old_onwork(inst, worker, workleft) end else if worker and worker.components.talker then worker.components.talker:Say("Não posso quebrar isso.") end inst.components.workable:SetWorkLeft(10) end end) chest.components.workable:SetOnFinishCallback( function(inst, worker) if in
+[00:04:55]: [string " local GLOBAL = GLOBAL local TheNet = GLOBA..."]:1: variable 'GLOBAL' is not declared
+[00:05:01]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:05:01]: __START_P__	
+[00:05:01]: __P__:_NooB_|KU_bWNfbRjN	
+[00:05:01]: __END_P__	
+[00:05:16]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:05:16]: __START_P__	
+[00:05:16]: __P__:_NooB_|KU_bWNfbRjN	
+[00:05:16]: __END_P__	
+[00:05:24]: RemoteCommandInput: "loadstring([==[ if rawget(GLOBAL, "MOD_WELCOME_SESSION") == nil then GLOBAL.MOD_WELCOME_SESSION = {} end local VIP_LIST = { ["KU_voGjDywU"] = true, ["KU_QFsp3ZwL"] = true, ["KU_PGRXlAgA"] = true, ["KU_Vmhin6EG"] = true, ["KU_OYtV7eNU"] = true, ["KU_Nc1I9htq"] = true, ["KU_3oOtW4oj"] = true } local IGNORED_BOSSES = { ["alterguardian_phase1"] = true, ["alterguardian_phase2"] = true, ["deer_red"] = true, ["deer_blue"] = true, ["antlion_sinkhole"] = true } local function PlaySmokePuff(x, y, z) local start_fx = SpawnPrefab("die_fx") if start_fx then start_fx.Transform:SetPosition(x, y, z) start_fx.Transform:SetScale(.5, .5, .5) end end local function MonitorEmptyChest(inst) if EMPTY_CHEST_TIME < 0 then return end if inst.empty_check_task then inst.empty_check_task:Cancel() end inst.empty_check_task = inst:DoPeriodicTask(5, function(chest) if chest.components.container and chest.components.container:IsEmpty() then chest.seconds_empty = (chest.seconds_empty or 0) + 5 if chest.seconds_empty >= EMPTY_CHEST_TIME then local x, y, z = chest.Transform:GetWorldPosition() PlaySmokePuff(x, y, z) chest:Remove() end else chest.seconds_empty = 0 end end) end local function IsAdmin(userid) if not userid then return false end local clients = TheNet:GetClientTable() if clients then for _, v in ipairs(clients) do if v.userid == userid and v.admin then return true end end end return false end local function IsVip(userid) if not userid then return false end return VIP_LIST[userid] == true end local function SendToPanel(action, data) if GLOBAL.json then print("[WEB_PANEL] " .. GLOBAL.json.encode({action = action, data = data})) end end local function ProcessBossDefeat(inst, data) if not inst or inst._announced_defeat then return end local prefab = inst.prefab if IGNORED_BOSSES[prefab] then return end if prefab == "klaus" then if data.inst.IsUnchained and not data.inst:IsUnchained() then return end end if prefab ~= "klaus" then inst._announced_defeat = true end local boss_name = inst:GetDisplayName() or prefab local killer_name = "o destino" if data and data.afflicter then if data.afflicter:HasTag("player") then killer_name = data.afflicter:GetDisplayName() elseif data.afflicter.components.follower and data.afflicter.components.follower.leader then local leader = data.afflicter.components.follower.leader if leader and leader:HasTag("player") then killer_name = data.afflicter:GetDisplayName() .. " (seguidor de " .. leader:GetDisplayName() .. ")" end else killer_name = data.afflicter:GetDisplayName() or prefab end end if prefab == 'sharkboi' then boss_name = "Frostjaw" end local msg = boss_name .. " foi derrotado! O golpe final foi dado por " .. killer_name .. ". Parabéns!" TheNet:Announce(msg, nil, nil, "death") SendToPanel("BOSS_KILLED", { name = boss_name, killer = killer_name, prefab = prefab, day = GLOBAL.TheWorld.state.cycles + 1 }) end local function ApplyChestSecurity(chest) if not chest or not chest.owner_userid then return end if chest.components.burnable then chest:RemoveComponent("burnable") end if chest.components.propagator then chest:RemoveComponent("propagator") end if chest.components.workable then local old_onwork = chest.components.workable.onwork chest.components.workable:SetOnWorkCallback( function(inst, worker, workleft) if worker and (worker.userid == inst.owner_userid or IsAdmin(worker.userid)) then if old_onwork then old_onwork(inst, worker, workleft) end else if worker and worker.components.talker then worker.components.talker:Say("Não posso quebrar isso.") end inst.components.workable:SetWorkLeft(10) end end) chest.components.workable:SetOnFinishCallback( function(inst, worker) if inst.components.container then inst.components.container:DropEverything() end local fx = SpawnPrefab("collapse_small") if fx then fx.Transform:SetPosition(inst.Transform:GetWorldPosition()) fx:SetMaterial("wood") end inst:Remove() end) end if chest.components.container then local old_Open = chest.components.container.Open chest.components.container.Open = function(self, doer) if doer and (doer.userid == chest.o
+[00:05:24]: [string " if rawget(GLOBAL, "MOD_WELCOME_SESSION") =..."]:1: variable 'GLOBAL' is not declared
+[00:05:31]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:05:31]: __START_P__	
+[00:05:31]: __P__:_NooB_|KU_bWNfbRjN	
+[00:05:31]: __END_P__	
+[00:05:46]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:05:46]: __START_P__	
+[00:05:46]: __P__:_NooB_|KU_bWNfbRjN	
+[00:05:46]: __END_P__	
+[00:06:01]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:06:01]: __START_P__	
+[00:06:01]: __P__:_NooB_|KU_bWNfbRjN	
+[00:06:01]: __END_P__	
+[00:06:16]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:06:16]: __START_P__	
+[00:06:16]: __P__:_NooB_|KU_bWNfbRjN	
+[00:06:16]: __END_P__	
+[00:06:31]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:06:31]: __START_P__	
+[00:06:31]: __P__:_NooB_|KU_bWNfbRjN	
+[00:06:31]: __END_P__	
+[00:06:46]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:06:46]: __START_P__	
+[00:06:46]: __P__:_NooB_|KU_bWNfbRjN	
+[00:06:46]: __END_P__	
+[00:07:01]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:07:01]: __START_P__	
+[00:07:01]: __P__:_NooB_|KU_bWNfbRjN	
+[00:07:01]: __END_P__	
+[00:07:02]: RemoteCommandInput: "loadstring([==[ AddPrefabPostInit("treasurechest", function(inst) local _OnSave = inst.OnSave inst.OnSave = function(inst, data) if _OnSave then _OnSave(inst, data) end if inst.owner_userid then data.owner_userid = inst.owner_userid data.owner_name = inst.owner_name end end local _OnLoad = inst.OnLoad inst.OnLoad = function(inst, data) if _OnLoad then _OnLoad(inst, data) end if data and data.owner_userid then inst.owner_userid = data.owner_userid inst.owner_name = data.owner_name if not inst.components.named then inst:AddComponent("named") end inst.components.named:SetName( "Loot Protegido de " .. (inst.owner_name or "Jogador")) ApplyChestSecurity(inst) end end end) local SPECIAL_BOSSES = {"daywalker", "daywalker2", "sharkboi"} for _, prefab_name in ipairs(SPECIAL_BOSSES) do AddPrefabPostInit(prefab_name, function(inst) local _OnSave = inst.OnSave inst.OnSave = function(inst, data) if _OnSave then _OnSave(inst, data) end data._announced_defeat = inst._announced_defeat end local _OnLoad = inst.OnLoad inst.OnLoad = function(inst, data) if _OnLoad then _OnLoad(inst, data) end if data and data._announced_defeat then inst._announced_defeat = data._announced_defeat end end inst:DoTaskInTime(1, function() inst:ListenForEvent("minhealth", function(inst, data) ProcessBossDefeat(inst, data) end) inst:ListenForEvent("death", function(inst, data) ProcessBossDefeat(inst, data) end) end) end) end local DEATH_CAUSES = { ["darkness"] = "Escuridão (Charlie)", ["hunger"] = "Fome", ["starvation"] = "Fome", ["cold"] = "Congelamento", ["freezing"] = "Congelamento", ["hot"] = "Superaquecimento", ["overheating"] = "Superaquecimento", ["fire"] = "Fogo", ["sanitized"] = "Loucura", ["acidrain"] = "Chuva Ácida", ["flint"] = "Flint" } AddPlayerPostInit(function(inst) inst:ListenForEvent("death", function(player, data) local x, y, z = player.Transform:GetWorldPosition() local raw_cause = "Morte Desconhecida" if data then if data.cause then raw_cause = DEATH_CAUSES[tostring(data.cause)] or tostring(data.cause) elseif data.afflicter then raw_cause = data.afflicter:GetDisplayName() or data.afflicter.prefab end end if (raw_cause == "nil" or raw_cause == "NIL") and (player.LightWatcher and not player.LightWatcher:IsInLight()) then raw_cause = "Escuridão (Charlie)" end local killer_prefab = "environment" if data then if data.afflicter and data.afflicter.prefab then killer_prefab = data.afflicter.prefab elseif data.cause then killer_prefab = tostring(data.cause) end end if raw_cause == "Escuridão (Charlie)" then killer_prefab = "darkness" end local info = { name = player:GetDisplayName(), userid = player.userid, reason = raw_cause, prefab = killer_prefab, day = GLOBAL.TheWorld.state.cycles + 1, coords = {x = x, y = y, z = z} } SendToPanel("PLAYER_DEATH", info) end) end) AddPrefabPostInit("world", function(inst) inst:ListenForEvent("entity_death", function(world, data) if data and data.inst and data.inst:HasTag("epic") then ProcessBossDefeat(data.inst, data) end end) inst:ListenForEvent("ms_playerjoined", function(_, player) if not ENABLE_WELCOME or not player then return end local isMigrating = player.migration or player:HasTag("migrating") if isMigrating then GLOBAL.MOD_WELCOME_SESSION[player.userid] = true return end if player:HasTag("playerghost") then return end if GLOBAL.MOD_WELCOME_SESSION[player.userid] then return end GLOBAL.MOD_WELCOME_SESSION[player.userid] = true player:DoTaskInTime(4, function() if player:IsValid() then local name = player:GetDisplayName() local char_code = player.prefab local char_name = GLOBAL.STRINGS.CHARACTER_NAMES[string.upper( char_code)] or char_code TheNet:Announce("Seja bem-vindo(a) " .. name .. " (" .. char_name .. ") ao BrazukaBR!", nil, nil, 'join_game') SendToPanel("PLAYER_JOIN", { name = name, userid = player.userid, character = char_code, char_pretty = char_name }) if player.components.talker then player.components.talker:Say("Vamos à luta!") end end end) end) inst:ListenForEvent("ms_playerdespawn", function(_, player) if not player or not player.components.inventory then re
+[00:07:02]: [string " AddPrefabPostInit("treasurechest", functio..."]:1: variable 'AddPrefabPostInit' is not declared
+[00:07:16]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:07:16]: __START_P__	
+[00:07:16]: __P__:_NooB_|KU_bWNfbRjN	
+[00:07:16]: __END_P__	
+[00:07:31]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:07:31]: __START_P__	
+[00:07:31]: __P__:_NooB_|KU_bWNfbRjN	
+[00:07:31]: __END_P__	
+[00:07:34]: Server Autopaused	
+[00:07:35]: Server Unpaused	
+[00:07:36]: Server Autopaused	
+[00:07:45]: Server Unpaused	
+[00:07:46]: Server Autopaused	
+[00:07:46]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:07:46]: __START_P__	
+[00:07:46]: __P__:_NooB_|KU_bWNfbRjN	
+[00:07:46]: __END_P__	
+[00:07:46]: Server Unpaused	
+[00:08:01]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:08:01]: __START_P__	
+[00:08:01]: __P__:_NooB_|KU_bWNfbRjN	
+[00:08:01]: __END_P__	
+[00:08:05]: Server Autopaused	
+[00:08:06]: Server Unpaused	
+[00:08:15]: [Steam] SendUserDisconnect for '76561197992979658'
+[00:08:15]: Connection lost to 178.135.191.65|1 <10285332442322872580>
+[00:08:15]: [Shard] (KU_bWNfbRjN) disconnected from Master(1)
+[00:08:16]: Serializing user: session/2E7345848655920B/A7KM0NKPBEQN/0000000023
+[00:08:16]: Sim paused
+[00:08:16]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:08:16]: __START_P__	
+[00:08:16]: __END_P__	
+[00:08:31]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:08:31]: __START_P__	
+[00:08:31]: __END_P__	
+[00:08:46]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:08:46]: __START_P__	
+[00:08:46]: __END_P__	
+[00:09:01]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:09:01]: __START_P__	
+[00:09:01]: __END_P__	
+[00:09:16]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:09:16]: __START_P__	
+[00:09:16]: __END_P__	
+[00:09:31]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:09:31]: __START_P__	
+[00:09:31]: __END_P__	
+[00:09:46]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:09:46]: __START_P__	
+[00:09:46]: __END_P__	
+[00:10:01]: RemoteCommandInput: "print('__START_P__'); for i,v in ipairs(TheNet:GetClientTable()) do if v.performance==nil then print('__P__:'..v.name..'|'..v.userid) end end; print('__END_P__')"
+[00:10:01]: __START_P__	
+[00:10:01]: __END_P__	

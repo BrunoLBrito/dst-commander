@@ -1,0 +1,5 @@
+[00:03:05]: [Join Announcement] _NooB_
+[00:03:16]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[00:03:32]: [Leave Announcement] _NooB_
+[00:06:29]: [Join Announcement] _NooB_
+[00:06:40]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!

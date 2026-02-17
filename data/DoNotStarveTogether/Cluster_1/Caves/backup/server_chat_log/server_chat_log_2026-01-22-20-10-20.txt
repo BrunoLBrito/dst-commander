@@ -1,0 +1,8 @@
+[00:02:15]: [Join Announcement] _NooB_
+[00:02:50]: [Leave Announcement] _NooB_
+[00:20:25]: [Join Announcement] _NooB_
+[00:21:34]: [Death Announcement] _NooB_ was killed by Clockwork Rook. He became a spooky ghost!
+[00:21:43]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:22:30]: [Death Announcement] _NooB_ tentou amizade com Frog e se deu mal!
+[00:22:36]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:23:07]: [Leave Announcement] _NooB_

@@ -1,0 +1,2189 @@
+
+
+[2026-01-20 17:41:29] Client version: 1766451518
+[2026-01-20 17:41:29] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 17:41:29] ThreadedReadFromDisk: failed to open file: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 17:41:29] CAppInfoCacheReadFromDiskThread took 0 milliseconds to initialize
+[2026-01-20 17:41:33] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 17:41:34] Change number 0->33343898, apps: 0/0, packages: 0/0
+[2026-01-20 17:41:34] Requesting 1 apps, 1 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 17:41:34] Downloaded 1 apps via HTTP, 14 KB (3 KB compressed)
+[2026-01-20 17:41:34] Requesting 0 apps, 1 packages (full data, 1024 prev attempts, expected 17 KB)
+[2026-01-20 17:41:35] UpdatesJob: finished OK, apps updated 1 (14 KB), packages updated 1 (17 KB)
+[2026-01-20 17:41:35] Requesting 736 apps, 0 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-01-20 17:41:36] Requested 92 app access tokens, 24 received, 68 denied
+[2026-01-20 17:41:36] Updated SHAs with 24 new access tokens
+[2026-01-20 17:41:37] Downloaded 168 apps via HTTP, 2197 KB (527 KB compressed)
+[2026-01-20 17:41:37] Requesting 568 apps, 0 packages (full data, 1024 prev attempts, expected 2390 KB)
+[2026-01-20 17:41:40] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 17:41:40] App cache write succeeded /data/Steam/appcache/appinfo.vdf (690 apps, 2179 KB) in 17 ms
+[2026-01-20 17:41:40] UpdatesJob: finished OK, apps updated 736 (4613 KB), packages updated 0 (0 KB)
+[2026-01-20 17:41:40] UpdatesJob: apps still needs updates, run again
+[2026-01-20 17:41:40] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 17:41:40] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 17:41:40] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 17:41:40] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 4 KB)
+[2026-01-20 17:41:41] UpdatesJob: finished OK, apps updated 1 (4 KB), packages updated 0 (0 KB)
+[2026-01-20 17:41:41] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 17:41:41] Downloaded 1 apps via HTTP, 8 KB (2 KB compressed)
+[2026-01-20 17:41:41] UpdatesJob: finished OK, apps updated 1 (8 KB), packages updated 0 (0 KB)
+[2026-01-20 17:41:46] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 17:41:46] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2265 KB) in 21 ms
+
+
+[2026-01-20 18:09:52] Client version: 1766451518
+[2026-01-20 18:09:52] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 18:09:52] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 18:09:52] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 18:09:52] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 18:09:53] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 18:09:54] Packages changed: force all
+[2026-01-20 18:09:54] Apps changed: 960750=33344433,544550=33344046,
+[2026-01-20 18:09:54] Change number 33343898->33344451, apps: 2/331, packages: 0/0
+[2026-01-20 18:09:54] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 18:09:54] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 18:09:54] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 7 KB)
+[2026-01-20 18:09:55] UpdatesJob: finished OK, apps updated 1 (7 KB), packages updated 0 (0 KB)
+[2026-01-20 18:09:55] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 18:09:55] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 18:09:55] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 18:10:00] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 18:10:00] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2265 KB) in 22 ms
+
+
+[2026-01-20 18:15:30] Client version: 1766451518
+[2026-01-20 18:15:30] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 18:15:30] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 18:15:30] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 18:15:30] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 18:15:31] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 18:15:31] Packages changed: force all
+[2026-01-20 18:15:31] Change number 33344451->33344537, apps: 0/65, packages: 0/0
+[2026-01-20 18:15:32] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 18:15:32] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 18:15:32] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 18:15:32] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 18:15:32] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 18:15:33] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 18:41:07] Client version: 1766451518
+[2026-01-20 18:41:07] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 18:41:07] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 18:41:07] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 18:41:07] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 18:41:09] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 18:41:09] Packages changed: force all
+[2026-01-20 18:41:09] Apps changed: 1011850=33344912,2089300=33344902,784150=33344737,258550=33344671,
+[2026-01-20 18:41:09] Change number 33344537->33344929, apps: 4/331, packages: 0/0
+[2026-01-20 18:41:09] Requesting 72 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 18:41:10] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 18:41:10] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 18:41:10] UpdatesJob: finished OK, apps updated 1 (3 KB), packages updated 0 (0 KB)
+[2026-01-20 18:41:10] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 18:41:10] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 18:41:10] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 18:41:15] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 18:41:15] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2265 KB) in 350 ms
+
+
+[2026-01-20 19:23:00] Client version: 1766451518
+[2026-01-20 19:23:00] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 19:23:00] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 19:23:00] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 19:23:00] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 19:23:02] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 19:23:02] Packages changed: force all
+[2026-01-20 19:23:02] Apps changed: 258550=33345560,376210=33345072,
+[2026-01-20 19:23:02] Change number 33344929->33345602, apps: 2/616, packages: 0/0
+[2026-01-20 19:23:02] Requesting 71 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 19:23:03] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 19:23:03] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 19:23:03] UpdatesJob: finished OK, apps updated 1 (3 KB), packages updated 0 (0 KB)
+[2026-01-20 19:23:03] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 19:23:03] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 19:23:03] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 19:23:08] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 19:23:08] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2265 KB) in 24 ms
+
+
+[2026-01-20 19:28:33] Client version: 1766451518
+[2026-01-20 19:28:33] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 19:28:33] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 19:28:33] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 19:28:33] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 19:28:35] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 19:28:35] Packages changed: force all
+[2026-01-20 19:28:35] Change number 33345602->33345692, apps: 0/96, packages: 0/0
+[2026-01-20 19:28:35] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 19:28:36] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 19:28:36] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 19:28:36] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 19:28:36] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 19:28:36] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 19:40:20] Client version: 1766451518
+[2026-01-20 19:40:20] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 19:40:20] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 19:40:20] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 19:40:20] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 19:40:22] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 19:40:23] Packages changed: force all
+[2026-01-20 19:40:23] Apps changed: 304930=33345700,
+[2026-01-20 19:40:23] Change number 33345692->33345878, apps: 1/221, packages: 0/0
+[2026-01-20 19:40:23] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 19:40:23] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 19:40:24] Downloaded 1 apps via HTTP, 17 KB (4 KB compressed)
+[2026-01-20 19:40:24] UpdatesJob: finished OK, apps updated 1 (17 KB), packages updated 0 (0 KB)
+[2026-01-20 19:40:24] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 19:40:24] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 19:40:24] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 19:40:29] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 19:40:30] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2265 KB) in 1641 ms
+
+
+[2026-01-20 19:53:05] Client version: 1766451518
+[2026-01-20 19:53:05] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 19:53:05] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 19:53:05] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 19:53:05] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 19:53:06] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 19:53:06] Packages changed: force all
+[2026-01-20 19:53:06] Change number 33345878->33346092, apps: 0/308, packages: 0/0
+[2026-01-20 19:53:06] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 19:53:07] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 19:53:07] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 19:53:07] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 19:53:07] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 19:53:07] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 19:58:03] Client version: 1766451518
+[2026-01-20 19:58:03] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 19:58:03] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 19:58:03] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 19:58:03] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-20 19:58:05] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 19:58:06] Packages changed: force all
+[2026-01-20 19:58:06] Change number 33346092->33346171, apps: 0/66, packages: 0/0
+[2026-01-20 19:58:06] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 19:58:06] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 19:58:06] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 19:58:06] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 19:58:06] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 19:58:07] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 20:04:09] Client version: 1766451518
+[2026-01-20 20:04:09] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 20:04:09] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 20:04:09] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 20:04:09] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 20:04:11] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 20:04:11] Packages changed: force all
+[2026-01-20 20:04:11] Change number 33346171->33346275, apps: 0/87, packages: 0/0
+[2026-01-20 20:04:11] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 20:04:12] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 20:04:12] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 20:04:12] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 20:04:12] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 20:04:12] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 20:08:57] Client version: 1766451518
+[2026-01-20 20:08:57] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 20:08:57] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 20:08:57] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 20:08:57] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-20 20:08:59] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 20:08:59] Packages changed: force all
+[2026-01-20 20:08:59] Change number 33346275->33346371, apps: 0/75, packages: 0/0
+[2026-01-20 20:08:59] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 20:09:00] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 20:09:00] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 20:09:00] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 20:09:00] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 20:09:00] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 20:17:22] Client version: 1766451518
+[2026-01-20 20:17:22] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 20:17:22] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 20:17:22] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 20:17:22] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 20:17:23] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 20:17:24] Packages changed: force all
+[2026-01-20 20:17:24] Change number 33346371->33346480, apps: 0/89, packages: 0/0
+[2026-01-20 20:17:24] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 20:17:24] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 20:17:24] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 20:17:24] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 20:17:24] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 20:17:25] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 20:25:05] Client version: 1766451518
+[2026-01-20 20:25:05] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 20:25:05] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 20:25:05] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 20:25:05] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-20 20:25:07] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 20:25:07] Packages changed: force all
+[2026-01-20 20:25:07] Change number 33346480->33346597, apps: 0/89, packages: 0/0
+[2026-01-20 20:25:07] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 20:25:07] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 20:25:07] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 20:25:08] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 20:25:08] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 20:25:08] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 20:37:19] Client version: 1766451518
+[2026-01-20 20:37:19] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 20:37:19] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 20:37:19] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 20:37:19] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 20:37:22] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 20:37:22] Packages changed: force all
+[2026-01-20 20:37:22] Apps changed: 1519140=33346680,
+[2026-01-20 20:37:22] Change number 33346597->33346775, apps: 1/193, packages: 0/0
+[2026-01-20 20:37:22] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 20:37:23] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 20:37:23] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 6 KB)
+[2026-01-20 20:37:23] UpdatesJob: finished OK, apps updated 1 (6 KB), packages updated 0 (0 KB)
+[2026-01-20 20:37:23] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 20:37:23] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 20:37:24] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 20:37:28] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 20:37:28] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2265 KB) in 19 ms
+
+
+[2026-01-20 20:40:59] Client version: 1766451518
+[2026-01-20 20:40:59] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 20:40:59] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 20:40:59] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 20:40:59] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 20:41:01] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 20:41:01] Change number 33346775->33346814, apps: 0/38, packages: 0/3
+[2026-01-20 20:41:01] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 20:41:02] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 20:41:02] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 20:41:02] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 20:41:02] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 20:41:02] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 20:50:00] Client version: 1766451518
+[2026-01-20 20:50:00] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 20:50:00] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 20:50:00] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 20:50:00] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-20 20:50:01] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 20:50:02] Packages changed: force all
+[2026-01-20 20:50:02] Apps changed: 393380=33346918,
+[2026-01-20 20:50:02] Change number 33346814->33347252, apps: 1/191, packages: 0/0
+[2026-01-20 20:50:02] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 20:50:02] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 20:50:02] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 20:50:02] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 20:50:03] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 20:50:03] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 20:59:29] Client version: 1766451518
+[2026-01-20 20:59:29] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 20:59:29] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 20:59:29] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 20:59:29] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 20:59:31] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 20:59:31] Packages changed: force all
+[2026-01-20 20:59:31] Change number 33347252->33347421, apps: 0/110, packages: 0/0
+[2026-01-20 20:59:31] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 20:59:32] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 20:59:32] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 20:59:32] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 20:59:32] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 20:59:32] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 21:13:41] Client version: 1766451518
+[2026-01-20 21:13:41] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 21:13:41] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 21:13:41] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 21:13:41] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 21:13:43] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 21:13:43] Packages changed: force all
+[2026-01-20 21:13:43] Apps changed: 2089300=33347716,
+[2026-01-20 21:13:43] Change number 33347421->33347766, apps: 1/150, packages: 0/0
+[2026-01-20 21:13:43] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 21:13:44] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 21:13:44] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 21:13:44] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 21:13:44] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 21:13:44] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 21:23:21] Client version: 1766451518
+[2026-01-20 21:23:21] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 21:23:21] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 21:23:21] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 21:23:21] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 21:23:22] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 21:23:23] Packages changed: force all
+[2026-01-20 21:23:23] Apps changed: 414120=33347801,
+[2026-01-20 21:23:23] Change number 33347766->33347925, apps: 1/109, packages: 0/0
+[2026-01-20 21:23:23] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 21:23:23] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 21:23:23] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 4 KB)
+[2026-01-20 21:23:24] UpdatesJob: finished OK, apps updated 1 (4 KB), packages updated 0 (0 KB)
+[2026-01-20 21:23:24] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 21:23:24] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 21:23:24] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 21:23:29] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 21:23:29] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2265 KB) in 17 ms
+
+
+[2026-01-20 21:32:25] Client version: 1766451518
+[2026-01-20 21:32:25] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 21:32:25] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 21:32:25] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 21:32:25] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 21:32:26] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 21:32:27] Packages changed: force all
+[2026-01-20 21:32:27] Change number 33347925->33348026, apps: 0/164, packages: 0/0
+[2026-01-20 21:32:27] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 21:32:27] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 21:32:27] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 21:32:27] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 21:32:27] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 21:32:28] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 21:34:40] Client version: 1766451518
+[2026-01-20 21:34:40] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 21:34:40] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 21:34:40] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 21:34:40] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-20 21:34:41] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 21:34:42] Change number 33348026->33348053, apps: 0/25, packages: 0/1
+[2026-01-20 21:34:42] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 21:34:42] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 21:34:42] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 21:34:42] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 21:34:43] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 21:34:43] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 22:07:12] Client version: 1766451518
+[2026-01-20 22:07:12] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 22:07:12] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 22:07:12] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 22:07:12] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-20 22:07:14] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 22:07:14] Packages changed: force all
+[2026-01-20 22:07:14] Apps changed: 4000=33348423,393380=33348271,105600=33348230,2089300=33348055,
+[2026-01-20 22:07:14] Change number 33348053->33348508, apps: 4/295, packages: 0/0
+[2026-01-20 22:07:14] Requesting 73 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 22:07:15] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 22:07:15] Downloaded 1 apps via HTTP, 12 KB (3 KB compressed)
+[2026-01-20 22:07:15] UpdatesJob: finished OK, apps updated 1 (12 KB), packages updated 0 (0 KB)
+[2026-01-20 22:07:15] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 22:07:15] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 22:07:15] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 22:07:20] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 22:07:20] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2265 KB) in 19 ms
+
+
+[2026-01-20 22:32:43] Client version: 1766451518
+[2026-01-20 22:32:43] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 22:32:43] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 22:32:43] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 22:32:43] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-20 22:32:45] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 22:32:45] Packages changed: force all
+[2026-01-20 22:32:45] Apps changed: 2224170=33348674,1120480=33348537,
+[2026-01-20 22:32:45] Change number 33348508->33348855, apps: 2/246, packages: 0/0
+[2026-01-20 22:32:45] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 22:32:46] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 22:32:46] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 22:32:46] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 22:32:46] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 22:32:46] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 22:45:10] Client version: 1766451518
+[2026-01-20 22:45:10] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 22:45:10] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 22:45:10] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 22:45:10] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-20 22:45:11] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 22:45:12] Packages changed: force all
+[2026-01-20 22:45:12] Change number 33348855->33349031, apps: 0/214, packages: 0/0
+[2026-01-20 22:45:12] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 22:45:12] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 22:45:12] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 22:45:12] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 22:45:12] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 22:45:13] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-20 23:00:43] Client version: 1766451518
+[2026-01-20 23:00:43] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 23:00:43] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-20 23:00:43] ThreadedReadFromDisk: apps updated: 739
+[2026-01-20 23:00:43] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-20 23:00:45] RequestAppInfoUpdate: AppIDs 7
+[2026-01-20 23:00:45] Packages changed: force all
+[2026-01-20 23:00:45] Apps changed: 983870=33349217,
+[2026-01-20 23:00:45] Change number 33349031->33349254, apps: 1/167, packages: 0/0
+[2026-01-20 23:00:45] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-20 23:00:46] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-20 23:00:46] Downloaded 1 apps via HTTP, 9 KB (2 KB compressed)
+[2026-01-20 23:00:46] UpdatesJob: finished OK, apps updated 1 (9 KB), packages updated 0 (0 KB)
+[2026-01-20 23:00:46] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-20 23:00:46] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-20 23:00:46] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-20 23:00:51] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-20 23:00:51] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2265 KB) in 21 ms
+
+
+[2026-01-21 01:17:58] Client version: 1766451518
+[2026-01-21 01:17:58] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 01:17:58] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 01:17:58] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 01:17:58] CAppInfoCacheReadFromDiskThread took 24 milliseconds to initialize
+[2026-01-21 01:17:59] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 01:18:00] Packages changed: force all
+[2026-01-21 01:18:00] Apps changed: force all
+[2026-01-21 01:18:00] Change number 33349254->33351063, apps: 0/0, packages: 0/0
+[2026-01-21 01:18:00] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-01-21 01:18:01] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 01:18:01] Downloaded 2 apps via HTTP, 20 KB (5 KB compressed)
+[2026-01-21 01:18:01] Requesting 4 apps, 0 packages (full data, 1024 prev attempts, expected 22 KB)
+[2026-01-21 01:18:01] UpdatesJob: finished OK, apps updated 6 (43 KB), packages updated 0 (0 KB)
+[2026-01-21 01:18:01] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 01:18:01] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 01:18:01] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 01:18:06] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 01:18:06] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2265 KB) in 261 ms
+
+
+[2026-01-21 01:33:34] Client version: 1766451518
+[2026-01-21 01:33:34] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 01:33:34] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 01:33:34] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 01:33:34] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-21 01:33:36] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 01:33:36] Packages changed: force all
+[2026-01-21 01:33:36] Change number 33351063->33351254, apps: 0/145, packages: 0/0
+[2026-01-21 01:33:36] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 01:33:37] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 01:33:37] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 01:33:37] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 01:33:37] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 01:33:37] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-21 01:39:39] Client version: 1766451518
+[2026-01-21 01:39:39] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 01:39:39] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 01:39:39] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 01:39:39] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-21 01:39:41] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 01:39:41] Packages changed: force all
+[2026-01-21 01:39:41] Apps changed: 611300=33351256,
+[2026-01-21 01:39:41] Change number 33351254->33351341, apps: 1/66, packages: 0/0
+[2026-01-21 01:39:41] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 01:39:42] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 01:39:42] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 01:39:42] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 01:39:42] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 01:39:42] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-21 02:02:04] Client version: 1766451518
+[2026-01-21 02:02:04] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 02:02:04] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 02:02:04] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 02:02:04] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-21 02:02:05] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 02:02:06] Packages changed: force all
+[2026-01-21 02:02:06] Apps changed: 616720=33351601,2089300=33351550,
+[2026-01-21 02:02:06] Change number 33351341->33351629, apps: 2/196, packages: 0/0
+[2026-01-21 02:02:06] Requesting 71 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 02:02:06] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 02:02:06] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 02:02:06] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 02:02:06] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 02:02:07] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-21 02:06:10] Client version: 1766451518
+[2026-01-21 02:06:10] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 02:06:10] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 02:06:10] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 02:06:10] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-21 02:06:12] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 02:06:12] Packages changed: force all
+[2026-01-21 02:06:12] Apps changed: 616720=33351671,
+[2026-01-21 02:06:12] Change number 33351629->33351683, apps: 1/42, packages: 0/0
+[2026-01-21 02:06:12] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 02:06:13] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 02:06:13] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 02:06:13] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 02:06:13] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 02:06:13] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-21 12:39:38] Client version: 1766451518
+[2026-01-21 12:39:38] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 12:39:38] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 12:39:38] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 12:39:38] CAppInfoCacheReadFromDiskThread took 23 milliseconds to initialize
+[2026-01-21 12:39:39] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 12:39:40] Packages changed: force all
+[2026-01-21 12:39:40] Apps changed: force all
+[2026-01-21 12:39:40] Change number 33351683->33360835, apps: 0/0, packages: 0/0
+[2026-01-21 12:39:40] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-01-21 12:39:40] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 12:39:41] Downloaded 6 apps via HTTP, 66 KB (16 KB compressed)
+[2026-01-21 12:39:41] Requesting 8 apps, 0 packages (full data, 1024 prev attempts, expected 46 KB)
+[2026-01-21 12:39:41] UpdatesJob: finished OK, apps updated 14 (112 KB), packages updated 0 (0 KB)
+[2026-01-21 12:39:41] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 12:39:41] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 12:39:41] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 12:39:46] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 12:39:46] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2266 KB) in 22 ms
+
+
+[2026-01-21 12:43:55] Client version: 1766451518
+[2026-01-21 12:43:55] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 12:43:55] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 12:43:55] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 12:43:55] CAppInfoCacheReadFromDiskThread took 23 milliseconds to initialize
+[2026-01-21 12:43:57] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 12:43:57] Packages changed: force all
+[2026-01-21 12:43:57] Apps changed: 376210=33360847,1324780=33360840,
+[2026-01-21 12:43:57] Change number 33360835->33360898, apps: 2/51, packages: 0/0
+[2026-01-21 12:43:57] Requesting 71 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 12:43:58] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 12:43:58] Downloaded 2 apps via HTTP, 19 KB (5 KB compressed)
+[2026-01-21 12:43:58] UpdatesJob: finished OK, apps updated 2 (19 KB), packages updated 0 (0 KB)
+[2026-01-21 12:43:58] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 12:43:58] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 12:43:59] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 12:44:03] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 12:44:03] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2266 KB) in 20 ms
+
+
+[2026-01-21 12:49:58] Client version: 1766451518
+[2026-01-21 12:49:58] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 12:49:58] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 12:49:58] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 12:49:58] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-21 12:50:00] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 12:50:00] Packages changed: force all
+[2026-01-21 12:50:00] Change number 33360898->33361010, apps: 0/102, packages: 0/0
+[2026-01-21 12:50:00] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 12:50:01] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 12:50:01] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 12:50:01] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 12:50:01] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 12:50:01] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-21 12:54:42] Client version: 1766451518
+[2026-01-21 12:54:42] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 12:54:42] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 12:54:42] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 12:54:42] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-21 12:54:44] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 12:54:44] Packages changed: force all
+[2026-01-21 12:54:44] Change number 33361010->33361073, apps: 0/54, packages: 0/0
+[2026-01-21 12:54:44] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 12:54:45] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 12:54:45] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 12:54:45] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 12:54:45] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 12:54:45] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-21 13:21:52] Client version: 1766451518
+[2026-01-21 13:21:52] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 13:21:52] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 13:21:52] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 13:21:52] CAppInfoCacheReadFromDiskThread took 23 milliseconds to initialize
+[2026-01-21 13:21:54] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 13:21:54] Packages changed: force all
+[2026-01-21 13:21:54] Apps changed: 376210=33361575,589290=33361209,2635410=33361208,
+[2026-01-21 13:21:54] Change number 33361073->33361609, apps: 3/384, packages: 0/0
+[2026-01-21 13:21:54] Requesting 72 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 13:21:55] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 13:21:55] Downloaded 1 apps via HTTP, 8 KB (2 KB compressed)
+[2026-01-21 13:21:55] UpdatesJob: finished OK, apps updated 1 (8 KB), packages updated 0 (0 KB)
+[2026-01-21 13:21:55] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 13:21:55] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 13:21:56] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 13:22:00] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 13:22:00] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2266 KB) in 25 ms
+
+
+[2026-01-21 14:01:37] Client version: 1766451518
+[2026-01-21 14:01:37] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 14:01:37] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 14:01:37] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 14:01:37] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-21 14:01:38] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 14:01:39] Packages changed: force all
+[2026-01-21 14:01:39] Apps changed: 281990=33362194,1511630=33361890,1324780=33361650,
+[2026-01-21 14:01:39] Change number 33361609->33362390, apps: 3/476, packages: 0/0
+[2026-01-21 14:01:39] Requesting 72 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 14:01:39] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 14:01:40] Downloaded 1 apps via HTTP, 11 KB (2 KB compressed)
+[2026-01-21 14:01:40] UpdatesJob: finished OK, apps updated 1 (11 KB), packages updated 0 (0 KB)
+[2026-01-21 14:01:40] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 14:01:40] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 14:01:40] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 14:01:45] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 14:01:45] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2266 KB) in 30 ms
+
+
+[2026-01-21 16:09:59] Client version: 1766451518
+[2026-01-21 16:09:59] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 16:09:59] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 16:09:59] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 16:09:59] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-21 16:10:01] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 16:10:01] Packages changed: force all
+[2026-01-21 16:10:01] Apps changed: 525640=33364943,983870=33364681,108600=33364378,2089300=33364150,2398520=33363787,258550=33363615,394690=33363309,589290=33363032,2635410=33363031,16900=33363004,4000=33362598,281990=33362452,
+[2026-01-21 16:10:01] Change number 33362390->33364944, apps: 12/1597, packages: 0/0
+[2026-01-21 16:10:01] Requesting 81 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 16:10:02] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 16:10:02] Downloaded 2 apps via HTTP, 21 KB (5 KB compressed)
+[2026-01-21 16:10:02] Requesting 3 apps, 0 packages (full data, 1024 prev attempts, expected 14 KB)
+[2026-01-21 16:10:02] UpdatesJob: finished OK, apps updated 5 (36 KB), packages updated 0 (0 KB)
+[2026-01-21 16:10:02] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 16:10:02] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 16:10:02] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 16:10:07] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 16:10:07] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2266 KB) in 28 ms
+
+
+[2026-01-21 16:19:44] Client version: 1766451518
+[2026-01-21 16:19:44] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 16:19:44] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 16:19:44] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 16:19:44] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-21 16:19:45] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 16:19:45] Packages changed: force all
+[2026-01-21 16:19:45] Apps changed: 4000=33365066,
+[2026-01-21 16:19:45] Change number 33364944->33365119, apps: 1/215, packages: 0/0
+[2026-01-21 16:19:45] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 16:19:46] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 16:19:46] Downloaded 1 apps via HTTP, 12 KB (3 KB compressed)
+[2026-01-21 16:19:46] UpdatesJob: finished OK, apps updated 1 (12 KB), packages updated 0 (0 KB)
+[2026-01-21 16:19:46] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 16:19:46] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 16:19:46] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 16:19:51] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 16:19:51] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2266 KB) in 27 ms
+
+
+[2026-01-21 19:43:09] Client version: 1766451518
+[2026-01-21 19:43:09] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 19:43:09] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 19:43:09] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 19:43:09] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-21 19:43:10] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 19:43:11] Packages changed: force all
+[2026-01-21 19:43:11] Apps changed: 611300=33368668,258550=33368162,1324780=33367890,589290=33367692,2635410=33367690,2089300=33367636,983870=33367566,960750=33366893,544550=33366786,573090=33366013,1176470=33365653,393380=33365173,
+[2026-01-21 19:43:11] Change number 33365119->33368748, apps: 12/1966, packages: 0/0
+[2026-01-21 19:43:11] Requesting 80 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 19:43:11] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 19:43:11] Downloaded 3 apps via HTTP, 32 KB (8 KB compressed)
+[2026-01-21 19:43:11] Requesting 4 apps, 0 packages (full data, 1024 prev attempts, expected 25 KB)
+[2026-01-21 19:43:12] UpdatesJob: finished OK, apps updated 7 (57 KB), packages updated 0 (0 KB)
+[2026-01-21 19:43:12] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 19:43:12] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 19:43:12] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 19:43:17] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 19:43:17] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2266 KB) in 17 ms
+
+
+[2026-01-21 20:09:05] Client version: 1766451518
+[2026-01-21 20:09:05] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 20:09:05] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-21 20:09:05] ThreadedReadFromDisk: apps updated: 739
+[2026-01-21 20:09:05] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-21 20:09:07] RequestAppInfoUpdate: AppIDs 7
+[2026-01-21 20:09:07] Packages changed: force all
+[2026-01-21 20:09:07] Apps changed: 635260=33369126,376210=33369008,
+[2026-01-21 20:09:07] Change number 33368748->33369188, apps: 2/432, packages: 0/0
+[2026-01-21 20:09:07] Requesting 71 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-21 20:09:08] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-21 20:09:08] Downloaded 1 apps via HTTP, 9 KB (2 KB compressed)
+[2026-01-21 20:09:08] UpdatesJob: finished OK, apps updated 1 (9 KB), packages updated 0 (0 KB)
+[2026-01-21 20:09:08] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-21 20:09:08] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-21 20:09:08] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-21 20:09:13] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-21 20:09:13] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2266 KB) in 18 ms
+
+
+[2026-01-22 00:44:39] Client version: 1769026246
+[2026-01-22 00:44:39] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 00:44:39] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 00:44:39] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 00:44:39] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 00:44:40] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 00:44:40] Packages changed: force all
+[2026-01-22 00:44:40] Apps changed: 393380=33373050,1157700=33372949,570=33372899,573090=33372627,1324780=33372237,983870=33372233,440900=33372155,730=33371987,2089300=33371971,258550=33371919,1519140=33371871,280790=33371075,1379630=33369464,589290=33369291,2635410=33369289,4000=33369219,
+[2026-01-22 00:44:40] Change number 33369188->33373178, apps: 16/2133, packages: 0/0
+[2026-01-22 00:44:40] Requesting 85 apps, 1 packages (meta data, 1024 prev attempts, expected 4 KB)
+[2026-01-22 00:44:41] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 00:44:41] Downloaded 4 apps via HTTP, 68 KB (17 KB compressed)
+[2026-01-22 00:44:41] Requesting 3 apps, 0 packages (full data, 1024 prev attempts, expected 16 KB)
+[2026-01-22 00:44:41] UpdatesJob: finished OK, apps updated 7 (84 KB), packages updated 0 (0 KB)
+[2026-01-22 00:44:41] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 00:44:42] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 00:44:42] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 00:44:46] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 00:44:46] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2266 KB) in 18 ms
+
+
+[2026-01-22 01:06:26] Client version: 1769026246
+[2026-01-22 01:06:26] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 01:06:26] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 01:06:26] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 01:06:26] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-22 01:06:27] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 01:06:27] Packages changed: force all
+[2026-01-22 01:06:27] Apps changed: 983870=33373293,1011850=33373223,
+[2026-01-22 01:06:27] Change number 33373178->33373443, apps: 2/185, packages: 0/0
+[2026-01-22 01:06:27] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 01:06:28] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 01:06:28] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 01:06:28] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 01:06:28] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 01:06:28] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 01:31:50] Client version: 1769026246
+[2026-01-22 01:31:50] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 01:31:50] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 01:31:50] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 01:31:50] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-22 01:31:51] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 01:31:51] Packages changed: force all
+[2026-01-22 01:31:51] Apps changed: 322330=33373799,
+[2026-01-22 01:31:51] Change number 33373443->33373814, apps: 1/286, packages: 0/0
+[2026-01-22 01:31:51] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 01:31:52] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 01:31:52] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 01:31:52] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 01:31:52] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 01:31:52] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 01:36:06] Client version: 1769026246
+[2026-01-22 01:36:06] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 01:36:06] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 01:36:06] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 01:36:06] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 01:36:09] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 01:36:09] Change number 33373814->33373883, apps: 0/57, packages: 0/3
+[2026-01-22 01:36:09] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 01:36:10] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 01:36:10] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 01:36:10] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 01:36:10] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 01:36:10] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 01:43:26] Client version: 1769026246
+[2026-01-22 01:43:26] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 01:43:26] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 01:43:26] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 01:43:26] CAppInfoCacheReadFromDiskThread took 23 milliseconds to initialize
+[2026-01-22 01:43:28] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 01:43:28] Change number 33373883->33374001, apps: 0/96, packages: 0/2
+[2026-01-22 01:43:28] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 01:43:29] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 01:43:29] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 01:43:29] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 01:43:29] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 01:43:29] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 01:53:54] Client version: 1769026246
+[2026-01-22 01:53:54] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 01:53:54] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 01:53:54] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 01:53:54] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-22 01:53:55] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 01:53:56] Packages changed: force all
+[2026-01-22 01:53:56] Apps changed: 1858670=33374033,
+[2026-01-22 01:53:56] Change number 33374001->33374140, apps: 1/108, packages: 0/0
+[2026-01-22 01:53:56] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 01:53:56] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 01:53:56] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 4 KB)
+[2026-01-22 01:53:56] UpdatesJob: finished OK, apps updated 1 (4 KB), packages updated 0 (0 KB)
+[2026-01-22 01:53:56] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 01:53:57] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 01:53:57] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 01:54:01] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 01:54:01] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2266 KB) in 20 ms
+
+
+[2026-01-22 02:06:06] Client version: 1769026246
+[2026-01-22 02:06:06] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 02:06:06] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 02:06:06] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 02:06:06] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 02:06:08] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 02:06:08] Packages changed: force all
+[2026-01-22 02:06:08] Change number 33374140->33374341, apps: 0/146, packages: 0/0
+[2026-01-22 02:06:08] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 02:06:09] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 02:06:09] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 02:06:09] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 02:06:09] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 02:06:09] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 02:16:20] Client version: 1769026246
+[2026-01-22 02:16:20] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 02:16:20] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 02:16:20] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 02:16:20] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 02:16:21] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 02:16:22] Packages changed: force all
+[2026-01-22 02:16:22] Apps changed: 730=33374486,2089300=33374460,
+[2026-01-22 02:16:22] Change number 33374341->33374499, apps: 2/171, packages: 0/0
+[2026-01-22 02:16:22] Requesting 71 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 02:16:22] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 02:16:22] Downloaded 1 apps via HTTP, 31 KB (7 KB compressed)
+[2026-01-22 02:16:22] UpdatesJob: finished OK, apps updated 1 (31 KB), packages updated 0 (0 KB)
+[2026-01-22 02:16:22] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 02:16:23] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 02:16:23] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 02:16:27] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 02:16:27] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2267 KB) in 17 ms
+
+
+[2026-01-22 02:25:25] Client version: 1769026246
+[2026-01-22 02:25:25] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 02:25:25] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 02:25:25] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 02:25:25] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-22 02:25:27] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 02:25:27] Packages changed: force all
+[2026-01-22 02:25:27] Change number 33374499->33374632, apps: 0/106, packages: 0/0
+[2026-01-22 02:25:27] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 02:25:28] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 02:25:28] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 02:25:28] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 02:25:28] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 02:25:28] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 02:31:42] Client version: 1769026246
+[2026-01-22 02:31:42] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 02:31:42] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 02:31:42] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 02:31:42] CAppInfoCacheReadFromDiskThread took 28 milliseconds to initialize
+[2026-01-22 02:31:44] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 02:31:44] Packages changed: force all
+[2026-01-22 02:31:44] Change number 33374632->33374703, apps: 0/57, packages: 0/0
+[2026-01-22 02:31:44] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 02:31:45] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 02:31:45] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 02:31:45] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 02:31:45] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 02:31:45] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 19:09:44] Client version: 1769026246
+[2026-01-22 19:09:44] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 19:09:44] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 19:09:44] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 19:09:44] CAppInfoCacheReadFromDiskThread took 25 milliseconds to initialize
+[2026-01-22 19:09:45] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 19:09:46] Packages changed: force all
+[2026-01-22 19:09:46] Apps changed: force all
+[2026-01-22 19:09:46] Change number 33374703->33391751, apps: 0/0, packages: 0/0
+[2026-01-22 19:09:46] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-01-22 19:09:46] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 19:09:46] Downloaded 9 apps via HTTP, 249 KB (42 KB compressed)
+[2026-01-22 19:09:46] Requesting 14 apps, 0 packages (full data, 1024 prev attempts, expected 73 KB)
+[2026-01-22 19:09:47] UpdatesJob: finished OK, apps updated 23 (322 KB), packages updated 0 (0 KB)
+[2026-01-22 19:09:47] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 19:09:47] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 19:09:47] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 19:09:52] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 19:09:52] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2268 KB) in 19 ms
+
+
+[2026-01-22 19:20:44] Client version: 1769026246
+[2026-01-22 19:20:44] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 19:20:44] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 19:20:44] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 19:20:44] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 19:20:46] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 19:20:46] Packages changed: force all
+[2026-01-22 19:20:46] Apps changed: 1751270=33391766,
+[2026-01-22 19:20:46] Change number 33391751->33392021, apps: 1/196, packages: 0/0
+[2026-01-22 19:20:46] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 19:20:47] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 19:20:47] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 5 KB)
+[2026-01-22 19:20:47] UpdatesJob: finished OK, apps updated 1 (5 KB), packages updated 0 (0 KB)
+[2026-01-22 19:20:47] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 19:20:47] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 19:20:47] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 19:20:52] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 19:20:52] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2268 KB) in 17 ms
+
+
+[2026-01-22 19:30:52] Client version: 1769026246
+[2026-01-22 19:30:52] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 19:30:52] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 19:30:52] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 19:30:52] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 19:30:54] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 19:30:54] Packages changed: force all
+[2026-01-22 19:30:54] Change number 33392021->33392181, apps: 0/129, packages: 0/0
+[2026-01-22 19:30:54] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 19:30:55] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 19:30:55] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 19:30:55] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 19:30:55] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 19:30:55] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 20:10:07] Client version: 1769026246
+[2026-01-22 20:10:07] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 20:10:07] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 20:10:07] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 20:10:07] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-22 20:10:09] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 20:10:09] Packages changed: force all
+[2026-01-22 20:10:09] Apps changed: 1379630=33392793,108600=33392480,1324780=33392447,589290=33392322,2635410=33392321,1511630=33392266,
+[2026-01-22 20:10:09] Change number 33392181->33392797, apps: 6/631, packages: 0/0
+[2026-01-22 20:10:09] Requesting 75 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 20:10:10] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 20:10:10] Downloaded 1 apps via HTTP, 11 KB (3 KB compressed)
+[2026-01-22 20:10:10] UpdatesJob: finished OK, apps updated 1 (11 KB), packages updated 0 (0 KB)
+[2026-01-22 20:10:10] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 20:10:10] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 20:10:10] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 20:10:15] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 20:10:15] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2268 KB) in 17 ms
+
+
+[2026-01-22 20:18:02] Client version: 1769026246
+[2026-01-22 20:18:02] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 20:18:02] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 20:18:02] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 20:18:02] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 20:18:04] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 20:18:04] Packages changed: force all
+[2026-01-22 20:18:04] Apps changed: 376210=33392809,
+[2026-01-22 20:18:04] Change number 33392797->33392927, apps: 1/134, packages: 0/0
+[2026-01-22 20:18:05] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 20:18:05] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 20:18:05] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 20:18:05] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 20:18:05] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 20:18:06] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 20:22:41] Client version: 1769026246
+[2026-01-22 20:22:41] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 20:22:41] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 20:22:41] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 20:22:41] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-22 20:22:43] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 20:22:43] Packages changed: force all
+[2026-01-22 20:22:43] Change number 33392927->33393080, apps: 0/75, packages: 0/0
+[2026-01-22 20:22:43] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 20:22:44] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 20:22:44] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 20:22:44] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 20:22:44] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 20:22:44] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 21:53:44] Client version: 1769026246
+[2026-01-22 21:53:44] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 21:53:44] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 21:53:44] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 21:53:44] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 21:53:45] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 21:53:45] Packages changed: force all
+[2026-01-22 21:53:45] Apps changed: 2635410=33394467,589290=33394465,570=33394376,1511630=33393978,983870=33393874,4000=33393590,1539140=33393538,1379630=33393471,
+[2026-01-22 21:53:45] Change number 33393080->33394471, apps: 8/856, packages: 0/0
+[2026-01-22 21:53:45] Requesting 77 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 21:53:46] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 21:53:46] Downloaded 3 apps via HTTP, 40 KB (11 KB compressed)
+[2026-01-22 21:53:46] UpdatesJob: finished OK, apps updated 3 (40 KB), packages updated 0 (0 KB)
+[2026-01-22 21:53:46] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 21:53:46] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 21:53:47] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 21:53:51] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 21:53:51] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2268 KB) in 22 ms
+
+
+[2026-01-22 22:20:49] Client version: 1769026246
+[2026-01-22 22:20:49] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 22:20:49] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 22:20:49] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 22:20:49] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-22 22:20:51] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 22:20:51] Packages changed: force all
+[2026-01-22 22:20:51] Apps changed: 1519140=33394787,1511630=33394722,
+[2026-01-22 22:20:51] Change number 33394471->33394845, apps: 2/346, packages: 0/0
+[2026-01-22 22:20:51] Requesting 71 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 22:20:52] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 22:20:52] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 6 KB)
+[2026-01-22 22:20:52] UpdatesJob: finished OK, apps updated 1 (6 KB), packages updated 0 (0 KB)
+[2026-01-22 22:20:52] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 22:20:52] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 22:20:52] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 22:20:57] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 22:20:57] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2268 KB) in 388 ms
+
+
+[2026-01-22 22:22:32] Client version: 1769026246
+[2026-01-22 22:22:32] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 22:22:32] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 22:22:32] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 22:22:32] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-22 22:22:34] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 22:22:35] Change number 33394845->33394869, apps: 0/19, packages: 0/1
+[2026-01-22 22:22:35] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 22:22:35] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 22:22:35] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 22:22:35] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 22:22:36] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 22:22:36] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 22:33:55] Client version: 1769026246
+[2026-01-22 22:33:55] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 22:33:55] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 22:33:55] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 22:33:55] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 22:33:56] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 22:33:57] Packages changed: force all
+[2026-01-22 22:33:57] Change number 33394869->33395052, apps: 0/135, packages: 0/0
+[2026-01-22 22:33:57] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 22:33:57] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 22:33:57] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 22:33:57] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 22:33:57] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 22:33:58] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 22:54:35] Client version: 1769026246
+[2026-01-22 22:54:35] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 22:54:35] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 22:54:35] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 22:54:35] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 22:54:36] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 22:54:36] Packages changed: force all
+[2026-01-22 22:54:36] Apps changed: 730=33395317,
+[2026-01-22 22:54:36] Change number 33395052->33395317, apps: 1/211, packages: 0/0
+[2026-01-22 22:54:37] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 22:54:37] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 22:54:37] Downloaded 1 apps via HTTP, 31 KB (7 KB compressed)
+[2026-01-22 22:54:37] UpdatesJob: finished OK, apps updated 1 (31 KB), packages updated 0 (0 KB)
+[2026-01-22 22:54:37] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 22:54:37] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 22:54:38] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 22:54:42] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 22:54:42] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2268 KB) in 26 ms
+
+
+[2026-01-22 23:31:49] Client version: 1769026246
+[2026-01-22 23:31:49] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 23:31:49] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 23:31:49] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 23:31:49] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 23:31:51] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 23:31:51] Packages changed: force all
+[2026-01-22 23:31:51] Apps changed: 2635410=33395811,589290=33395810,1511630=33395794,1539140=33395652,440900=33395647,1324780=33395593,730=33395352,
+[2026-01-22 23:31:51] Change number 33395317->33395827, apps: 7/395, packages: 0/0
+[2026-01-22 23:31:51] Requesting 76 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 23:31:52] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 23:31:52] Downloaded 3 apps via HTTP, 58 KB (14 KB compressed)
+[2026-01-22 23:31:52] UpdatesJob: finished OK, apps updated 3 (58 KB), packages updated 0 (0 KB)
+[2026-01-22 23:31:52] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 23:31:52] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 23:31:52] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 23:31:57] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 23:31:57] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2268 KB) in 19 ms
+
+
+[2026-01-22 23:35:24] Client version: 1769026246
+[2026-01-22 23:35:24] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 23:35:24] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 23:35:24] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 23:35:24] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 23:35:25] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 23:35:26] Packages changed: force all
+[2026-01-22 23:35:26] Change number 33395827->33395894, apps: 0/41, packages: 0/0
+[2026-01-22 23:35:26] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 23:35:26] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 23:35:26] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 23:35:27] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 23:35:27] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 23:35:27] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 23:45:31] Client version: 1769026246
+[2026-01-22 23:45:31] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 23:45:31] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 23:45:31] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 23:45:31] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 23:45:32] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 23:45:33] Packages changed: force all
+[2026-01-22 23:45:33] Change number 33395894->33396120, apps: 0/94, packages: 0/0
+[2026-01-22 23:45:33] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 23:45:33] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 23:45:33] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 23:45:33] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 23:45:34] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 23:45:34] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 23:53:48] Client version: 1769026246
+[2026-01-22 23:53:48] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 23:53:48] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 23:53:48] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 23:53:48] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 23:53:49] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 23:53:50] Packages changed: force all
+[2026-01-22 23:53:50] Apps changed: 1539140=33396212,108600=33396148,
+[2026-01-22 23:53:50] Change number 33396120->33396230, apps: 2/90, packages: 0/0
+[2026-01-22 23:53:50] Requesting 71 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 23:53:50] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 23:53:50] Downloaded 1 apps via HTTP, 13 KB (3 KB compressed)
+[2026-01-22 23:53:50] UpdatesJob: finished OK, apps updated 1 (13 KB), packages updated 0 (0 KB)
+[2026-01-22 23:53:50] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 23:53:51] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 23:53:51] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 23:53:55] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 23:53:55] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2268 KB) in 19 ms
+
+
+[2026-01-22 23:57:20] Client version: 1769026246
+[2026-01-22 23:57:20] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 23:57:20] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 23:57:20] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 23:57:20] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 23:57:22] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 23:57:22] Apps changed: 1539140=33396240,
+[2026-01-22 23:57:22] Change number 33396230->33396275, apps: 1/37, packages: 0/4
+[2026-01-22 23:57:22] Requesting 70 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 23:57:23] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 23:57:23] Downloaded 1 apps via HTTP, 13 KB (3 KB compressed)
+[2026-01-22 23:57:23] UpdatesJob: finished OK, apps updated 1 (13 KB), packages updated 0 (0 KB)
+[2026-01-22 23:57:23] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 23:57:23] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 23:57:23] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-22 23:57:29] Client version: 1769026246
+[2026-01-22 23:57:29] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-22 23:57:29] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-22 23:57:29] ThreadedReadFromDisk: apps updated: 739
+[2026-01-22 23:57:29] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-22 23:57:30] RequestAppInfoUpdate: AppIDs 7
+[2026-01-22 23:57:31] Change number 33396275->33396279, apps: 0/3, packages: 0/1
+[2026-01-22 23:57:31] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-22 23:57:31] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-22 23:57:31] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-22 23:57:32] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-22 23:57:32] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-22 23:57:32] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 00:01:01] Client version: 1769026246
+[2026-01-23 00:01:01] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:01:01] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:01:01] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:01:01] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-23 00:01:02] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:01:03] Packages changed: force all
+[2026-01-23 00:01:03] Change number 33396279->33396315, apps: 0/30, packages: 0/0
+[2026-01-23 00:01:03] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:01:03] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:01:03] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:01:03] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:01:04] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:01:04] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 00:05:32] Client version: 1769026246
+[2026-01-23 00:05:32] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:05:32] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:05:32] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:05:32] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-23 00:05:34] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:05:34] Apps changed: 1858670=33396350,
+[2026-01-23 00:05:34] Change number 33396315->33396371, apps: 1/47, packages: 0/4
+[2026-01-23 00:05:34] Requesting 70 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:05:35] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:05:35] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 4 KB)
+[2026-01-23 00:05:35] UpdatesJob: finished OK, apps updated 1 (4 KB), packages updated 0 (0 KB)
+[2026-01-23 00:05:35] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:05:35] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:05:35] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:05:40] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:05:40] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2268 KB) in 18 ms
+
+
+[2026-01-23 00:06:45] Client version: 1769026246
+[2026-01-23 00:06:45] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:06:45] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:06:45] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:06:45] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-23 00:06:47] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:06:47] Change number 33396371->33396399, apps: 0/147, packages: 0/4
+[2026-01-23 00:06:47] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:06:48] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:06:48] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:06:48] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:06:48] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:06:48] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 00:07:46] Client version: 1769026246
+[2026-01-23 00:07:46] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:07:46] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:07:46] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:07:46] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-23 00:07:48] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:07:48] Packages changed: force all
+[2026-01-23 00:07:48] Change number 33396399->33396424, apps: 0/20, packages: 0/0
+[2026-01-23 00:07:48] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:07:49] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:07:49] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:07:49] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:07:49] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:07:49] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 00:11:47] Client version: 1769026246
+[2026-01-23 00:11:47] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:11:47] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:11:47] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:11:47] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-23 00:11:49] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:11:49] Apps changed: 258550=33396461,
+[2026-01-23 00:11:49] Change number 33396424->33396468, apps: 1/35, packages: 0/3
+[2026-01-23 00:11:49] Requesting 70 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:11:50] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:11:50] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:11:50] UpdatesJob: finished OK, apps updated 1 (3 KB), packages updated 0 (0 KB)
+[2026-01-23 00:11:50] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:11:50] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:11:51] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:11:55] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:11:55] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2268 KB) in 18 ms
+
+
+[2026-01-23 00:17:31] Client version: 1769026246
+[2026-01-23 00:17:31] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:17:31] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:17:31] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:17:31] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-23 00:17:32] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:17:33] Packages changed: force all
+[2026-01-23 00:17:33] Apps changed: 258550=33396479,
+[2026-01-23 00:17:33] Change number 33396468->33396559, apps: 1/72, packages: 0/0
+[2026-01-23 00:17:33] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:17:33] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:17:33] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:17:33] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:17:33] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:17:34] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 00:19:40] Client version: 1769026246
+[2026-01-23 00:19:40] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:19:40] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:19:40] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:19:40] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-23 00:19:43] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:19:43] Packages changed: force all
+[2026-01-23 00:19:43] Change number 33396559->33396597, apps: 0/26, packages: 0/0
+[2026-01-23 00:19:43] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:19:44] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:19:44] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:19:44] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:19:44] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:19:44] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 00:23:13] Client version: 1769026246
+[2026-01-23 00:23:13] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:23:13] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:23:13] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:23:13] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-23 00:23:15] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:23:15] Packages changed: force all
+[2026-01-23 00:23:15] Change number 33396597->33396689, apps: 0/53, packages: 0/0
+[2026-01-23 00:23:15] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:23:16] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:23:16] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:23:16] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:23:16] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:23:16] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 00:26:39] Client version: 1769026246
+[2026-01-23 00:26:39] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:26:39] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:26:39] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:26:39] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-23 00:26:40] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:26:41] Packages changed: force all
+[2026-01-23 00:26:41] Apps changed: 381020=33396770,
+[2026-01-23 00:26:41] Change number 33396689->33396783, apps: 1/71, packages: 0/0
+[2026-01-23 00:26:41] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:26:41] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:26:42] Downloaded 1 apps via HTTP, 8 KB (2 KB compressed)
+[2026-01-23 00:26:42] UpdatesJob: finished OK, apps updated 1 (8 KB), packages updated 0 (0 KB)
+[2026-01-23 00:26:42] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:26:42] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:26:42] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:26:47] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:26:47] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2269 KB) in 17 ms
+
+
+[2026-01-23 00:37:53] Client version: 1769026246
+[2026-01-23 00:37:53] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:37:53] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:37:53] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:37:53] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-23 00:37:55] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:37:55] Packages changed: force all
+[2026-01-23 00:37:55] Change number 33396783->33396976, apps: 0/170, packages: 0/0
+[2026-01-23 00:37:55] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:37:56] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:37:56] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:37:56] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:37:56] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:37:56] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 00:40:16] Client version: 1769026246
+[2026-01-23 00:40:16] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:40:16] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:40:16] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:40:16] CAppInfoCacheReadFromDiskThread took 23 milliseconds to initialize
+[2026-01-23 00:40:18] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:40:19] Change number 33396976->33397024, apps: 0/29, packages: 0/4
+[2026-01-23 00:40:19] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:40:19] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:40:19] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:40:20] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:40:20] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:40:20] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 00:53:05] Client version: 1769026246
+[2026-01-23 00:53:05] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:53:05] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:53:05] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:53:05] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-23 00:53:07] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:53:08] Packages changed: force all
+[2026-01-23 00:53:08] Apps changed: 258550=33397161,1324780=33397127,
+[2026-01-23 00:53:08] Change number 33397024->33397205, apps: 2/120, packages: 0/0
+[2026-01-23 00:53:08] Requesting 71 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:53:08] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:53:08] Downloaded 1 apps via HTTP, 11 KB (3 KB compressed)
+[2026-01-23 00:53:08] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:53:09] UpdatesJob: finished OK, apps updated 2 (15 KB), packages updated 0 (0 KB)
+[2026-01-23 00:53:09] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:53:09] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:53:09] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:53:14] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:53:14] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2269 KB) in 20 ms
+
+
+[2026-01-23 00:57:33] Client version: 1769026246
+[2026-01-23 00:57:33] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 00:57:33] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 00:57:33] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 00:57:33] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-23 00:57:34] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 00:57:35] Change number 33397205->33397252, apps: 0/44, packages: 0/1
+[2026-01-23 00:57:35] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 00:57:35] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 00:57:35] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 00:57:35] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 00:57:35] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 00:57:36] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 01:01:11] Client version: 1769026246
+[2026-01-23 01:01:11] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 01:01:11] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 01:01:11] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 01:01:11] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-23 01:01:13] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 01:01:13] Packages changed: force all
+[2026-01-23 01:01:13] Change number 33397252->33397315, apps: 0/42, packages: 0/0
+[2026-01-23 01:01:13] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 01:01:14] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 01:01:14] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 01:01:14] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 01:01:14] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 01:01:14] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 01:13:22] Client version: 1769026246
+[2026-01-23 01:13:22] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 01:13:22] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 01:13:22] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 01:13:22] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-23 01:13:24] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 01:13:24] Packages changed: force all
+[2026-01-23 01:13:24] Change number 33397315->33397482, apps: 0/123, packages: 0/0
+[2026-01-23 01:13:24] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 01:13:25] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 01:13:25] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 01:13:25] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 01:13:25] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 01:13:25] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 01:27:03] Client version: 1769026246
+[2026-01-23 01:27:03] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 01:27:03] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 01:27:03] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 01:27:03] CAppInfoCacheReadFromDiskThread took 24 milliseconds to initialize
+[2026-01-23 01:27:05] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 01:27:05] Packages changed: force all
+[2026-01-23 01:27:05] Change number 33397482->33397665, apps: 0/196, packages: 0/0
+[2026-01-23 01:27:05] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 01:27:06] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 01:27:06] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 01:27:06] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 01:27:06] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 01:27:06] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 01:36:38] Client version: 1769026246
+[2026-01-23 01:36:38] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 01:36:38] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 01:36:38] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 01:36:38] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-23 01:36:40] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 01:36:40] Packages changed: force all
+[2026-01-23 01:36:40] Apps changed: 570=33397729,
+[2026-01-23 01:36:40] Change number 33397665->33397803, apps: 1/111, packages: 0/0
+[2026-01-23 01:36:40] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 01:36:41] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 01:36:41] Downloaded 1 apps via HTTP, 14 KB (3 KB compressed)
+[2026-01-23 01:36:41] UpdatesJob: finished OK, apps updated 1 (14 KB), packages updated 0 (0 KB)
+[2026-01-23 01:36:41] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 01:36:41] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 01:36:41] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 01:36:46] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 01:36:46] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2269 KB) in 18 ms
+
+
+[2026-01-23 01:38:17] Client version: 1769026246
+[2026-01-23 01:38:17] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 01:38:17] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 01:38:17] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 01:38:17] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-23 01:38:18] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 01:38:19] Change number 33397803->33397825, apps: 0/18, packages: 0/1
+[2026-01-23 01:38:19] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 01:38:19] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 01:38:19] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 01:38:19] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 01:38:19] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 01:38:20] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 01:46:13] Client version: 1769026246
+[2026-01-23 01:46:13] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 01:46:13] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 01:46:13] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 01:46:13] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-23 01:46:16] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 01:46:17] Packages changed: force all
+[2026-01-23 01:46:17] Apps changed: 108600=33397872,
+[2026-01-23 01:46:17] Change number 33397825->33397960, apps: 1/102, packages: 0/0
+[2026-01-23 01:46:17] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 01:46:17] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 01:46:17] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 01:46:17] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 01:46:18] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 01:46:18] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 01:55:53] Client version: 1769026246
+[2026-01-23 01:55:53] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 01:55:53] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 01:55:53] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 01:55:53] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-23 01:55:54] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 01:55:55] Packages changed: force all
+[2026-01-23 01:55:55] Apps changed: 730=33398086,
+[2026-01-23 01:55:55] Change number 33397960->33398093, apps: 1/96, packages: 0/0
+[2026-01-23 01:55:55] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 01:55:55] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 01:55:55] Downloaded 1 apps via HTTP, 33 KB (7 KB compressed)
+[2026-01-23 01:55:55] UpdatesJob: finished OK, apps updated 1 (33 KB), packages updated 0 (0 KB)
+[2026-01-23 01:55:55] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 01:55:56] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 01:55:56] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 01:56:00] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 01:56:00] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2269 KB) in 18 ms
+
+
+[2026-01-23 01:59:00] Client version: 1769026246
+[2026-01-23 01:59:00] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 01:59:00] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 01:59:00] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 01:59:00] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-23 01:59:01] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 01:59:02] Change number 33398093->33398126, apps: 0/28, packages: 0/4
+[2026-01-23 01:59:02] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-23 01:59:02] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 01:59:02] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 01:59:02] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 01:59:02] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 01:59:03] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-23 19:21:12] Client version: 1769026246
+[2026-01-23 19:21:12] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 19:21:12] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-23 19:21:12] ThreadedReadFromDisk: apps updated: 739
+[2026-01-23 19:21:12] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-23 19:21:13] RequestAppInfoUpdate: AppIDs 7
+[2026-01-23 19:21:14] Packages changed: force all
+[2026-01-23 19:21:14] Apps changed: force all
+[2026-01-23 19:21:14] Change number 33398126->33415573, apps: 0/0, packages: 0/0
+[2026-01-23 19:21:14] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-01-23 19:21:14] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-23 19:21:15] Downloaded 7 apps via HTTP, 106 KB (25 KB compressed)
+[2026-01-23 19:21:15] Requesting 14 apps, 0 packages (full data, 1024 prev attempts, expected 74 KB)
+[2026-01-23 19:21:15] UpdatesJob: finished OK, apps updated 21 (180 KB), packages updated 0 (0 KB)
+[2026-01-23 19:21:15] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-23 19:21:15] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-23 19:21:15] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-23 19:21:20] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-23 19:21:20] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2269 KB) in 19 ms
+
+
+[2026-01-24 20:48:07] Client version: 1769026246
+[2026-01-24 20:48:07] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 20:48:07] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 20:48:07] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 20:48:07] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-24 20:48:10] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 20:48:10] Packages changed: force all
+[2026-01-24 20:48:10] Apps changed: force all
+[2026-01-24 20:48:10] Change number 33415573->33430082, apps: 0/0, packages: 0/0
+[2026-01-24 20:48:10] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-01-24 20:48:11] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 20:48:11] Downloaded 10 apps via HTTP, 148 KB (35 KB compressed)
+[2026-01-24 20:48:11] Requesting 10 apps, 0 packages (full data, 1024 prev attempts, expected 50 KB)
+[2026-01-24 20:48:11] UpdatesJob: finished OK, apps updated 20 (198 KB), packages updated 0 (0 KB)
+[2026-01-24 20:48:11] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 20:48:11] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 20:48:12] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 20:48:16] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 20:48:16] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2270 KB) in 20 ms
+
+
+[2026-01-24 20:50:31] Client version: 1769026246
+[2026-01-24 20:50:31] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 20:50:31] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 20:50:31] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 20:50:31] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-24 20:50:32] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 20:50:32] Change number 33430082->33430101, apps: 0/17, packages: 0/3
+[2026-01-24 20:50:33] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-24 20:50:33] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 20:50:33] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 20:50:33] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 20:50:33] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 20:50:34] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-24 20:56:29] Client version: 1769026246
+[2026-01-24 20:56:29] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 20:56:29] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 20:56:29] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 20:56:29] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-24 20:56:31] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 20:56:31] Packages changed: force all
+[2026-01-24 20:56:31] Change number 33430101->33430155, apps: 0/42, packages: 0/0
+[2026-01-24 20:56:31] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-24 20:56:32] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 20:56:32] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 20:56:32] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 20:56:32] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 20:56:32] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-24 21:00:16] Client version: 1769026246
+[2026-01-24 21:00:16] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 21:00:16] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 21:00:16] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 21:00:16] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-24 21:00:18] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 21:00:19] Packages changed: force all
+[2026-01-24 21:00:19] Apps changed: 2089300=33430187,
+[2026-01-24 21:00:19] Change number 33430155->33430192, apps: 1/34, packages: 0/0
+[2026-01-24 21:00:19] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-24 21:00:19] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 21:00:19] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 21:00:19] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 21:00:19] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 21:00:20] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-24 21:00:47] Client version: 1769026246
+[2026-01-24 21:00:47] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 21:00:47] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 21:00:47] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 21:00:47] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-24 21:00:48] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 21:00:49] Change number 33430192->33430196, apps: 0/3, packages: 0/1
+[2026-01-24 21:00:49] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-24 21:00:49] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 21:00:49] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 21:00:49] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 21:00:49] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 21:00:50] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-24 21:04:39] Client version: 1769026246
+[2026-01-24 21:04:39] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 21:04:39] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 21:04:39] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 21:04:39] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-24 21:04:41] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 21:04:41] Change number 33430196->33430229, apps: 0/26, packages: 0/4
+[2026-01-24 21:04:41] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-24 21:04:42] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 21:04:42] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 21:04:42] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 21:04:42] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 21:04:42] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-24 21:04:55] Client version: 1769026246
+[2026-01-24 21:04:55] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 21:04:55] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 21:04:55] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 21:04:55] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-24 21:04:56] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 21:04:57] Change number 33430229->33430230, apps: 0/1, packages: 0/0
+[2026-01-24 21:04:57] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-24 21:04:57] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 21:04:57] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 21:04:57] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 21:04:57] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 21:04:58] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-24 21:09:12] Client version: 1769026246
+[2026-01-24 21:09:12] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 21:09:12] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 21:09:13] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 21:09:13] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-24 21:09:14] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 21:09:14] Packages changed: force all
+[2026-01-24 21:09:14] Change number 33430230->33430253, apps: 0/19, packages: 0/0
+[2026-01-24 21:09:14] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-24 21:09:15] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 21:09:15] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 21:09:15] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 21:09:15] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 21:09:16] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-24 21:11:30] Client version: 1769026246
+[2026-01-24 21:11:30] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 21:11:30] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 21:11:30] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 21:11:30] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-24 21:11:31] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 21:11:32] Packages changed: force all
+[2026-01-24 21:11:32] Change number 33430253->33430273, apps: 0/15, packages: 0/0
+[2026-01-24 21:11:32] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-24 21:11:32] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 21:11:32] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 21:11:32] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 21:11:33] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 21:11:33] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-24 21:11:52] Client version: 1769026246
+[2026-01-24 21:11:52] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 21:11:52] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 21:11:52] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 21:11:52] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-24 21:11:54] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 21:11:54] Change number 33430273->33430277, apps: 0/4, packages: 0/0
+[2026-01-24 21:11:54] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-24 21:11:55] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 21:11:55] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 21:11:55] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 21:11:55] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 21:11:55] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-24 21:12:52] Client version: 1769026246
+[2026-01-24 21:12:52] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 21:12:52] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 21:12:52] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 21:12:52] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-24 21:12:54] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 21:12:55] Change number 33430277->33430286, apps: 0/9, packages: 0/0
+[2026-01-24 21:12:55] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-24 21:12:55] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 21:12:55] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 21:12:55] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 21:12:55] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 21:12:56] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-24 21:15:25] Client version: 1769026246
+[2026-01-24 21:15:25] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-24 21:15:25] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-24 21:15:25] ThreadedReadFromDisk: apps updated: 739
+[2026-01-24 21:15:25] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-24 21:15:26] RequestAppInfoUpdate: AppIDs 7
+[2026-01-24 21:15:27] Change number 33430286->33430301, apps: 0/12, packages: 0/1
+[2026-01-24 21:15:27] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-24 21:15:27] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-24 21:15:27] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-24 21:15:27] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-24 21:15:27] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-24 21:15:28] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-25 14:43:57] Client version: 1769026246
+[2026-01-25 14:43:57] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-25 14:43:57] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-25 14:43:57] ThreadedReadFromDisk: apps updated: 739
+[2026-01-25 14:43:57] CAppInfoCacheReadFromDiskThread took 29 milliseconds to initialize
+[2026-01-25 14:43:58] RequestAppInfoUpdate: AppIDs 7
+[2026-01-25 14:43:58] Packages changed: force all
+[2026-01-25 14:43:58] Apps changed: force all
+[2026-01-25 14:43:58] Change number 33430301->33437250, apps: 0/0, packages: 0/0
+[2026-01-25 14:43:58] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-01-25 14:43:59] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-25 14:43:59] Downloaded 8 apps via HTTP, 123 KB (29 KB compressed)
+[2026-01-25 14:43:59] Requesting 8 apps, 0 packages (full data, 1024 prev attempts, expected 50 KB)
+[2026-01-25 14:43:59] UpdatesJob: finished OK, apps updated 16 (173 KB), packages updated 0 (0 KB)
+[2026-01-25 14:43:59] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-25 14:44:00] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-25 14:44:00] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-25 14:44:04] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-25 14:44:04] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2274 KB) in 19 ms
+
+
+[2026-01-25 14:50:55] Client version: 1769026246
+[2026-01-25 14:50:55] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-25 14:50:55] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-25 14:50:55] ThreadedReadFromDisk: apps updated: 739
+[2026-01-25 14:50:55] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-25 14:50:56] RequestAppInfoUpdate: AppIDs 7
+[2026-01-25 14:50:57] Packages changed: force all
+[2026-01-25 14:50:57] Change number 33437250->33437313, apps: 0/49, packages: 0/0
+[2026-01-25 14:50:57] Requesting 69 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-25 14:50:57] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-25 14:50:57] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-25 14:50:57] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-25 14:50:57] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-25 14:50:58] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-28 00:48:12] Client version: 1769026246
+[2026-01-28 00:48:12] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-28 00:48:12] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-28 00:48:12] ThreadedReadFromDisk: apps updated: 739
+[2026-01-28 00:48:12] CAppInfoCacheReadFromDiskThread took 27 milliseconds to initialize
+[2026-01-28 00:48:15] RequestAppInfoUpdate: AppIDs 7
+[2026-01-28 00:48:15] Packages changed: force all
+[2026-01-28 00:48:15] Apps changed: force all
+[2026-01-28 00:48:15] Change number 33437313->33487818, apps: 0/0, packages: 0/0
+[2026-01-28 00:48:15] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-01-28 00:48:16] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-28 00:48:16] Downloaded 25 apps via HTTP, 313 KB (80 KB compressed)
+[2026-01-28 00:48:16] Requesting 21 apps, 0 packages (full data, 1024 prev attempts, expected 113 KB)
+[2026-01-28 00:48:16] UpdatesJob: finished OK, apps updated 46 (426 KB), packages updated 0 (0 KB)
+[2026-01-28 00:48:16] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-28 00:48:16] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-28 00:48:17] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-28 00:48:21] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-28 00:48:21] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2275 KB) in 16 ms
+
+
+[2026-01-28 00:56:11] Client version: 1769026246
+[2026-01-28 00:56:11] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-28 00:56:11] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-28 00:56:11] ThreadedReadFromDisk: apps updated: 739
+[2026-01-28 00:56:11] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-28 00:56:14] RequestAppInfoUpdate: AppIDs 7
+[2026-01-28 00:56:14] Packages changed: force all
+[2026-01-28 00:56:14] Apps changed: 258550=33487834,
+[2026-01-28 00:56:14] Change number 33487818->33487939, apps: 1/92, packages: 0/0
+[2026-01-28 00:56:14] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-28 00:56:15] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-28 00:56:15] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-28 00:56:15] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-28 00:56:15] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-28 00:56:15] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-28 12:19:27] Client version: 1769026246
+[2026-01-28 12:19:27] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-28 12:19:27] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-28 12:19:27] ThreadedReadFromDisk: apps updated: 739
+[2026-01-28 12:19:27] CAppInfoCacheReadFromDiskThread took 23 milliseconds to initialize
+[2026-01-28 12:19:28] RequestAppInfoUpdate: AppIDs 7
+[2026-01-28 12:19:29] Packages changed: force all
+[2026-01-28 12:19:29] Apps changed: force all
+[2026-01-28 12:19:29] Change number 33487939->33497995, apps: 0/0, packages: 0/0
+[2026-01-28 12:19:29] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-01-28 12:19:29] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-28 12:19:29] Downloaded 4 apps via HTTP, 55 KB (14 KB compressed)
+[2026-01-28 12:19:29] Requesting 6 apps, 0 packages (full data, 1024 prev attempts, expected 37 KB)
+[2026-01-28 12:19:30] UpdatesJob: finished OK, apps updated 10 (92 KB), packages updated 0 (0 KB)
+[2026-01-28 12:19:30] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-28 12:19:30] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-28 12:19:30] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-28 12:19:35] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-28 12:19:35] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2275 KB) in 20 ms
+
+
+[2026-01-28 20:54:28] Client version: 1769026246
+[2026-01-28 20:54:28] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-28 20:54:28] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-28 20:54:28] ThreadedReadFromDisk: apps updated: 739
+[2026-01-28 20:54:28] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-28 20:54:29] RequestAppInfoUpdate: AppIDs 7
+[2026-01-28 20:54:29] Packages changed: force all
+[2026-01-28 20:54:29] Apps changed: force all
+[2026-01-28 20:54:29] Change number 33497995->33507668, apps: 0/0, packages: 0/0
+[2026-01-28 20:54:29] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-01-28 20:54:30] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-28 20:54:30] Downloaded 9 apps via HTTP, 101 KB (26 KB compressed)
+[2026-01-28 20:54:30] Requesting 4 apps, 0 packages (full data, 1024 prev attempts, expected 24 KB)
+[2026-01-28 20:54:30] UpdatesJob: finished OK, apps updated 13 (125 KB), packages updated 0 (0 KB)
+[2026-01-28 20:54:30] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-28 20:54:31] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-28 20:54:31] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-28 20:54:35] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-28 20:54:35] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2276 KB) in 17 ms
+
+
+[2026-01-29 21:32:32] Client version: 1769026246
+[2026-01-29 21:32:32] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-29 21:32:32] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-29 21:32:32] ThreadedReadFromDisk: apps updated: 739
+[2026-01-29 21:32:32] CAppInfoCacheReadFromDiskThread took 23 milliseconds to initialize
+[2026-01-29 21:32:34] RequestAppInfoUpdate: AppIDs 7
+[2026-01-29 21:32:34] Packages changed: force all
+[2026-01-29 21:32:34] Apps changed: force all
+[2026-01-29 21:32:34] Change number 33507668->33532558, apps: 0/0, packages: 0/0
+[2026-01-29 21:32:34] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-01-29 21:32:35] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-29 21:32:35] Downloaded 9 apps via HTTP, 120 KB (30 KB compressed)
+[2026-01-29 21:32:35] Requesting 14 apps, 0 packages (full data, 1024 prev attempts, expected 79 KB)
+[2026-01-29 21:32:35] UpdatesJob: finished OK, apps updated 23 (199 KB), packages updated 0 (0 KB)
+[2026-01-29 21:32:35] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-29 21:32:36] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-29 21:32:36] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-29 21:32:40] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-29 21:32:40] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2276 KB) in 19 ms
+
+
+[2026-01-29 22:19:53] Client version: 1769026246
+[2026-01-29 22:19:53] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-29 22:19:53] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-29 22:19:53] ThreadedReadFromDisk: apps updated: 739
+[2026-01-29 22:19:53] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-29 22:19:54] RequestAppInfoUpdate: AppIDs 7
+[2026-01-29 22:19:54] Packages changed: force all
+[2026-01-29 22:19:54] Apps changed: 371970=33533210,2635410=33532954,589290=33532953,1519140=33532922,
+[2026-01-29 22:19:54] Change number 33532558->33533376, apps: 4/483, packages: 0/0
+[2026-01-29 22:19:54] Requesting 73 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-29 22:19:55] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-29 22:19:55] Downloaded 1 apps via HTTP, 10 KB (2 KB compressed)
+[2026-01-29 22:19:55] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 6 KB)
+[2026-01-29 22:19:55] UpdatesJob: finished OK, apps updated 2 (16 KB), packages updated 0 (0 KB)
+[2026-01-29 22:19:55] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-29 22:19:56] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-29 22:19:56] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-29 22:20:00] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-29 22:20:00] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2276 KB) in 16 ms
+
+
+[2026-01-29 23:16:55] Client version: 1769026246
+[2026-01-29 23:16:55] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-29 23:16:55] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-29 23:16:55] ThreadedReadFromDisk: apps updated: 739
+[2026-01-29 23:16:55] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-29 23:16:57] RequestAppInfoUpdate: AppIDs 7
+[2026-01-29 23:16:57] Packages changed: force all
+[2026-01-29 23:16:57] Apps changed: 7=33534122,1614550=33534099,1833210=33533980,258550=33533872,4000=33533567,
+[2026-01-29 23:16:57] Change number 33533376->33534275, apps: 5/621, packages: 0/0
+[2026-01-29 23:16:57] Requesting 72 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-29 23:16:58] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-29 23:16:58] Downloaded 2 apps via HTTP, 27 KB (7 KB compressed)
+[2026-01-29 23:16:58] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 4 KB)
+[2026-01-29 23:16:58] UpdatesJob: finished OK, apps updated 3 (31 KB), packages updated 0 (0 KB)
+[2026-01-29 23:16:58] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-29 23:16:58] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-29 23:16:59] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-29 23:17:03] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-29 23:17:03] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2276 KB) in 17 ms
+
+
+[2026-01-29 23:24:33] Client version: 1769026246
+[2026-01-29 23:24:33] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-29 23:24:33] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-29 23:24:33] ThreadedReadFromDisk: apps updated: 739
+[2026-01-29 23:24:33] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-29 23:24:34] RequestAppInfoUpdate: AppIDs 7
+[2026-01-29 23:24:34] Packages changed: force all
+[2026-01-29 23:24:34] Apps changed: 1614550=33534311,
+[2026-01-29 23:24:34] Change number 33534275->33534394, apps: 1/89, packages: 0/0
+[2026-01-29 23:24:34] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-29 23:24:35] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-29 23:24:35] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-29 23:24:35] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-29 23:24:35] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-29 23:24:35] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-29 23:48:17] Client version: 1769026246
+[2026-01-29 23:48:17] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-29 23:48:17] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-29 23:48:17] ThreadedReadFromDisk: apps updated: 739
+[2026-01-29 23:48:17] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-01-29 23:48:19] RequestAppInfoUpdate: AppIDs 7
+[2026-01-29 23:48:19] Packages changed: force all
+[2026-01-29 23:48:19] Apps changed: 1176470=33534445,440900=33534424,
+[2026-01-29 23:48:19] Change number 33534394->33534786, apps: 2/316, packages: 0/0
+[2026-01-29 23:48:19] Requesting 71 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-29 23:48:20] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-29 23:48:20] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-29 23:48:20] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-29 23:48:20] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-29 23:48:20] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-01-30 00:28:29] Client version: 1769026246
+[2026-01-30 00:28:29] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-30 00:28:29] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-30 00:28:29] ThreadedReadFromDisk: apps updated: 739
+[2026-01-30 00:28:29] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-30 00:28:30] RequestAppInfoUpdate: AppIDs 7
+[2026-01-30 00:28:30] Packages changed: force all
+[2026-01-30 00:28:30] Apps changed: 394690=33535257,730=33535251,570=33535037,258550=33534934,
+[2026-01-30 00:28:30] Change number 33534786->33535414, apps: 4/426, packages: 0/0
+[2026-01-30 00:28:30] Requesting 73 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-30 00:28:31] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-30 00:28:31] Downloaded 2 apps via HTTP, 50 KB (11 KB compressed)
+[2026-01-30 00:28:31] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 4 KB)
+[2026-01-30 00:28:31] UpdatesJob: finished OK, apps updated 3 (55 KB), packages updated 0 (0 KB)
+[2026-01-30 00:28:31] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-30 00:28:31] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-30 00:28:32] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-30 00:28:36] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-30 00:28:36] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2277 KB) in 17 ms
+
+
+[2026-01-30 00:38:23] Client version: 1769026246
+[2026-01-30 00:38:23] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-30 00:38:23] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-30 00:38:23] ThreadedReadFromDisk: apps updated: 739
+[2026-01-30 00:38:23] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-30 00:38:24] RequestAppInfoUpdate: AppIDs 7
+[2026-01-30 00:38:25] Packages changed: force all
+[2026-01-30 00:38:25] Apps changed: 258550=33535565,
+[2026-01-30 00:38:25] Change number 33535414->33535588, apps: 1/152, packages: 0/0
+[2026-01-30 00:38:25] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-30 00:38:25] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-30 00:38:25] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 4 KB)
+[2026-01-30 00:38:26] UpdatesJob: finished OK, apps updated 1 (4 KB), packages updated 0 (0 KB)
+[2026-01-30 00:38:26] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-30 00:38:26] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-30 00:38:26] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-30 00:38:31] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-30 00:38:31] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2277 KB) in 130 ms
+
+
+[2026-01-30 00:53:17] Client version: 1769026246
+[2026-01-30 00:53:17] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-30 00:53:17] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-30 00:53:17] ThreadedReadFromDisk: apps updated: 739
+[2026-01-30 00:53:17] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-30 00:53:18] RequestAppInfoUpdate: AppIDs 7
+[2026-01-30 00:53:19] Packages changed: force all
+[2026-01-30 00:53:19] Apps changed: 2082470=33535781,
+[2026-01-30 00:53:19] Change number 33535588->33535786, apps: 1/298, packages: 0/0
+[2026-01-30 00:53:19] Requesting 70 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-30 00:53:19] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-30 00:53:20] Downloaded 1 apps via HTTP, 8 KB (2 KB compressed)
+[2026-01-30 00:53:20] UpdatesJob: finished OK, apps updated 1 (8 KB), packages updated 0 (0 KB)
+[2026-01-30 00:53:20] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-30 00:53:20] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-30 00:53:20] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-30 00:53:25] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-30 00:53:25] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2277 KB) in 16 ms
+
+
+[2026-01-30 01:11:47] Client version: 1769026246
+[2026-01-30 01:11:47] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-30 01:11:47] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-30 01:11:47] ThreadedReadFromDisk: apps updated: 739
+[2026-01-30 01:11:47] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-30 01:11:48] RequestAppInfoUpdate: AppIDs 7
+[2026-01-30 01:11:48] Packages changed: force all
+[2026-01-30 01:11:48] Apps changed: 333640=33536035,258550=33535835,
+[2026-01-30 01:11:48] Change number 33535786->33536080, apps: 2/210, packages: 0/0
+[2026-01-30 01:11:48] Requesting 71 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-30 01:11:49] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-30 01:11:49] Downloaded 1 apps via HTTP, 16 KB (4 KB compressed)
+[2026-01-30 01:11:49] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 4 KB)
+[2026-01-30 01:11:49] UpdatesJob: finished OK, apps updated 2 (20 KB), packages updated 0 (0 KB)
+[2026-01-30 01:11:49] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-30 01:11:50] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-30 01:11:50] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-30 01:11:54] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-01-30 01:11:54] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2277 KB) in 18 ms
+
+
+[2026-01-30 01:13:33] Client version: 1769026246
+[2026-01-30 01:13:33] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-01-30 01:13:33] ThreadedReadFromDisk: header version: 0x7564429
+[2026-01-30 01:13:33] ThreadedReadFromDisk: apps updated: 739
+[2026-01-30 01:13:33] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-01-30 01:13:34] RequestAppInfoUpdate: AppIDs 7
+[2026-01-30 01:13:34] Change number 33536080->33536102, apps: 0/21, packages: 0/0
+[2026-01-30 01:13:34] Requesting 69 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-01-30 01:13:35] Requested 68 app access tokens, 0 received, 68 denied
+[2026-01-30 01:13:35] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-01-30 01:13:35] RequestAppInfoUpdate: AppIDs 343050
+[2026-01-30 01:13:35] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-01-30 01:13:35] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-02-02 15:49:02] Client version: 1769026246
+[2026-02-02 15:49:02] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-02-02 15:49:02] ThreadedReadFromDisk: header version: 0x7564429
+[2026-02-02 15:49:02] ThreadedReadFromDisk: apps updated: 739
+[2026-02-02 15:49:02] CAppInfoCacheReadFromDiskThread took 22 milliseconds to initialize
+[2026-02-02 15:49:03] RequestAppInfoUpdate: AppIDs 7
+[2026-02-02 15:49:04] Packages changed: force all
+[2026-02-02 15:49:04] Apps changed: force all
+[2026-02-02 15:49:04] Change number 33536102->33596655, apps: 0/0, packages: 0/0
+[2026-02-02 15:49:04] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-02-02 15:49:04] Requested 68 app access tokens, 0 received, 68 denied
+[2026-02-02 15:49:05] Downloaded 29 apps via HTTP, 461 KB (99 KB compressed)
+[2026-02-02 15:49:05] Requesting 28 apps, 0 packages (full data, 1024 prev attempts, expected 152 KB)
+[2026-02-02 15:49:05] UpdatesJob: finished OK, apps updated 57 (612 KB), packages updated 0 (0 KB)
+[2026-02-02 15:49:05] RequestAppInfoUpdate: AppIDs 343050
+[2026-02-02 15:49:05] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-02-02 15:49:05] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+
+
+[2026-02-02 15:49:27] Client version: 1769026246
+[2026-02-02 15:49:27] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-02-02 15:49:27] ThreadedReadFromDisk: header version: 0x7564429
+[2026-02-02 15:49:27] ThreadedReadFromDisk: apps updated: 739
+[2026-02-02 15:49:27] CAppInfoCacheReadFromDiskThread took 21 milliseconds to initialize
+[2026-02-02 15:49:28] RequestAppInfoUpdate: AppIDs 7
+[2026-02-02 15:49:29] Apps changed: 258550=33596656,
+[2026-02-02 15:49:29] Change number 33596655->33596672, apps: 1/15, packages: 0/3
+[2026-02-02 15:49:29] Requesting 70 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-02-02 15:49:29] Requested 68 app access tokens, 0 received, 68 denied
+[2026-02-02 15:49:29] Requesting 1 apps, 0 packages (full data, 1024 prev attempts, expected 4 KB)
+[2026-02-02 15:49:30] UpdatesJob: finished OK, apps updated 1 (4 KB), packages updated 0 (0 KB)
+[2026-02-02 15:49:30] RequestAppInfoUpdate: AppIDs 343050
+[2026-02-02 15:49:30] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-02-02 15:49:30] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-02-02 15:49:35] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-02-02 15:49:35] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2277 KB) in 22 ms
+
+
+[2026-02-02 16:27:05] Client version: 1769026246
+[2026-02-02 16:27:05] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-02-02 16:27:05] ThreadedReadFromDisk: header version: 0x7564429
+[2026-02-02 16:27:05] ThreadedReadFromDisk: apps updated: 739
+[2026-02-02 16:27:05] CAppInfoCacheReadFromDiskThread took 27 milliseconds to initialize
+[2026-02-02 16:27:06] RequestAppInfoUpdate: AppIDs 7
+[2026-02-02 16:27:06] Packages changed: force all
+[2026-02-02 16:27:06] Apps changed: 258550=33597450,2082470=33597352,1058710=33597309,1833210=33597288,1511630=33596974,714010=33596930,393380=33596798,589290=33596763,2635410=33596762,
+[2026-02-02 16:27:06] Change number 33596672->33597576, apps: 9/609, packages: 0/0
+[2026-02-02 16:27:06] Requesting 77 apps, 1 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-02-02 16:27:07] Requested 68 app access tokens, 0 received, 68 denied
+[2026-02-02 16:27:07] Downloaded 1 apps via HTTP, 8 KB (2 KB compressed)
+[2026-02-02 16:27:07] Requesting 2 apps, 0 packages (full data, 1024 prev attempts, expected 10 KB)
+[2026-02-02 16:27:08] UpdatesJob: finished OK, apps updated 3 (18 KB), packages updated 0 (0 KB)
+[2026-02-02 16:27:08] RequestAppInfoUpdate: AppIDs 343050
+[2026-02-02 16:27:08] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-02-02 16:27:08] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-02-02 16:27:13] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-02-02 16:27:13] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2277 KB) in 18 ms
+
+
+[2026-02-06 14:57:57] Client version: 1769026246
+[2026-02-06 14:57:57] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-02-06 14:57:57] ThreadedReadFromDisk: header version: 0x7564429
+[2026-02-06 14:57:57] ThreadedReadFromDisk: apps updated: 739
+[2026-02-06 14:57:57] CAppInfoCacheReadFromDiskThread took 23 milliseconds to initialize
+[2026-02-06 14:57:59] RequestAppInfoUpdate: AppIDs 7
+[2026-02-06 14:58:00] Packages changed: force all
+[2026-02-06 14:58:00] Apps changed: force all
+[2026-02-06 14:58:00] Change number 33597576->33691899, apps: 0/0, packages: 0/0
+[2026-02-06 14:58:00] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-02-06 14:58:00] Requested 68 app access tokens, 0 received, 68 denied
+[2026-02-06 14:58:01] Downloaded 44 apps via HTTP, 709 KB (157 KB compressed)
+[2026-02-06 14:58:01] Requesting 44 apps, 0 packages (full data, 1024 prev attempts, expected 257 KB)
+[2026-02-06 14:58:01] UpdatesJob: finished OK, apps updated 88 (964 KB), packages updated 0 (0 KB)
+[2026-02-06 14:58:01] RequestAppInfoUpdate: AppIDs 343050
+[2026-02-06 14:58:01] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-02-06 14:58:02] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-02-06 14:58:06] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-02-06 14:58:06] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2279 KB) in 18 ms
+
+
+[2026-02-17 20:22:57] Client version: 1769026246
+[2026-02-17 20:22:57] ThreadedReadFromDisk: loading appinfo cache from: /data/Steam/appcache/appinfo.vdf
+[2026-02-17 20:22:57] ThreadedReadFromDisk: header version: 0x7564429
+[2026-02-17 20:22:57] ThreadedReadFromDisk: apps updated: 739
+[2026-02-17 20:22:57] CAppInfoCacheReadFromDiskThread took 27 milliseconds to initialize
+[2026-02-17 20:22:58] RequestAppInfoUpdate: AppIDs 7
+[2026-02-17 20:22:59] Packages changed: force all
+[2026-02-17 20:22:59] Apps changed: force all
+[2026-02-17 20:22:59] Change number 33691899->33910097, apps: 0/0, packages: 0/0
+[2026-02-17 20:22:59] Requesting 739 apps, 1 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-02-17 20:22:59] Requested 68 app access tokens, 0 received, 68 denied
+[2026-02-17 20:23:00] Downloaded 55 apps via HTTP, 826 KB (190 KB compressed)
+[2026-02-17 20:23:00] Requesting 67 apps, 0 packages (full data, 1024 prev attempts, expected 380 KB)
+[2026-02-17 20:23:00] UpdatesJob: finished OK, apps updated 122 (1203 KB), packages updated 0 (0 KB)
+[2026-02-17 20:23:00] RequestAppInfoUpdate: AppIDs 343050
+[2026-02-17 20:23:00] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-02-17 20:23:01] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-02-17 20:23:05] ThreadedWriteToDisk: writing appinfo cache to: /data/Steam/appcache/appinfo.vdf
+[2026-02-17 20:23:05] App cache write succeeded /data/Steam/appcache/appinfo.vdf (739 apps, 2283 KB) in 20 ms

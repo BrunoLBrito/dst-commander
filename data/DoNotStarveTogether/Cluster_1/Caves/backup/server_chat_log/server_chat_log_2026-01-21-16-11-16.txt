@@ -1,0 +1,27 @@
+[00:25:10]: [Join Announcement] _NooB_
+[00:25:22]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[00:29:39]: [Join Announcement] _NooB_
+[00:29:50]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[00:31:30]: [Death Announcement] Deerclops foi derrotado! O golpe final foi dado por _NooB_. Parabéns!
+[00:35:47]: [Death Announcement] Deerclops foi derrotado! O golpe final foi dado por Deerclops. Parabéns!
+[00:36:10]: [Death Announcement] Deerclops foi derrotado! O golpe final foi dado por Deerclops. Parabéns!
+[00:36:14]: [Death Announcement] Deerclops foi derrotado! O golpe final foi dado por Deerclops. Parabéns!
+[00:36:32]: [Death Announcement] Deerclops foi derrotado! O golpe final foi dado por Deerclops. Parabéns!
+[00:37:06]: [Death Announcement] Deerclops foi derrotado! O golpe final foi dado por Deerclops. Parabéns!
+[00:43:43]: [Announcement] Deerclops aparece!
+[00:44:10]: [Leave Announcement] _NooB_
+[01:58:08]: [Join Announcement] _NooB_
+[01:58:20]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[01:58:20]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[01:59:17]: [Leave Announcement] _NooB_
+[01:59:37]: [Join Announcement] _NooB_
+[01:59:49]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[01:59:49]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[01:59:49]: [Join_game Announcement] Usando o Plugin: Seja bem-vindo _NooB_ (wortox) ao BrazukaBR!
+[02:00:20]: [Leave Announcement] _NooB_
+[02:01:09]: [Join Announcement] _NooB_
+[02:01:21]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[02:01:21]: [Join_game Announcement] Usando o Plugin: Seja bem-vindo _NooB_ (wortox) ao BrazukaBR!
+[02:01:21]: [Join_game Announcement] Usando o Plugin: Seja bem-vindo _NooB_ (wortox) ao BrazukaBR!
+[02:01:21]: [Join_game Announcement] Seja bem-vindo(a) _NooB_ (wortox) ao BrazukaBR!
+[02:01:41]: [Leave Announcement] _NooB_

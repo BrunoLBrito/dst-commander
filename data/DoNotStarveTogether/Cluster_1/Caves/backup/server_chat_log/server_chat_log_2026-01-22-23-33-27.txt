@@ -1,0 +1,4 @@
+[00:03:45]: [Join Announcement] _NooB_
+[00:04:40]: [Death Announcement] _NooB_ tentou amizade com Clockwork Rook e se deu mal!
+[00:04:47]: [Resurrect Announcement] _NooB_ was resurrected by Shenanigans.
+[00:05:03]: [Leave Announcement] _NooB_

@@ -1,0 +1,3 @@
+02/17 20:22:56 minidumps folder is set to /tmp/dumps
+02/17 20:22:56 Init: Installing breakpad exception handler for appid(steam)/version(1769026246)/tid(31778)
+flock /sys/devices/virtual/dmi/id/sys_vendor LOCK_SH failed. errno = 13flock /sys/devices/virtual/dmi/id/product_name LOCK_SH failed. errno = 13flock /sys/devices/virtual/dmi/id/sys_vendor LOCK_SH failed. errno = 13flock /sys/devices/virtual/dmi/id/product_name LOCK_SH failed. errno = 13Shutting down: stopping app stats write job
